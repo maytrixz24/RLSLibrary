@@ -11,7 +11,7 @@ type Book = {
   category: string;
   year: number;
   description: string;
-  pdfUrl: string;
+  pdfUrl: string | null;
   sourceUrl: string | null;
   sourceName: string;
   rightsLabel: string;
@@ -46,13 +46,13 @@ export default async function ReadBookPage({
         <h1>{book.title}</h1>
         <p>{book.subtitle} · {book.author}</p>
         <div className="reader-actions">
-          <a className="reader-download" href={book.pdfUrl} target="_blank" rel="noreferrer">Open / Download PDF ↗</a>
+          {book.pdfUrl ? <a className="reader-download" href={book.pdfUrl} target="_blank" rel="noreferrer">Open / Download PDF ↗</a> : <span className="reader-source">PDF publication is being added to the library.</span>}
           {book.sourceUrl && <a className="reader-source" href={book.sourceUrl} target="_blank" rel="noreferrer">Original source ↗</a>}
         </div>
       </section>
 
       <section className="pdf-stage" aria-label={`PDF reader for ${book.title}`}>
-        <iframe src={book.pdfUrl} title={`PDF reader: ${book.title}`} />
+        {book.pdfUrl ? <iframe src={book.pdfUrl} title={`PDF reader: ${book.title}`} /> : <div className="empty-state">The book is in the catalogue. Its PDF file is being published.</div>}
       </section>
 
       <section className="reader-footnotes">
