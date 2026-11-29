@@ -59,7 +59,7 @@
     "year": 2026,
     "format": "PDF",
     "description": "An illustrated introduction to Bitcoin's history, white paper, cryptography, SHA-256, blockchain architecture, mining, security, global perspectives, weaknesses and future developments. Focused on technology and fundamentals, not trading or markets.",
-    "pdfUrl": "/library/The_World_of_Bitcoin.pdf",
+    "pdfUrl": null,
     "sourceUrl": null,
     "sourceName": "Original RLSlibrary publication",
     "rightsLabel": "RLSlibrary original",
