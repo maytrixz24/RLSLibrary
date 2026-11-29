@@ -183,7 +183,7 @@ export default function Home() {
           <div>
             <div className="section-kicker">THE COLLECTION</div>
             <h2>{copy.shelf}</h2>
-            <p>{books.length} books · Six subject sections</p>
+            <p>{books.length} original books · {categories.length - 1} subject sections</p>
           </div>
           <button className="text-button" onClick={() => setShowAll((value) => !value)} type="button">
             {showAll ? "Show featured" : copy.viewAll} <ArrowUpRight size={16} />
@@ -250,7 +250,7 @@ export default function Home() {
         )}
 
         <section className="library-note">
-          <div><strong>Free reading, with source notes.</strong><p>Goodreads ratings are reader-generated averages, not academic endorsements. Historical books are presented with edition, translation, and rights information.</p></div>
+          <div><strong>Original RLSlibrary publications.</strong><p>Every title in this collection is written or developed for RLSlibrary, with source notes, references, and learning materials.</p></div>
           <div className="note-mark"><BookOpen size={22} /></div>
         </section>
 
