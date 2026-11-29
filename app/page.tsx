@@ -33,12 +33,9 @@ type Book = {
 const books = booksData as Book[];
 const categories = [
   "All Books",
-  "Education / Academic",
   "Finance / Economics",
   "Law / Legal Studies",
-  "Fiction / Novels",
-  "Science / Technology",
-  "Religion"
+  "Science / Technology"
 ];
 
 const translations = {
