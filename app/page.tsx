@@ -18,7 +18,7 @@ type Book = {
   year: number;
   format: string;
   description: string;
-  pdfUrl: string;
+  pdfUrl: string | null;
   sourceUrl: string | null;
   sourceName: string;
   rightsLabel: string;
@@ -235,7 +235,7 @@ export default function Home() {
 
                   <div className="book-bottom">
                     <span>{book.format} · {book.year}</span>
-                    <a href={`/read/${book.id}`}>{copy.open} <ArrowUpRight size={13} /></a>
+                    {book.pdfUrl ? <a href={`/read/${book.id}`}>{copy.open} <ArrowUpRight size={13} /></a> : <span className="original-label">PDF being added</span>}
                   </div>
                   <div className="book-rights">{book.rightsLabel}</div>
                 </div>
