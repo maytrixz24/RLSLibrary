@@ -33,6 +33,7 @@ type Book = {
 const books = booksData as Book[];
 const categories = [
   "All Books",
+  "Education / Academic",
   "Finance / Economics",
   "Law / Legal Studies",
   "Science / Technology"
@@ -180,7 +181,7 @@ export default function Home() {
           <div>
             <div className="section-kicker">THE COLLECTION</div>
             <h2>{copy.shelf}</h2>
-            <p>{books.length} original books · {categories.length - 1} subject sections</p>
+            <p>{books.length} original books · Four subject sections</p>
           </div>
           <button className="text-button" onClick={() => setShowAll((value) => !value)} type="button">
             {showAll ? "Show featured" : copy.viewAll} <ArrowUpRight size={16} />

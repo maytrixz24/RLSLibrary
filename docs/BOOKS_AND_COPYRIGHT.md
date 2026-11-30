@@ -1,9 +1,10 @@
 # RLSlibrary original catalogue
 
-RLSlibrary currently publishes three original titles:
+The public bookshelf contains four original RLSlibrary titles:
 
 1. **Foundations of Aotearoa New Zealand Law 2026** — Law / Legal Studies.
 2. **Become a Pro Trader in USDJPY** — Finance / Economics.
 3. **The World of Bitcoin** — Science / Technology.
+4. **EZ AI usage** — Education / Academic.
 
-The eight external public-domain and open-textbook titles previously used as catalogue examples have been removed from the public bookshelf. The two existing owner-created PDFs remain unchanged. The Bitcoin book is an original RLSlibrary educational work and includes footnotes and a bibliography.
+External public-domain and open-textbook examples previously used in the prototype catalogue have been removed. All four public titles are original educational works produced for RLSlibrary. Each book includes source notes or footnotes appropriate to its subject.

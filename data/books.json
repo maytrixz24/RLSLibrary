@@ -59,11 +59,11 @@
     "year": 2026,
     "format": "PDF",
     "description": "An illustrated introduction to Bitcoin's history, white paper, cryptography, SHA-256, blockchain architecture, mining, security, global perspectives, weaknesses and future developments. Focused on technology and fundamentals, not trading or markets.",
-    "pdfUrl": null,
+    "pdfUrl": "/library/The_World_of_Bitcoin.pdf",
     "sourceUrl": null,
     "sourceName": "Original RLSlibrary publication",
     "rightsLabel": "RLSlibrary original",
-    "rightsNote": "An original educational work prepared for RLSlibrary, with footnotes and a bibliography. Sources include the Bitcoin white paper, technical specifications, books, academic research and institutional publications.",
+    "rightsNote": "Original RLSlibrary educational publication. Includes numbered footnotes and a bibliography referencing the Bitcoin white paper, technical proposals, standards, books, academic research and institutional publications.",
     "rating": null,
     "ratingSource": null,
     "cover": "science",
@@ -74,6 +74,33 @@
       "SHA-256",
       "Proof of Work",
       "Security"
+    ]
+  },
+  {
+    "id": "ez-ai-usage",
+    "title": "EZ AI usage",
+    "subtitle": "A practical guide to getting more from artificial intelligence",
+    "author": "RLSlibrary Editorial",
+    "category": "Education / Academic",
+    "language": "English",
+    "year": 2026,
+    "format": "PDF",
+    "description": "A practical guide to using AI effectively, including free-plan workflows, prompt design, research, writing, files, spreadsheets, image and audio tools, coding, automation, agents, verification, privacy, security and future developments.",
+    "pdfUrl": "/library/EZ_AI_usage.pdf",
+    "sourceUrl": null,
+    "sourceName": "Original RLSlibrary publication",
+    "rightsLabel": "RLSlibrary original",
+    "rightsNote": "Original RLSlibrary educational publication. Includes practical prompt templates, tips and tricks, illustrations, numbered footnotes and a bibliography of official documentation, technical standards, institutional guidance and research.",
+    "rating": null,
+    "ratingSource": null,
+    "cover": "education",
+    "tags": [
+      "Artificial Intelligence",
+      "Prompting",
+      "Free AI Tools",
+      "Research",
+      "Productivity",
+      "AI Safety"
     ]
   }
 ]
