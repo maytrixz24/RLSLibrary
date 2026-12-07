@@ -113,7 +113,7 @@ function drawCover(doc, book) {
     maxY: doc.page.maxY
   };
   doc.page.margins = { top: 0, right: 0, bottom: 0, left: 0 };
-  doc.page.maxY = h - 4;
+  doc.page.maxY = () => h - 4;
   doc.rect(0, 0, w, h).fill(navy);
 
   // Restrained editorial artwork: orbital rings and a network of connected nodes.
@@ -166,7 +166,7 @@ function drawFurniture(doc, book, pageNumber) {
   const previousMargins = doc.page.margins;
   const previousMaxY = doc.page.maxY;
   doc.page.margins = { top: 0, right: 0, bottom: 0, left: 0 };
-  doc.page.maxY = h - 4;
+  doc.page.maxY = () => h - 4;
   doc.save();
   doc.strokeColor("#D9DDE4").lineWidth(0.55)
     .moveTo(MARGIN.left, 42).lineTo(w - MARGIN.right, 42).stroke();
