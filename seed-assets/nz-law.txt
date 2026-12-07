@@ -1,0 +1,2463 @@
+Publication details
+The Foundations of Aotearoa New Zealand Law: A Beginner’s Textbook in History, Jurisprudence,
+Constitutional Law and Legal Method.
+
+First edition. Legal research and status checks completed on 18 November 2026. Prepared as an
+independent educational guide for personal study.
+
+This book is not an official New Zealand Government publication, is not affiliated with any university or law
+firm, and is not legal advice. The text is an educational introduction, not a substitute for the current
+legislation, judgments, specialist commentary or advice from a qualified New Zealand lawyer.
+
+Important note about current law
+Legislation changes. Court decisions may clarify or alter legal principles. This edition records the position
+checked on 18 November 2026, but the date shown on a webpage or consolidated Act may differ from the
+date on which a provision commenced. Before relying on a provision, check the latest version, amendment
+history, commencement notes and any transitional rules on the official New Zealand Legislation website.
+
+This book deliberately distinguishes among (1) enacted law, (2) judicial interpretation, (3) constitutional
+conventions and practices, (4) historical claims and perspectives, and (5) proposed legislation. A Bill is not an
+Act merely because it has been introduced or passed one reading.
+
+A note on names and language
+The book uses Aotearoa New Zealand, Māori names and macrons where appropriate. Te Tiriti o Waitangi and
+the Treaty of Waitangi are used together because the English and Māori texts are not identical. Māori
+concepts are explained as concepts in their own context, not as direct translations of English legal categories.
+
+How to cite this book
+The Foundations of Aotearoa New Zealand Law (First Edition, November 2026), chapter and section title.
+
+A note to the reader
+Welcome. This book starts from the assumption that you are new to New Zealand law. You do not need to
+know the names of courts, statutes or legal theories before you begin. The aim is to build that knowledge in a
+deliberate order.
+
+The easiest way to become confused in a new legal system is to memorise isolated Acts before
+understanding the institutions and ideas that give those Acts meaning. This book therefore begins with
+history and legal philosophy, moves into the constitution and sources of law, and only then turns to courts,
+rights, legal method and substantive legal fields.
+
+New Zealand law is often described as a common law system. That description is accurate but incomplete.
+The country’s legal history includes Māori legal traditions, the Treaty relationship, British colonial institutions,
+parliamentary sovereignty, judicial precedent and a growing body of distinctly New Zealand jurisprudence.
+These elements must be understood together.
+
+  THE CENTRAL QUESTION
+  Whenever you encounter a legal rule, ask four questions: Where did this rule come from? Who has
+  authority to make or apply it? How is it interpreted? What happens when someone breaches it?
+
+How to use this book
+  Read the chapters in order during your first pass. Later, use the contents page to return to a topic when
+    you encounter it in a case or statute.
+  Do not memorise every section number at the beginning. First understand what the statute regulates and
+    why it matters.
+  When a legal word appears in bold, pause and make sure you can explain it in ordinary language.
+  Read the worked examples and try to apply the legal method before looking at the suggested analysis.
+  Use the source links to open the actual Act, judgment or official guidance. The book is a map; primary
+    sources are the terrain.
+  Keep a notebook with three columns: legal rule, source of the rule, and a short example of how it works.
+
+Learning features
+  Feature                  What it means
+  KEY IDEA                 The central point to remember from the section.
+  IN PLAIN ENGLISH         A translation of technical language into ordinary language.
+  WORKED EXAMPLE           A hypothetical fact pattern that shows how a principle operates.
+  COMMON                   A distinction that beginners often miss.
+  CONFUSION
+  CHECK YOUR               A question to test whether the concept has genuinely made sense.
+  UNDERSTANDING
+  PRIMARY READING          An official Act, judgment or government resource to consult next.
+
+The learning map
+The order of the book is intentional. Each part answers a different foundational question.
+
+  Part                        Central question                   What you will learn
+  I. Historical foundations   How did this legal system          Tikanga Māori, He Whakaputanga, Te Tiriti, colonisation
+                              develop?                           and constitutional independence.
+  II. Jurisprudence           What is law and what makes it      Natural law, positivism, legal realism, justice, the rule of
+                              legitimate?                        law and state power.
+  III. Constitution           Who holds public power and how     The constitutional sources, Crown, Parliament, Executive,
+                              is it controlled?                  courts, conventions and Treaty relationship.
+  IV. Sources and             Where do legal rules come from     Legislation, precedent, statutory interpretation, courts and
+  institutions                and who applies them?              tribunals.
+  V. Rights and public        What protects individuals from     NZBORA, human rights, judicial review, privacy and official
+  power                       the state and others?              information.
+  VI. Substantive law         What are the major legal fields?   Civil, criminal, contract, tort, property, company, financial,
+                                                                 environmental and employment law.
+  VII. Legal method           How do I read and reason with      Research, case analysis, statutory reading, IRAC/ILAC and
+                              law?                               study practice.
+
+  BEGINNER’S ADVICE
+  You are not expected to understand every point on the first reading. A strong beginner can explain the
+  broad structure accurately, identify the correct primary source and ask a precise question about what
+  remains unclear.
+
+PART I
+
+HISTORICAL
+FOUNDATIONS
+Understanding the legal and political history that came before the modern New Zealand
+state.
+
+This part builds the concepts and practical tools needed for the chapters that follow.
+
+CHAPTER 1 | What Is Law?
+Start with the basic idea of law, the difference between legal rules and moral rules, and the vocabulary
+used throughout the book.
+
+1.1 Law as an organised system of rules and institutions
+Law is more than a list of commands. It is a system of rules, principles, institutions and procedures that helps
+organise social life. It identifies powers and responsibilities, creates rights and obligations, resolves disputes,
+regulates the use of public power and provides consequences for certain forms of conduct.
+
+A rule becomes legally significant because it is recognised within a legal system. A statute may be enacted by
+Parliament. A common law principle may be developed by a court. A regulation may be made by an
+authorised decision-maker under an Act. These sources are different, but each may form part of New Zealand
+law.
+
+  IN PLAIN ENGLISH
+  Law answers questions such as: What am I allowed to do? What must I do? Who can make a decision
+  about me? How can I challenge a decision? What remedy is available when a legal duty is broken?
+
+1.2 Law, morality and social rules
+Not every rule is a law. A family expectation, workplace preference, religious rule or social custom may
+strongly influence behaviour without being enforceable by a court. Conversely, a legal rule may be valid even
+when some people believe it is morally wrong.
+
+This distinction leads to a foundational jurisprudential question: does a rule count as law because it was made
+through a recognised legal process, because it is morally just, or because of some combination of those
+qualities? Chapter 5 introduces the major answers.
+
+1.3 Public law and private law
+One common way to organise legal subjects is to distinguish public law from private law. Public law is
+concerned with the organisation of the state and the exercise of public authority. Private law is concerned
+mainly with relationships between private people and organisations.
+
+  Public law                                                Private law
+  Constitutional law: how public power is organised.        Contract: duties created by agreements.
+  Administrative law: whether public bodies act lawfully.   Tort: civil liability for wrongful harm.
+  Criminal law: offences prosecuted by the state.           Property: ownership and interests in things and land.
+  Human rights law: protection of fundamental rights.       Company and trust law: private legal structures and duties.
+
+The distinction is useful, but not absolute. A company is a private legal person, yet it may be regulated by
+public statutes. Environmental law can involve government permitting and private property rights. A public
+law case may affect private contractual interests.
+
+1.4 Civil proceedings and criminal proceedings
+Do not confuse the word civil with the civil law legal tradition used in comparative law. In New Zealand
+practice, a civil case usually concerns a dispute about rights, duties or remedies between parties. A criminal
+case concerns an allegation that a person committed an offence against the law.
+
+  Feature                Civil proceedings                                      Criminal proceedings
+  Typical parties        Claimant/plaintiff and defendant.                      The prosecution and the defendant.
+  Purpose                Resolve a dispute and provide an appropriate           Determine criminal responsibility and, if proved,
+                         remedy.                                                impose a sentence.
+  Proof                  Usually the balance of probabilities.                  Beyond reasonable doubt.
+  Possible outcomes      Damages, injunction, declaration, specific             Acquittal or conviction and sentence.
+                         performance or dismissal.
+  Who starts it?         Usually the person or organisation asserting a         Usually the state through a prosecuting
+                         civil claim.                                           authority.
+
+1.5 Legal persons, rights, duties and remedies
+A legal person is an entity recognised by law as capable of holding rights or duties. Human beings are legal
+persons. A company is also a separate legal person. This is why a company can own property, enter contracts
+and sue or be sued in its own name.
+
+A right is a legally recognised entitlement or protection. A duty is a legal obligation to act or refrain from
+acting. A remedy is the legal response available when a right is infringed or a duty is breached. Remedies may
+include compensation, an order requiring a person to do something, an order stopping conduct, or a
+declaration of legal position.
+
+1.6 Why legal systems need institutions
+A legal system needs institutions to create, interpret and apply rules. Parliament makes primary legislation.
+Ministers and agencies administer statutes and may make delegated legislation if authorised. Courts resolve
+disputes and interpret law. Tribunals and specialist bodies decide matters within their statutory jurisdiction.
+Public accountability institutions examine the conduct of government.
+
+  CHECK YOUR UNDERSTANDING
+  A landlord refuses to return a tenant’s bond. Is the issue automatically criminal? No. It may be a civil
+  tenancy dispute. A separate offence could arise if particular conduct satisfies a criminal statute, but the
+  basic disagreement about repayment is not automatically a criminal case.
+
+STARTING SOURCES New Zealand Ministry of Justice: role of courts [10] | New Zealand Legislation: official legislation portal [1]
+
+CHAPTER 2 | Māori Legal Traditions Before and
+Alongside Colonisation
+Understand why New Zealand’s legal history cannot begin with British law, and why tikanga Māori
+matters today.
+
+2.1 The first principle: do not begin the story in 1840
+Before British colonial government was established, Māori communities had their own ways of organising
+authority, relationships, land use, responsibilities, dispute resolution and collective life. These practices were
+not a single centrally codified national statute book. They were diverse, locally grounded and connected to
+iwi, hapū, whānau, place, whakapapa and tikanga.
+
+The word tikanga is commonly used to describe Māori values, principles, customs and practices that guide
+what is appropriate or correct. Its meaning is contextual. It is not simply a Māori word for “law” in the narrow
+sense of a state-made rule, nor is it merely a synonym for tradition. Tikanga can have normative force: it can
+guide expectations, responsibilities and the resolution of disputes.
+
+2.2 Core concepts: a first introduction
+  Concept             Beginner-friendly explanation                               Caution
+  Tikanga             Principles and practices that guide what is right or        It is not one uniform code applied identically by
+                      appropriate.                                                every iwi or hapū.
+  Whakapapa           Genealogical connections and relationships among            It is more than a family tree; it can shape identity,
+                      people, ancestors and the world.                            authority and responsibility.
+  Mana                Authority, standing, prestige, influence and dignity.       It does not have one exact English legal
+                                                                                  equivalent.
+  Tapu                A state of sacredness or restriction connected to           Do not reduce it to a simple synonym for “holy” or
+                      people, places or things.                                   “forbidden”.
+  Noa                 A state of ordinary or unrestricted status, often           Its meaning depends on context and practice.
+                      discussed in relation to tapu.
+  Whanaungatanga      Relationships, kinship and the responsibilities             It can extend beyond a narrow nuclear-family
+                      associated with them.                                       understanding.
+  Utu                 Reciprocity, response and restoration of balance in         It is not simply revenge, punishment or damages.
+                      relationships.
+  Manaakitanga        Care, hospitality, respect and the responsibilities of      It is not merely politeness.
+                      looking after others.
+  Kaitiakitanga       Guardianship and responsibilities toward people,            It is not always identical to an environmental
+                      places and resources.                                       management concept.
+
+2.3 How normative authority worked
+Māori social organisation involved rangatira and other forms of leadership, collective decision-making,
+reciprocal obligations and responsibilities associated with whakapapa and place. The details varied. It would
+be inaccurate to imagine a single Māori “government” with one uniform code governing every community in
+the same way.
+
+Disputes could be addressed through processes grounded in relationships, leadership, tikanga, negotiation,
+collective deliberation and, in some circumstances, conflict. The point for a new student is not to force every
+practice into a modern court category. It is to recognise that a society can have an organised normative order
+without having the same institutions or legal concepts as a nineteenth-century British state.
+
+2.4 Land and relationships
+A major difference between some Western property concepts and Māori relationships with land is the
+importance of whakapapa, collective identity, mana, use, occupation and responsibilities. This does not mean
+Māori had no rules about possession or control. It means that the relevant relationships and legal concepts
+should not be assumed to be identical to English fee simple ownership.
+
+When later colonial law translated land into registrable individual titles and standardised legal categories, it
+often reshaped the way land relationships could be recognised and transferred. The consequences became
+central to nineteenth-century land policy, dispossession and Treaty claims.
+
+2.5 Tikanga in contemporary New Zealand law
+Tikanga is not frozen in the past. It may be relevant in contemporary legal reasoning, legislation, Māori land
+matters and the development of common law. The Supreme Court’s decision in Ellis v R [2022] NZSC 114 is a
+key modern example. The case involved whether an appeal could continue after the appellant’s death. The
+Court considered tikanga in its reasoning. It should not be reduced to the claim that the case simply
+“incorporated all tikanga into common law”; the judgments are detailed and should be read directly.
+
+The New Zealand Law Commission’s study paper He Poutama (NZLC SP24, 2023) is an important guide to
+how tikanga and the common law can engage. It discusses categories of tikanga-related state law and offers
+strategies for judicial engagement. It is a study paper, not an Act of Parliament.
+
+  COMMON CONFUSION
+  Tikanga is not just a historical background fact. But it is also not accurate to say every tikanga principle
+  automatically overrides a statute or automatically applies in every case. Its legal role depends on the legal
+  context, the subject matter, the relevant legislation and the way a court or other institution is required to
+  engage with it.
+
+2.6 A respectful method for studying tikanga
+  Treat Māori concepts as concepts with their own histories and internal depth.
+  Avoid one-word translations that pretend there is a perfect English equivalent.
+  Recognise that iwi and hapū may have distinct tikanga and that context matters.
+  Use Māori-led scholarship, primary sources and the work of recognised institutions rather than relying
+    only on general summaries.
+  Separate a description of tikanga from a claim about the way a court has recognised it as a matter of state
+    law.
+
+STARTING SOURCES Ellis v R [2022] NZSC 114 [12] | Law Commission, He Poutama (NZLC SP24, 2023) [13]
+
+CHAPTER 3 | He Whakaputanga and Te Tiriti o
+Waitangi
+The constitutional story of 1835 and 1840, and why the two Treaty texts cannot be treated as identical.
+
+3.1 He Whakaputanga: the Declaration of Independence, 1835
+On 28 October 1835, 34 northern rangatira signed He Whakaputanga o te Rangatiratanga o Nu Tireni,
+commonly translated as the Declaration of Independence of the United Tribes of New Zealand. Further
+signatures were added later. The Declaration asserted an independent political authority and was connected
+to efforts to secure recognition of Māori authority in the face of increasing European settlement and
+international activity. [7]
+
+He Whakaputanga is important for at least three reasons. First, it shows that Māori political authority was
+being articulated before the Treaty. Second, it helps explain the context in which the Crown negotiated in
+1840. Third, it reminds the reader that the history of sovereignty in New Zealand is contested and cannot be
+explained only through British documents.
+
+3.2 Why the Treaty was negotiated
+By the late 1830s, the number of British and other European settlers was increasing. The Crown was
+concerned about the conduct of settlers, land transactions and the protection of British interests. Māori
+rangatira had their own reasons for negotiating, including the management of settlement, protection of their
+communities and interests, and the recognition of authority.
+
+The Treaty was first signed at Waitangi on 6 February 1840 and was subsequently taken to other locations
+for further signatures. It was not signed by every Māori community or every rangatira. The circumstances,
+translations and understandings associated with its signing are essential to interpretation.
+
+3.3 The three articles: an introductory map
+  Article         English-language text: broad subject                   Māori-language text: key language
+  Article 1       The cession of sovereignty to the Crown.               Kāwanatanga, commonly discussed as governorship
+                                                                         or governance.
+  Article 2       Guarantee of full, exclusive and undisturbed           Tino rangatiratanga over lands, kāinga and taonga.
+                  possession of lands, estates, forests, fisheries and
+                  other properties, subject to the text.
+  Article 3       The Crown extends royal protection and the             The Crown promises to Māori the same rights as the
+                  rights and privileges of British subjects to Māori.    people of England.
+
+3.4 Why the two texts matter
+The English text and the Māori text are not identical. A major debate concerns the relationship between
+“sovereignty” in the English text and “kāwanatanga” in Article 1 of the Māori text. Article 2 of the Māori text
+
+uses “tino rangatiratanga”, a term central to debates about authority and control over lands, kāinga and
+taonga. The words cannot be treated as if one language simply provides a perfect literal translation of the
+other.
+
+The difference is not a minor drafting detail. It goes to the nature of the agreement, the understandings of
+those who signed, and the later constitutional relationship between the Crown and Māori. A responsible
+student should understand the words, the historical context, and the fact that legal and political
+interpretations have developed over time.
+
+      IN PLAIN ENGLISH
+      The Treaty question is not simply “Did the Crown get sovereignty?” It also asks what Māori rangatira
+      understood they were agreeing to, what authority they retained, what the Crown promised, and how
+      those commitments should be honoured in later legal and political arrangements.
+
+3.5 The Treaty as a constitutional foundation - but not a single all-purpose statute
+The Treaty is widely recognised as a foundational constitutional document in New Zealand. However, it is
+not generally a self-executing statute that creates an enforceable claim in every dispute. Its legal effects
+depend on the context. Parliament may refer to Treaty principles in legislation. Courts may interpret those
+references and consider the Treaty in the development of common law where legally relevant. The Waitangi
+Tribunal has statutory jurisdiction to inquire into claims within the limits of the Treaty of Waitangi Act 1975.
+
+This distinction is crucial: constitutional importance and direct enforceability are not the same thing. A
+document may be foundational to a country’s constitutional identity while its specific legal consequences
+depend on other legal sources.
+
+3.6 How to study the Treaty carefully
+   Read both the English and Māori texts, not only a modern summary.
+   Learn the difference between the text of the Treaty and legal principles developed in later cases or
+       institutions.
+   Understand the historical relationship between the Crown and Māori, including land policy and conflict.
+   Check whether a particular Act contains a Treaty clause and read the precise wording.
+   Avoid assuming that every use of the words “Treaty principles” means the same thing across every
+       statute.
+
+STARTING SOURCES He Whakaputanga (NZHistory) [7] | Treaty of Waitangi Act 1975, sch 1 [8] | Cabinet Manual 2023, Appendix A
+[9]
+
+CHAPTER 4 | Colonisation, Institutions and
+Constitutional Development
+How colonial law expanded, how New Zealand developed legislative autonomy, and how the modern
+constitutional framework emerged.
+
+4.1 From 1840: the creation of colonial institutions
+After the Treaty was signed, the Crown asserted sovereignty and established colonial governmental
+institutions. British legal institutions and legal concepts became increasingly influential. The process was not
+a simple peaceful transfer of an uncontested legal order. It took place against a background of different
+understandings of the Treaty, changing political power, land pressure and conflict.
+
+4.2 Representative government and Parliament
+The New Zealand Constitution Act 1852 (UK) created a framework for representative institutions in the
+colony. The first New Zealand Parliament met in 1854. Responsible government developed in the 1850s,
+meaning that ministers increasingly needed the confidence of the elected House rather than simply acting as
+local agents of the imperial government.
+
+The historical 1852 Act is not the same thing as the present Constitution Act 1986. It is useful to learn the
+sequence: colonial institutions, responsible government, Dominion status, legislative autonomy and the
+modern statutory constitutional framework.
+
+4.3 Land, war and the consequences of colonial law
+Nineteenth-century colonial law transformed land relationships. The Native Lands Act 1865 established the
+Native Land Court (later the Māori Land Court) and created legal mechanisms for converting customary
+interests into individualised titles. The process was presented in terms of making land interests legible to
+colonial law and enabling alienation, but it also had far-reaching consequences for Māori land retention and
+collective authority.
+
+The New Zealand Wars, especially during the 1860s, involved conflict over sovereignty, land and Crown
+authority. The New Zealand Settlements Act 1863 authorised confiscation of land in designated districts as a
+response to what the colonial government characterised as rebellion. Confiscation and other land policies
+became central to later historical grievances and Treaty settlements.
+
+The transition period began in October 2026. During that period, the RMA continues to apply, subject to
+targeted amendments, while national direction and new planning instruments are prepared. The official
+transition roadmap describes stages through 2027–2030+, with the RMA expected to be repealed on a
+specified transition date once the relevant regional spatial plans and proposed land-use and natural-
+
+environment plans have reached the required stages. These are transition milestones, not a reason to assume
+that every new-system provision already applies to every region. [6] [11]
+
+The goal of this chapter is not to give a full history of every conflict or statute. It is to show why legal
+institutions cannot be studied without looking at the social and political consequences of law.
+
+4.4 Dominion status and independence
+New Zealand became a Dominion in 1907. This was an important constitutional milestone, but it did not
+make New Zealand fully independent in every legal sense. The Statute of Westminster 1931 gave Dominions
+greater legislative autonomy, but New Zealand did not adopt it until the Statute of Westminster Adoption
+Act 1947. [10]
+
+The adoption of the Statute of Westminster was a major step in legislative independence. The Constitution
+Act 1986 later brought together important constitutional provisions and provided that the New Zealand
+Constitution Act 1852 of the United Kingdom Parliament would cease to have effect as part of New Zealand
+law. It also addressed the cessation of certain United Kingdom enactments as part of New Zealand law. [2]
+
+4.5 A concise timeline
+  Date           Development                                    Why it matters
+  1835           He Whakaputanga signed by northern             An important expression of Māori political authority before the Treaty.
+                 rangatira.
+  1840           Te Tiriti / Treaty of Waitangi signed from 6   Foundational Crown–Māori agreement and constitutional reference point.
+                 February.
+  1852           New Zealand Constitution Act 1852 (UK).        Created a framework for representative colonial government.
+  1854           First New Zealand Parliament met.              The development of representative institutions.
+  1863           New Zealand Settlements Act.                   A major legislative basis for land confiscation in designated districts.
+  1865           Native Lands Act.                              Established the Native Land Court and reshaped customary land tenure
+                                                                through colonial legal processes.
+  1907           New Zealand became a Dominion.                 An important step in constitutional autonomy.
+  1947           Statute of Westminster Adoption Act.           Adopted a major framework for legislative autonomy.
+  1975           Treaty of Waitangi Act.                        Established the Waitangi Tribunal.
+  1986           Constitution Act.                              Consolidated major provisions of modern constitutional law.
+  1990           New Zealand Bill of Rights Act.                Statutory affirmation of fundamental civil and political rights.
+  2004           Supreme Court began operating as the final     Ended appeals to the Privy Council for cases within the new regime.
+                 appellate court.
+  2016           Senior Courts Act and District Court Act       Modernised key court statutes.
+                 framework.
+  2026           Constitution Amendment Act 2026; Planning      Illustrates that constitutional and regulatory frameworks continue to
+                 Act 2026; Natural Environment Act 2026;        change, often with transitional arrangements.
+                 Treaty-reference Bill process.
+
+4.6 What “unwritten constitution” really means
+New Zealand is often described as having an “unwritten constitution”. This phrase is shorthand, not a literal
+statement that constitutional law is unwritten. Much of New Zealand’s constitution is written in statutes,
+judgments and official documents. The point is that there is no single entrenched constitutional document
+that collects the whole constitution and sits above ordinary legislation in the way the United States
+Constitution does.
+
+  DO NOT LEARN THIS INCORRECTLY
+  New Zealand is not constitution-free. It has a constitution made up of multiple sources. The Constitution
+  Act 1986 is important, but it is not a complete, supreme, entrenched constitutional code.
+
+STARTING SOURCES Constitution Act 1986 [2] | NZHistory: Statute of Westminster enacted [10] | Treaty of Waitangi Act 1975 [8]
+
+PART II
+
+JURISPRUDENCE AND
+LEGAL PHILOSOPHY
+The ideas that help explain what law is, why it has authority, and how it should be judged.
+
+This part builds the concepts and practical tools needed for the chapters that follow.
+
+CHAPTER 5 | What Is Law? Major Schools of Legal
+Thought
+Jurisprudence is the study of the nature, purpose and authority of law. You do not need to become a
+philosopher, but you should understand the major approaches.
+
+5.1 Why legal philosophy matters
+Imagine Parliament enacts a law that allows a public authority to detain people without giving them a hearing.
+One question is whether the statute was validly enacted. Another is whether the law is morally justified. A
+third is how judges should interpret it. These are related, but they are not the same question.
+
+Jurisprudence gives you tools for examining the relationship among law, morality, power, justice and social
+life. It also helps explain why lawyers may agree about the facts but disagree about what the law should
+mean.
+
+5.2 Natural law: law and morality
+Natural law theories, in different forms, argue that law has a deep relationship with reason, morality or
+objective principles of justice. Thomas Aquinas is a major historical figure in classical natural law. A simplified
+version of the approach says that legal authority cannot be understood entirely by looking at who made a
+rule; the moral quality of the rule also matters.
+
+A natural law argument might say that a radically unjust rule lacks the moral legitimacy that law should
+possess. This does not mean every natural law theorist believes that any morally bad statute automatically
+ceases to be legally valid. The tradition contains different accounts of the relationship between legal validity
+and moral obligation.
+
+  EXAMPLE
+  A statute may be properly enacted but impose a punishment that is grossly disproportionate. Natural law
+  thinking encourages the question: does the rule satisfy basic requirements of justice, not merely formal
+  validity?
+
+5.3 Legal positivism: identify law by its recognised sources
+Legal positivism separates the question “What is the law?” from the question “Is this law morally good?” John
+Austin developed an influential command theory, while H. L. A. Hart offered a more sophisticated account of
+a legal system as a union of primary and secondary rules.
+
+Hart’s primary rules impose duties: for example, a rule prohibiting theft. Secondary rules explain how legal
+rules are identified, changed and applied. A rule of recognition is the shared practice by which officials
+identify valid legal sources. Rules of change and adjudication explain how laws are made and disputes
+decided.
+
+This is useful when studying New Zealand. An Act is identified as law because it has passed through the
+recognised legislative process. A court decision can be authoritative because the legal system recognises the
+institution and its jurisdiction. The fact that a rule is legally valid does not, by itself, settle whether it is fair.
+
+5.4 Legal realism: law in action
+Legal realism directs attention to how law actually operates in institutions and society. A legal realist is
+interested not only in the wording of rules, but also in evidence, judicial practice, institutional incentives,
+discretion, professional behaviour and the practical effects of legal decisions.
+
+For example, a person may have a legal right to challenge a decision, but the cost of litigation, delay and lack
+of access to legal assistance may affect whether that right can be exercised in practice. Legal realism asks us
+to examine the distance between law on the books and law in action.
+
+5.5 Other approaches worth recognising
+  Approach                  What it asks                                            Why it matters
+  Interpretivism            What principles best explain and justify the law as     Helps analyse rights, principles and judicial
+                            a coherent practice?                                    reasoning.
+  Feminist legal theory     How do legal rules and institutions affect people       Encourages examination of assumptions and
+                            differently, including through gendered power?          unequal effects.
+  Critical legal studies    How do law and legal institutions interact with         Challenges the idea that legal outcomes are
+                            political and economic power?                           always neutral or inevitable.
+  Indigenous legal theory   How should Indigenous law, authority and                Essential to understanding tikanga and the
+                            knowledge be understood and engaged with?               Treaty relationship.
+  Law and economics         What incentives and economic consequences do            Useful in commercial, regulatory and
+                            legal rules create?                                     competition law.
+
+5.6 Comparing the theories without caricaturing them
+A useful habit is to ask what problem each theory is trying to solve. Natural law focuses attention on moral
+justification. Positivism helps identify valid legal sources and institutional criteria. Realism examines how law
+works in practice. Interpretivism asks how legal principles fit together. Critical and feminist theories examine
+power and distribution. Indigenous legal theory asks how legal traditions and authority are recognised and
+engaged.
+
+These approaches are not mutually exclusive in every respect. A lawyer may use positivist methods to
+identify the statute, interpretive methods to understand it, realist questions to evaluate practical effects and
+moral reasoning to criticise the result.
+
+  CHECK YOUR UNDERSTANDING
+  If you say “the rule was passed by Parliament, therefore it is legally valid”, you are making a point about
+  legal sources and validity. If you say “the rule is unfair”, you are making a moral or evaluative claim. Good
+  legal analysis distinguishes the two before deciding how they relate.
+
+STARTING SOURCES H L A Hart, The Concept of Law (2nd ed, 1994) | Ronald Dworkin, Taking Rights Seriously (1977) | New Zealand
+Law Commission, He Poutama (2023) [13]
+
+CHAPTER 6 | Justice, the Rule of Law and Limits on
+Public Power
+The principles that help prevent arbitrary government and support a fair legal system.
+
+6.1 Justice is not one simple idea
+Justice can refer to fair procedures, fair outcomes, equal treatment, the protection of rights, the correction of
+wrongs and the distribution of benefits and burdens. These ideas may point in different directions. A
+procedure may be consistent and impartial but produce an outcome that some consider substantively unfair.
+A policy may improve overall welfare but burden a minority group. Legal systems need principles and
+institutions to manage such tensions.
+
+6.2 The rule of law
+The rule of law is a foundational constitutional principle. In simple terms, public power must be exercised
+according to law, not according to personal preference or arbitrary command. Individuals and government are
+subject to legal rules. Public authorities need legal authority for coercive action, and people must have access
+to independent processes for resolving disputes.
+
+Common elements include accessible and reasonably clear laws, prospective rules, equal application, fair
+procedures, independent courts, lawful limits on executive power and practical access to justice. Different
+writers formulate the principle in different ways; it is better understood as a cluster of connected
+requirements than as a single magic phrase.
+
+6.3 An important New Zealand case: Fitzgerald v Muldoon
+In Fitzgerald v Muldoon [1976] 2 NZLR 615, the Prime Minister publicly announced that a statutory
+superannuation scheme would be stopped before Parliament had repealed the legislation. The High Court
+held that the executive could not suspend the operation of a law without lawful authority. The case is a
+classic New Zealand illustration of the rule of law and the limits of executive power.
+
+The principle is easy to state: ministers do not have a personal power to switch Acts of Parliament off. If a
+statute needs to be changed, the lawful legislative process must be used unless Parliament has provided
+another lawful mechanism.
+
+6.4 Separation of powers
+The familiar model divides state functions into three broad branches: the legislature makes law, the executive
+administers and implements law, and the judiciary interprets and applies law in cases. This division is designed
+to reduce the risk that too much power is concentrated in one institution.
+
+New Zealand does not have a rigid separation of powers. Ministers are normally Members of Parliament, so
+the executive and legislature overlap. The judiciary is institutionally distinct and must remain independent.
+The branches also interact through legislation, judicial review, parliamentary scrutiny and constitutional
+conventions.
+
+  Branch             Main institutions                                   Core question
+  Legislature        The Sovereign in Parliament and the House of        Who has authority to enact or amend a statute?
+                     Representatives.
+  Executive          Prime Minister, ministers, Cabinet, departments     Who administers the law and makes authorised
+                     and public agencies.                                decisions?
+  Judiciary          Judges and courts.                                  What does the law mean, and has it been
+                                                                         lawfully applied?
+
+6.5 Parliamentary sovereignty
+Parliamentary sovereignty is a central feature of New Zealand’s constitutional arrangements. In broad terms,
+Parliament has authority to enact, amend and repeal laws. Courts generally cannot invalidate an Act of
+Parliament merely because they consider it inconsistent with a constitutional principle or with the New
+Zealand Bill of Rights Act 1990.
+
+This does not mean that every Act is politically unconstrained or that there are no legal requirements for the
+way Parliament legislates. The Electoral Act 1993 contains entrenched provisions that require a special
+majority or referendum for amendment or repeal. The exact scope of entrenchment and the rules for
+changing it are technical and should be studied from the text of the Act and constitutional commentary.
+
+The key beginner’s point is that New Zealand has no general constitutional court power equivalent to the
+United States power to strike down primary legislation for inconsistency with a supreme written constitution.
+
+6.6 Judicial independence
+Judicial independence means judges must decide cases according to law and evidence, without improper
+influence from ministers, Parliament, parties, media campaigns or private interests. It includes institutional
+safeguards such as security of tenure and protection against arbitrary reduction of judicial salaries. Sections
+23 and 24 of the Constitution Act 1986 are important statutory protections.
+
+6.7 Constitutional accountability
+Public power is controlled through several overlapping mechanisms: elections, parliamentary questions and
+committees, ministerial responsibility, judicial review, independent oversight bodies, official information
+rights, audits, public scrutiny and the legal duties of public agencies. No single mechanism is enough on its
+own.
+
+  COMMON CONFUSION
+  “Parliament is sovereign” does not mean ministers can act however they like. Parliamentary sovereignty
+  concerns Parliament’s legislative authority. The executive must still act within powers conferred by law
+  and can be reviewed by courts.
+
+STARTING SOURCES Fitzgerald v Muldoon [1976] 2 NZLR 615 | Constitution Act 1986, ss 15, 22–24 [2] | Electoral Act 1993, s 268
+[14]
+
+PART III
+
+THE CONSTITUTION OF
+AOTEAROA NEW
+ZEALAND
+The institutions, conventions and legal sources that structure public power.
+
+This part builds the concepts and practical tools needed for the chapters that follow.
+
+CHAPTER 7 | New Zealand’s Constitution: One
+System, Many Sources
+Why the constitution is described as uncodified, what its sources are, and how government is formed and
+operates.
+
+7.1 What is a constitution?
+A constitution is the framework of rules and principles that establishes the main institutions of the state,
+allocates public powers and regulates how those powers are exercised. It answers questions such as who is
+the Head of State, how Parliament is formed, how ministers are appointed, how courts operate and what
+limits apply to government.
+
+7.2 Uncodified is not the same as unwritten
+New Zealand does not have one comprehensive, entrenched constitutional document. Instead, its
+constitutional arrangements are found in several sources: statutes, judicial decisions, constitutional
+conventions, the Treaty relationship, prerogative powers and institutional practices. Many of these sources
+are written. “Uncodified” is therefore usually the clearer description.
+
+  Constitutional source    Example                                          What it contributes
+  Statutes                 Constitution Act 1986; Electoral Act 1993;       Formal legal rules about institutions, elections and
+                           NZBORA 1990.                                     rights.
+  Common law               Judicial decisions on prerogative power,         Principles developed and applied by courts.
+                           legality and public authority.
+  Constitutional           Government formation; confidence;                Rules of political practice that are generally not
+  conventions              collective ministerial responsibility.           enforced as ordinary legal rules.
+  Treaty relationship      Te Tiriti o Waitangi and legislation referring   A foundational Crown–Māori relationship with legal
+                           to Treaty principles.                            consequences depending on context.
+  Prerogative powers       Certain historic powers of the Crown             Residual powers subject to legal and constitutional
+                           recognised by law.                               limits.
+  Institutional practice   Parliamentary procedures and established         How constitutional institutions operate in practice.
+                           governmental processes.
+
+7.3 The Constitution Act 1986
+The Constitution Act 1986 is a key statute, but not the whole constitution. It deals with the Sovereign,
+Executive, Legislature and Judiciary. Its sections include the Head of State (s 2), exercise of royal powers (s 3),
+the relationship between ministers and Parliament (s 6), Parliament’s power to make laws (s 15), Royal Assent
+(s 16), parliamentary control of public finance (s 22) and protections for judges (ss 23–24).
+
+The Act’s preamble explains that it brings together certain provisions of constitutional significance and
+reforms New Zealand’s constitutional law. Its consolidated version was checked for this edition on 18
+November 2026. A notable 2026 amendment changed ss 6 and 8 to provide a narrow continuity rule for
+Ministers and Parliamentary Under-Secretaries who must vacate parliamentary office during the election
+
+process: they may continue in their executive roles until the day after the Electoral Commission declares the
+elected list candidates. This is a technical election-transition rule, not a wholesale redesign of the Executive.
+The amending statute is the Constitution Amendment Act 2026, which came into force on 10 July 2026. [2]
+[3]
+
+7.4 The Sovereign and the Governor-General
+New Zealand is a constitutional monarchy. The Sovereign is the Head of State. The Governor-General is the
+Sovereign’s representative in New Zealand and performs formal constitutional functions. In ordinary
+government, these functions are exercised according to law and constitutional convention, generally on the
+advice of ministers who hold the confidence of the elected House.
+
+Formal legal authority and practical political authority are not always located in the same place. For example,
+the Governor-General formally appoints a Prime Minister, but the appointment follows the parliamentary
+process and established conventions about who can command the confidence of the House.
+
+7.5 Parliament and the House of Representatives
+New Zealand has a unicameral Parliament: there is one legislative chamber, the House of Representatives.
+Parliament is legally constituted by the Sovereign and the House. Bills passed by the House receive Royal
+Assent and become Acts. In practice, Royal Assent is a formal constitutional step and is not used as a
+personal political veto by the monarch or Governor-General.
+
+Parliament performs several functions: making statutes, authorising public expenditure and taxation,
+scrutinising the Executive, debating policy and representing voters. A new student should learn both the lawmaking function and the accountability function.
+
+7.6 MMP: how electoral representation works
+New Zealand uses the mixed-member proportional (MMP) electoral system. Voters generally cast a party
+vote and an electorate vote. The party vote determines the overall share of seats to which each qualifying
+party is entitled, while electorate contests determine local electorate MPs. The detailed allocation rules,
+thresholds and overhang rules are governed by the Electoral Act 1993 and should be read from the current
+Act.
+
+MMP often means that no single party wins an outright majority. Parties may need to negotiate confidenceand-supply or coalition arrangements. This is one reason constitutional conventions about government
+formation, confidence and ministerial responsibility are so important.
+
+7.7 Constitutional conventions
+A constitutional convention is a settled rule of political practice that guides how constitutional powers are
+used. Conventions are not usually enforceable by courts in the same way as a statutory duty, but they are
+central to the operation of the constitution.
+
+Examples include the expectation that the Governor-General appoints as Prime Minister the person able to
+command the confidence of the House, and that ministers are collectively responsible to Parliament for
+government decisions. A convention may be politically binding even when it is not a rule a court would
+enforce as law.
+
+7.8 The Cabinet Manual
+The Cabinet Manual is the authoritative guide to central government decision-making for ministers, their
+offices and the public service. The 2023 edition explains the roles of the Governor-General, ministers and
+public service, government formation after an election, Cabinet decision-making, law-making and official
+information. It is an important source for understanding executive practice and constitutional conventions. It
+is guidance and a record of settled understandings, not simply another Act of Parliament. [9]
+
+7.9 How a Bill becomes an Act: a simplified route
+ 1. A Bill is introduced into the House of Representatives.
+ 2. The Bill receives a first reading. It is referred to a select committee or proceeds under the relevant
+    parliamentary process.
+ 3. A select committee may invite public submissions, examine the Bill and recommend changes.
+ 4. The House considers the Bill at later stages, including committee of the whole House and a third reading,
+    subject to parliamentary rules.
+ 5. If the Bill passes, it is presented for Royal Assent. It becomes an Act, but its provisions may commence on
+    a date specified in the Act or by an authorised commencement instrument.
+
+  CRITICAL DISTINCTION
+  A Bill is a proposal. It is not law simply because it has been introduced, debated or referred to a select
+  committee. Check the Bill’s progress and then check the Act and commencement provisions before
+  describing a proposal as current law.
+
+7.10 Constitutional change
+New Zealand’s constitution can evolve through ordinary legislation, constitutional statutes, judicial decisions,
+conventions, political practice and Treaty settlements. Some provisions are protected by statutory
+entrenchment requirements. Constitutional change can therefore be legally possible while still being
+politically or institutionally difficult.
+
+STARTING SOURCES Constitution Act 1986 [2] | Cabinet Manual 2023 [9] | Electoral Act 1993 [14] | New Zealand Parliament: Bills
+and law-making [15]
+
+CHAPTER 8 | The Treaty of Waitangi in Modern
+Law and Politics
+How the Treaty enters domestic law, what the Waitangi Tribunal does, and why Treaty principles must
+be studied contextually.
+
+8.1 Three questions that must be kept separate
+When studying the Treaty, separate three questions. First: what do the two Treaty texts say and what
+happened historically? Second: what is the constitutional and political significance of the Treaty relationship?
+Third: what legal consequences follow in a particular statute, court case or Tribunal inquiry? Confusion arises
+when a statement about one question is treated as an automatic answer to the others.
+
+8.2 The Treaty of Waitangi Act 1975
+The Treaty of Waitangi Act 1975 established the Waitangi Tribunal. The Act provides for the Tribunal to
+inquire into claims that Crown acts or omissions, policies, practices or legislation are inconsistent with the
+principles of the Treaty, subject to the Act’s jurisdictional limits. Historical claims jurisdiction was expanded in
+1985 to allow inquiries into grievances dating back to 1840, subject to the statutory framework.
+
+The Act also empowers the Tribunal to inquire into certain proposed legislation and matters referred to it.
+The Tribunal is not simply a court deciding ordinary civil causes of action. It is a specialist commission of
+inquiry with a statutory mandate and its own procedures.
+
+8.3 Are Waitangi Tribunal recommendations binding?
+The general position is that Tribunal recommendations are recommendations, not automatically binding court
+orders. However, the Treaty of Waitangi Act 1975 contains specific statutory regimes with special legal
+consequences for certain categories of land, including land transferred to State enterprises and Crown forest
+land. It is therefore inaccurate to say that every Tribunal recommendation is always non-binding, without
+qualification. Read the relevant provisions, including ss 8A–8I and the provisions dealing with Crown forest
+land, to understand the special cases. [8]
+
+8.4 Treaty principles and judicial decisions
+The Treaty’s words and the legal principles developed by courts are connected but not identical. In New
+Zealand Māori Council v Attorney-General [1987] 1 NZLR 641, commonly called the Lands Case, the Court of
+Appeal considered s 9 of the State-Owned Enterprises Act 1986, which prohibited the Crown from acting in
+a manner inconsistent with the principles of the Treaty. The decision became a landmark in the development
+of Treaty jurisprudence, including the ideas of partnership and active protection.
+
+The important legal method is to read the particular statutory Treaty clause and then examine what the
+relevant courts have said about it. A Treaty clause in one Act may not have identical wording or
+consequences to a clause in another Act. Do not assume the same legal test applies everywhere without
+checking the text and authorities.
+
+8.5 Commonly discussed Treaty principles
+  Principle often
+                         Beginner’s explanation                                  Important caution
+  discussed
+  Partnership            The Crown and Māori have obligations arising from       It is not necessarily an ordinary private-law
+                         their Treaty relationship.                              partnership.
+  Good faith             The parties should act honestly and reasonably in the   The precise legal content depends on the
+                         relationship.                                           context.
+  Active protection      The Crown may have positive responsibilities to         The nature and intensity of the obligation
+                         protect important Māori interests.                      depend on the interest and circumstances.
+  Participation          Māori should have meaningful involvement in relevant    The required process may depend on the
+                         decisions.                                              statute and subject matter.
+  Redress                Historical breaches may require appropriate             Remedies and settlement mechanisms are
+                         responses or settlement.                                shaped by law, policy and negotiations.
+
+This is an introductory list of recurring themes, not a closed or exhaustive statutory definition of every Treaty
+principle. Different cases and statutory settings may emphasise different obligations.
+
+8.6 The Treaty Principles Bill: a legal status lesson
+The Treaty Principles Bill introduced in November 2024 was rejected at its second reading on 10 April 2025
+by 112 votes to 11. It did not become an Act. [16] This is a useful example of why students must distinguish a
+political proposal from enacted legislation.
+
+As at 18 November 2026, a separate Government Bill titled the References to Tiriti o Waitangi/Treaty of
+Waitangi (Standardisation) Amendment Bill had been introduced and referred to the Justice Committee. The
+parliamentary record described its broad purpose as standardising drafting of descriptive Treaty provisions
+and references in legislation without substantively changing their legal effect. At the date checked, it had not
+completed the parliamentary stages required to become law. Its status may change after this edition. [17]
+
+  HOW TO DESCRIBE THIS ACCURATELY
+  Do not say “the Treaty Principles Act” when referring to a Bill that did not pass. Do not treat the 2026
+  standardisation Bill as enacted law. Use the Parliament Bills page to check its current progress.
+
+8.7 Treaty settlements
+Treaty settlements are negotiated arrangements between the Crown and Māori claimant groups addressing
+historical grievances. Settlements commonly involve acknowledgements and apologies, cultural redress,
+commercial redress and statutory mechanisms. Their terms are often implemented through settlement
+legislation. A settlement is not a complete historical reversal or an automatic resolution of every Treaty issue;
+it is a legally structured response to identified claims and negotiated terms.
+
+8.8 What a beginner should read
+  The English and Māori texts of the Treaty, in reliable official reproductions.
+  The Treaty of Waitangi Act 1975, especially ss 4–8 and the special recommendation provisions.
+  The Lands Case: New Zealand Māori Council v Attorney-General [1987] 1 NZLR 641.
+  The Waitangi Tribunal’s reports on a relevant historical claim or inquiry.
+  The Cabinet Manual 2023, Appendix A, for an executive-government account of the Treaty’s
+    constitutional place.
+
+STARTING SOURCES Treaty of Waitangi Act 1975 [8] | New Zealand Māori Council v Attorney-General [1987] 1 NZLR 641 |
+Parliament: Treaty Principles Bill status [16] | Parliament: 2026 standardisation Bill [17]
+
+PART IV
+
+SOURCES OF LAW,
+COURTS AND LEGAL
+REASONING
+Where rules come from, how judges use earlier decisions, and how to find the law that
+applies.
+
+This part builds the concepts and practical tools needed for the chapters that follow.
+
+CHAPTER 9 | Sources of New Zealand Law
+Learn the hierarchy and interaction of Acts, regulations, common law, equity, tikanga and international
+law.
+
+9.1 The two principal sources
+New Zealand has two principal sources of domestic law: legislation and common law. Legislation is made by
+Parliament or by authorised bodies exercising delegated law-making power. Common law is developed
+through judicial decisions. The two sources interact constantly. An Act may codify, modify or replace
+common law. A court may interpret legislation against the background of existing legal principles. [1]
+
+9.2 Primary legislation: Acts of Parliament
+An Act is primary legislation enacted through Parliament. It may create legal rights and obligations, establish
+institutions, confer powers on ministers or agencies, create offences, regulate industries or set procedures.
+Each Act has a title, year and public Act number. For example, the Companies Act 1993 is a primary statute
+governing companies.
+
+An Act may contain Parts, subparts, sections, subsections, paragraphs and schedules. The section is often the
+basic unit of reference. A citation such as “s 10(1)(a)” means section 10, subsection (1), paragraph (a). The
+exact format depends on the drafting structure.
+
+9.3 Secondary or delegated legislation
+Parliament cannot write every operational detail into every Act. It may delegate limited law-making power to
+the Executive or another body. Regulations, rules, orders and notices made under delegated authority are
+forms of secondary legislation. The enabling Act must authorise the instrument and define its scope.
+
+Delegated legislation is legally important and can affect individuals just as primary legislation does. But a
+regulation cannot lawfully exceed the power granted by its enabling Act. A court may review whether the
+maker stayed within the statutory authority. The Legislation Act 2019 and the Secondary Legislation Act
+2021 are important parts of the modern framework for identifying, publishing and managing secondary
+legislation.
+
+9.4 Common law and precedent
+Common law is developed through decisions of courts. A judgment may apply an existing rule, clarify its
+meaning or develop it in response to a new factual or legal problem. The doctrine of precedent, often called
+stare decisis, supports consistency: lower courts ordinarily follow applicable legal principles established by
+higher courts.
+
+9.5 Equity
+Equity developed historically to address situations where strict common law rules did not provide an
+adequate response. It includes principles and remedies such as trusts, fiduciary duties, equitable
+compensation, injunctions, specific performance and relief against unconscionable conduct. Modern New
+Zealand courts administer common law and equity within the contemporary legal system, but the concepts
+remain analytically distinct.
+
+9.6 Tikanga as a source of legal reasoning
+Tikanga may be relevant in different ways: as customary law, as a source of values informing legal reasoning,
+or as law recognised and applied in a particular legal context. The Law Commission’s He Poutama provides a
+useful conceptual map. The precise question is not simply “Is tikanga law?” but “What is the relevant tikanga,
+how is it established, and what role does it have in this particular legal issue?”
+
+9.7 International law and domestic law
+International law governs relationships among states and other international actors. Treaties create
+international obligations for states that become parties to them. But ratifying a treaty does not automatically
+make every treaty provision directly enforceable in a New Zealand court. New Zealand generally follows a
+dualist approach: domestic implementation may be needed before treaty rules become directly part of
+domestic law.
+
+International law may still matter domestically. Courts may presume that Parliament did not intend to
+legislate contrary to New Zealand’s international obligations unless the legislation clearly indicates otherwise.
+International materials may also inform interpretation, policy and the development of law where legally
+relevant. Always distinguish the international obligation from a domestic cause of action.
+
+9.8 How sources interact: a practical example
+  WORKED EXAMPLE
+  A regulator issues a direction to a financial services business. The enabling Act gives the regulator power
+  to issue directions in specified circumstances. Regulations explain reporting details. A court decision
+  interprets the statutory test. The business may argue that the direction exceeded the Act, that the
+  regulator misunderstood the legal test, or that the required procedure was not followed. The answer may
+  require legislation, regulations, precedent and administrative law to be read together.
+
+9.9 Where to find authoritative sources
+The official New Zealand Legislation website is the authoritative online home for Acts, Bills and secondary
+legislation. It includes current Acts and, for many statutes, earlier versions and amendment histories. The
+website explains that its content is maintained by the Parliamentary Counsel Office under the Legislation Act
+2019. [1]
+
+  Use legislation.govt.nz for Acts, regulations, Bills, commencement information and amendment histories.
+  Use the Courts of New Zealand website for published appellate judgments and court information.
+
+  Use the relevant tribunal or agency website for decisions and official guidance within its jurisdiction.
+  Use academic databases and commentaries to locate and understand analysis, but verify legal
+       propositions against primary sources.
+
+STARTING SOURCES New Zealand Legislation: About this website [1] | Legislation Act 2019 [18] | Law Commission, He Poutama
+[13]
+
+CHAPTER 10 | Case Law and Judicial Precedent
+How courts use earlier decisions, what binds a later court, and how to read a judgment.
+
+10.1 What is a precedent?
+A precedent is an earlier judicial decision that may guide or bind a court deciding a later case. The doctrine of
+precedent is central to common law systems. It promotes consistency, predictability and legal development
+through reasoned decisions.
+
+10.2 The court hierarchy matters
+A decision of a higher court generally binds a lower court on the legal principle necessary to decide the case,
+where the relevant issue is the same or materially similar. The Supreme Court’s decisions bind all lower
+courts. Court of Appeal decisions bind lower courts. The position of decisions from courts of coordinate or
+lower status is more nuanced and may be persuasive rather than binding.
+
+10.3 Ratio decidendi and obiter dicta
+ Term                    Meaning                                                  How to use it
+ Ratio decidendi         The legal principle necessary to the court’s decision.   Identify this when explaining the binding rule from
+                                                                                  a case.
+ Obiter dictum / dicta   A judicial observation that is not necessary to          It may be persuasive or influential but is not
+                         resolve the case.                                        normally binding in the same way.
+ Holding / decision      What the court decided in the case.                      Record the outcome, but do not mistake the
+                                                                                  outcome for the legal reasoning.
+ Distinguishing          Explaining why an earlier case does not control          Use this when a case appears relevant but is not
+                         because material facts or legal issues differ.           truly on point.
+ Overruling              A higher court rejects an earlier legal principle.       Check whether the earlier rule remains
+                                                                                  authoritative.
+
+10.4 Binding and persuasive authority
+Binding authority must ordinarily be followed by the court. Persuasive authority may be considered but need
+not be followed. A decision from a higher New Zealand court is generally binding on lower courts. Decisions
+from courts in other common law jurisdictions, such as Australia or the United Kingdom, may be persuasive,
+depending on the legal issue and context. Foreign decisions do not automatically become New Zealand law.
+
+10.5 A method for reading a judgment
+ 6. Read the case name, court, date and citation. Confirm that it is the correct decision and note whether it is
+    an appeal.
+ 7. Read the summary or headnote, if one is provided, to orient yourself. Do not treat a headnote as the
+    judgment itself.
+ 8. Identify the material facts: facts that matter to the legal question.
+ 9. Write down the legal issue or issues the court needed to decide.
+
+ 10.      Identify the relevant legislation and prior cases.
+ 11.      Follow the court’s reasoning. Note where judges agree and disagree.
+ 12.      State the outcome and extract the ratio decidendi as carefully as possible.
+ 13.      Ask whether the decision remains good law and whether a later case has distinguished or overruled
+    it.
+
+10.6 Reading a New Zealand citation
+Take R v Hansen [2007] NZSC 7 as an example. “R” refers to the Crown in a criminal case. “[2007]” is the year.
+“NZSC” identifies the New Zealand Supreme Court. “7” is the decision number in that year’s neutral citation
+series. A report citation may look different, for example “[1987] 1 NZLR 641”, where NZLR refers to the New
+Zealand Law Reports and the remaining details identify volume and page.
+
+10.7 Landmark cases for a beginner
+ Case                                               Core topic                         Why it is studied
+ Fitzgerald v Muldoon [1976] 2 NZLR 615             Rule of law and executive          Shows that the executive cannot suspend an Act
+                                                    power.                             without lawful authority.
+ New Zealand Māori Council v Attorney-General       Treaty principles.                 Landmark interpretation of a statutory Treaty clause in
+ [1987] 1 NZLR 641                                                                     the State-Owned Enterprises Act.
+ Simpson v Attorney-General [Baigent’s Case]        NZBORA remedies.                   Recognised public law damages as a possible remedy
+ [1994] 3 NZLR 667                                                                     for breach of protected rights.
+ R v Hansen [2007] NZSC 7                           Rights-consistent                  Explains the relationship between sections 5 and 6 of
+                                                    interpretation.                    NZBORA.
+ Attorney-General v Taylor [2018] NZSC 104          Declarations of inconsistency.     Confirms that courts can make declarations that
+                                                                                       legislation is inconsistent with NZBORA.
+ Ellis v R [2022] NZSC 114                          Tikanga and common law.            Shows tikanga’s relevance to contemporary common
+                                                                                       law reasoning.
+
+10.8 A one-page case brief template
+ Field                                          Your notes
+ Case name and citation
+ Court and date
+ Material facts
+ Legal issue
+ Legislation and earlier cases
+ Arguments of the parties
+ Court’s reasoning
+ Ratio decidendi
+ Obiter dicta worth noting
+ Outcome and orders
+ Why the case matters
+ Later treatment / current status
+
+  A COMMON MISTAKE
+  “The Supreme Court decided X, so every sentence in the judgment is binding.” This is incorrect. You need
+  to identify the ratio and understand how the court reached it. A multi-judge decision may contain
+  different reasons, concurring opinions and separate views.
+
+STARTING SOURCES Ministry of Justice: role of courts [10] | Courts of New Zealand: Ellis v R [19] | New Zealand Law Reports and
+neutral citations
+
+CHAPTER 11 | Statutory Interpretation: How to
+Read an Act
+A practical guide to finding the relevant section, understanding the text and applying the law to facts.
+
+11.1 Why interpretation is necessary
+Legislation is written in general language so it can apply to many situations. A dispute arises when the words
+are unclear, the facts are unusual, two provisions appear to overlap, or the parties disagree about the purpose
+of the rule. Statutory interpretation is the process of identifying the meaning of legislation and applying it to
+the issue before the decision-maker.
+
+11.2 The modern starting point: section 10 of the Legislation Act 2019
+Section 10(1) of the Legislation Act 2019 states that the meaning of legislation must be ascertained from its
+text and in the light of its purpose and context. This is a core interpretive instruction. The purpose may be
+expressed in the Act, but s 10(2) makes clear that the method applies whether or not the purpose is stated in
+the legislation. Section 10(3)–(4) explains that text includes indications provided by the legislation, including
+headings, diagrams, examples, explanatory material and organisation. [18]
+
+  MEMORISE THE STRUCTURE, NOT JUST THE SECTION NUMBER
+  Text + purpose + context. These are not three unrelated boxes. They are read together to work out the
+  meaning of the legislation.
+
+11.3 A practical reading sequence
+ 14.    Start with the exact section that appears to govern the issue. Do not rely on a search-result snippet.
+ 15.    Read the section in full, including every subsection and paragraph.
+ 16.    Check the definitions section. A word may have a special statutory meaning.
+ 17.    Read the surrounding sections and the relevant Part or subpart. A section rarely operates in isolation.
+ 18.    Read the purpose provision and any relevant preamble or statutory structure.
+ 19.    Check cross-references to other Acts, regulations and schedules.
+ 20.    Find relevant judgments interpreting the provision or similar language.
+ 21.    Apply the text, purpose and context to the actual facts. Explain why one interpretation fits better
+    than another.
+
+11.4 Definitions, exceptions and cross-references
+A defined term can change the ordinary meaning of a word. For example, an Act may define “employee”,
+“financial product”, “officer” or “personal information” in a way that controls the application of the statute. A
+definition may also include or exclude specific categories.
+
+Exceptions matter. A provision may create a general duty but then provide an exception, defence, exemption
+or qualification. A lawyer must identify the whole statutory scheme, not only the sentence that seems to
+support a preferred result.
+
+11.5 Rights-consistent interpretation under NZBORA
+Section 6 of the New Zealand Bill of Rights Act 1990 requires a meaning consistent with the rights and
+freedoms in the Act to be preferred where an enactment can be given such a meaning. Section 4 says a court
+cannot refuse to apply an enactment merely because it is inconsistent with NZBORA. Section 5 provides that
+rights may be subject only to reasonable limits prescribed by law that can be demonstrably justified in a free
+and democratic society.
+
+These sections work together. Section 6 encourages a rights-consistent interpretation where the statutory
+language can bear it. Section 4 prevents courts from invalidating or refusing to apply primary legislation
+solely on the basis of inconsistency. Section 5 provides the framework for assessing justified limits on rights.
+These provisions are central to R v Hansen [2007] NZSC 7.
+
+11.6 Worked example: a public park rule
+  HYPOTHETICAL STATUTE
+  “A person must not operate a motor vehicle in a public park.” A dispute arises about a mobility device, a
+  maintenance vehicle and a remote-controlled model vehicle.
+
+A careful analysis would ask: Does the Act define “motor vehicle”? Is there a separate definition in an
+incorporated transport statute? What is the purpose of the park rule? Are authorised service vehicles
+excepted? Does the provision apply to every device with a motor, or only vehicles used for transport? What
+do the surrounding provisions say? A lawyer should not assume that the answer is obvious from the ordinary
+meaning of “motor”.
+
+11.7 Presumptions and interpretive tools
+Courts may use established interpretive principles and presumptions, but these are not mechanical shortcuts.
+Examples include the presumption against retrospectivity, the presumption that Parliament does not intend
+to remove fundamental rights without clear language, and the need to read provisions consistently within the
+statutory scheme. The current Legislation Act 2019 contains general interpretation provisions, including rules
+about temporal application and general definitions. Always check the current text.
+
+11.8 How to write an interpretation paragraph
+A good paragraph identifies the provision, states the relevant words, explains the statutory purpose and
+context, identifies any competing interpretation, and then explains why one reading is preferable. Avoid
+simply writing “the section clearly means…” without showing the reader how you reached that conclusion.
+
+STARTING SOURCES Legislation Act 2019, s 10 [18] | New Zealand Bill of Rights Act 1990, ss 4–6 [20] | R v Hansen [2007] NZSC 7
+[21]
+
+CHAPTER 12 | Courts, Tribunals and the
+Administration of Justice
+Understand the court hierarchy, specialist jurisdictions, appeals, proof and judicial independence.
+
+12.1 What courts do
+Courts resolve legal disputes, enforce criminal law, protect rights, interpret legislation and ensure public
+agencies remain within the law. They hear evidence, identify the relevant law, apply it to the facts and issue
+judgments or orders. Courts must be independent and impartial. [10]
+
+12.2 The general court hierarchy
+   Court                   General role                                  Beginner’s description
+   Supreme Court           Final appellate court.                        The highest court; hears a limited number of appeals,
+                                                                         generally where leave is required.
+   Court of Appeal         Appellate court.                              Reviews decisions from lower courts and develops
+                                                                         authoritative legal principles.
+   High Court              Superior court of general jurisdiction.       Hears serious civil and criminal cases, appeals and
+                                                                         judicial review proceedings.
+   District Court          Major trial-level court.                      Hears a large volume of criminal and civil matters, with
+                                                                         jurisdiction set by statute.
+
+A court hierarchy is not a simple ladder in which every case automatically moves upward. Appeal rights, time
+limits, leave requirements and the destination court depend on the type of decision and the applicable statute
+or rules. The Supreme Court does not rehear every case simply because a party is unhappy with the outcome.
+
+12.3 Specialist courts and tribunals
+New Zealand also has specialist courts and tribunals. Examples include the Employment Court, Environment
+Court, Māori Land Court, Māori Appellate Court, Family Court, Youth Court and Coroners Court. The
+Waitangi Tribunal is a specialist statutory tribunal, not a court in the ordinary appellate hierarchy. The
+Disputes Tribunal provides a comparatively accessible forum for certain lower-value civil disputes.
+
+A specialist body has only the jurisdiction conferred by statute. You must ask: what Act created it, what
+matters can it hear, what remedies can it grant, and what appeal or review route exists?
+
+12.4 Appeals and judicial review are different
+   Appeal                                                            Judicial review
+   Usually challenges a decision on grounds provided by the          Examines the legality of a public decision or decision-
+   relevant appeal statute or procedural rules.                      making process.
+   May allow a court to reconsider findings or legal                 Does not ordinarily let the court simply substitute its
+   conclusions, depending on the appeal type.                        preferred policy decision.
+   The appeal court’s powers depend on the statutory                 The court asks whether the public body acted within legal
+   scheme.                                                           authority and followed applicable legal requirements.
+
+12.5 Evidence and standards of proof
+Evidence is the material a court considers when deciding what happened and whether the legal requirements
+are satisfied. Evidence law regulates matters such as relevance, admissibility, hearsay, privilege and the way
+evidence may be used.
+
+In civil cases, the usual standard is the balance of probabilities: the court must be satisfied that the fact is
+more likely than not. In criminal cases, the prosecution must prove the elements of the offence beyond
+reasonable doubt. The criminal standard is higher because a conviction may result in serious consequences,
+including imprisonment. Specific statutes may create exceptions or reverse burdens for particular matters, so
+the general rule should not be applied without checking the relevant law.
+
+12.6 Judicial independence and open justice
+Judicial independence protects the ability of judges to decide cases impartially. Open justice is the general
+principle that court proceedings and decisions should be open to public scrutiny, subject to lawful exceptions
+such as suppression orders, protection of children, national security or other statutory restrictions. These
+principles support confidence in the justice system.
+
+12.7 What happens in a civil case?
+ 22.     A claimant files a proceeding identifying the claim and the remedy sought.
+ 23.     The defendant responds. The parties identify disputed facts and legal issues.
+ 24.     The case may involve disclosure, interlocutory applications, settlement discussions, mediation or
+    other case-management steps.
+ 25.     If the dispute is not resolved, evidence is presented at a hearing or trial.
+ 26.     The judge applies the relevant law and issues a judgment and, if appropriate, orders.
+ 27.     A party may appeal if a legal appeal route exists and the relevant requirements are met.
+
+12.8 What happens in a criminal case?
+A criminal case generally begins with an investigation and a charging decision. The defendant is informed of
+the charge and the criminal procedure rules govern the next steps. Depending on the offence and the
+defendant’s election or statutory framework, the case may be dealt with in the District Court or a higher
+court. The prosecution must prove the charge beyond reasonable doubt. If the defendant is convicted, the
+court determines the appropriate sentence under the applicable law.
+
+STARTING SOURCES Ministry of Justice: role of courts [10] | Senior Courts Act 2016 [22] | District Court Act 2016 [23] | Evidence
+Act 2006 [24]
+
+PART V
+
+RIGHTS, PUBLIC POWER
+AND ACCOUNTABILITY
+How individuals are protected, how the state is held to account, and where legal limits
+come from.
+
+This part builds the concepts and practical tools needed for the chapters that follow.
+
+CHAPTER 13 | The New Zealand Bill of Rights Act
+1990
+A practical introduction to the rights protected by NZBORA and the special constitutional approach New
+Zealand takes to rights legislation.
+
+13.1 What is NZBORA?
+The New Zealand Bill of Rights Act 1990 (NZBORA) affirms, protects and promotes fundamental rights and
+freedoms in New Zealand. It reflects New Zealand’s commitment to civil and political rights, including rights
+found in the International Covenant on Civil and Political Rights. It applies to acts of the legislative, executive
+and judicial branches and to public functions in the circumstances described by the Act.
+
+NZBORA is an ordinary Act of Parliament, not an entrenched supreme constitution. This matters because its
+legal consequences differ from those of a bill of rights that authorises courts to invalidate inconsistent
+primary legislation.
+
+13.2 Main categories of rights
+   Category                 Examples in NZBORA                                          What to understand
+   Life and security        s 8 right not to be deprived of life; s 9 freedom from      Protection against grave state interference and
+                            torture or cruel treatment.                                 mistreatment.
+   Personal autonomy        s 11 right to refuse medical treatment.                     Respect for individual choice and bodily integrity.
+   Democratic rights        ss 12–13 electoral rights and freedom of thought,           Participation in democratic society and protection
+                            conscience and religion.                                    of belief.
+   Expression and           ss 14–17 expression, manifestation of religion and          Protection of communication and collective activity.
+   association              belief, peaceful assembly and association.
+   Movement                 s 18 freedom of movement.                                   Protection against unjustified restrictions on
+                                                                                        movement.
+   Equality                 s 19 freedom from discrimination on the grounds in the      Equal treatment and protection from discriminatory
+                            Human Rights Act framework.                                 state conduct.
+   Search and detention     ss 21–23 unreasonable search and seizure, arbitrary         Limits on police and other coercive state powers.
+                            detention, and rights on arrest or detention.
+   Criminal procedure       ss 24–25 rights of people charged with an offence.          Fair-trial protections and minimum standards of
+                                                                                        criminal procedure.
+   Justice and minorities   ss 20 and 27 minority rights and justice rights.            Cultural rights and fair processes in relevant
+                                                                                        decision-making.
+
+13.3 Sections 4, 5 and 6: the constitutional core
+   Provision            Plain-language effect                                            Why it matters
+   Section 4            A court cannot refuse to apply an enactment solely               Primary legislation remains applicable even
+                        because it is inconsistent with NZBORA.                          where an inconsistency exists.
+   Section 5            Rights may be subject to reasonable limits prescribed by         Rights are not all absolute; limits need
+                        law that can be demonstrably justified in a free and             justification.
+                        democratic society.
+   Section 6            Where an enactment can be given a rights-consistent              Courts interpret legislation consistently with
+                        meaning, that meaning must be preferred.                         rights where the language can reasonably bear
+                                                                                         that meaning.
+
+These provisions should be read together. Section 6 does not authorise a court to rewrite a statute. Section 4
+does not mean rights are irrelevant. Section 5 provides a framework for asking whether a limit is justified. The
+analysis depends on the right, the statutory purpose, the nature of the limit and the evidence or reasoning
+offered to justify it.
+
+13.4 A basic rights analysis
+ 28.       Identify the right that is said to be affected.
+ 29.       Identify the state action or legal provision that limits the right.
+ 30.       Ask whether the limitation is prescribed by law and whether the law is sufficiently clear.
+ 31.       Consider the objective of the limitation and whether it is important enough to justify limiting the
+    right.
+ 32.       Consider whether the measure is rationally connected to the objective, whether a less rights-
+    restrictive measure could achieve it, and whether the overall effects are proportionate.
+ 33.       Check whether the statute can be interpreted consistently with the right under s 6, while respecting
+    s 4.
+
+The proportionality analysis is not a mechanical checklist. It is a structured way of evaluating whether a limit
+is demonstrably justified. The exact approach can be refined by the relevant case law.
+
+13.5 Other sections worth knowing
+Section 7 requires the Attorney-General to bring to Parliament’s attention any provision in a Bill that appears
+to be inconsistent with the rights and freedoms in NZBORA. This is an important legislative-stage safeguard.
+It does not itself prevent Parliament from passing the Bill.
+
+Section 19 protects freedom from discrimination on the grounds set out in the Human Rights Act 1993.
+Section 27 protects rights to justice, including natural justice in relevant civil proceedings and rights to
+judicial review of decisions affecting legal rights, obligations or interests.
+
+13.6 Remedies and declarations of inconsistency
+The Act does not create a general power to strike down primary legislation. However, courts have developed
+remedies for certain breaches of rights. In Simpson v Attorney-General [1994] 3 NZLR 667, known as Baigent’s
+Case, the Court of Appeal recognised a public law damages remedy for breach of NZBORA in appropriate
+circumstances. In Attorney-General v Taylor [2018] NZSC 104, the Supreme Court confirmed that courts can
+make a declaration that legislation is inconsistent with NZBORA. A declaration does not itself invalidate the
+legislation.
+
+13.7 The Human Rights Act 1993
+The Human Rights Act 1993 is a major statute addressing discrimination and human rights in New Zealand. It
+identifies prohibited grounds of discrimination and regulates discrimination in specified areas of public life,
+subject to statutory exceptions and qualifications. The Human Rights Commission has functions under the
+Act, including information, education and dispute-resolution functions.
+
+NZBORA and the Human Rights Act are related but different. NZBORA principally addresses fundamental
+rights in relation to state action and public functions within its scope. The Human Rights Act provides a more
+detailed statutory framework for discrimination, including in areas such as employment, education, access to
+public places and provision of goods and services.
+
+  A BEGINNER’S SUMMARY
+  NZBORA is important, but it does not operate like the United States Constitution. It strongly influences
+  interpretation and accountability, yet section 4 preserves the application of Acts of Parliament despite
+  inconsistency.
+
+STARTING SOURCES New Zealand Bill of Rights Act 1990 [20] | Human Rights Act 1993 [25] | R v Hansen [2007] NZSC 7 [21] |
+Attorney-General v Taylor [2018] NZSC 104 [26]
+
+CHAPTER 14 | Administrative Law and Judicial
+Review
+Learn how courts control unlawful exercises of public power without taking over the role of government.
+
+14.1 What is administrative law?
+Administrative law regulates how government departments, ministers, local authorities, regulators and other
+public decision-makers exercise their powers. It is concerned with legality, fair process, proper purpose,
+rationality and accountability.
+
+A public body does not have unlimited authority simply because it is part of government. It must identify the
+legal source of its power and exercise that power within the limits set by legislation and common law.
+
+14.2 What is judicial review?
+Judicial review is a process by which a court examines the legality of a public decision or decision-making
+process. It asks whether the decision-maker acted within the law. It is not ordinarily a merits appeal in which
+the court simply replaces the public body’s decision with the decision it would have preferred.
+
+14.3 Common grounds of review
+  Ground                     Plain-language explanation                                Illustration
+  Lack of legal authority    The decision-maker had no power to do what it did.        An agency imposes a penalty that its Act does
+                                                                                       not authorise.
+  Error of law               The decision-maker applies the wrong legal test or        A regulator treats a discretionary power as
+                             misunderstands the Act.                                   mandatory.
+  Improper purpose           A power is used for a purpose different from the          A licensing power is used to punish a critic
+                             purpose for which it was granted.                         rather than regulate licensing.
+  Relevant and irrelevant    The decision-maker ignores a legally relevant matter      A statute requires consideration of safety, but
+  considerations             or relies on an irrelevant one.                           the agency fails to address it.
+  Procedural unfairness      The required fair process was not followed.               A person is not given a fair opportunity to
+                                                                                       respond where fairness requires it.
+  Unreasonableness /         The decision is outside the range of legally reasonable   A decision has no rational connection to the
+  irrationality              outcomes in the relevant context.                         statutory task.
+  Predetermination / bias    The decision-maker has not genuinely considered the       A person decides a case while appearing to
+                             matter or is not impartial.                               have already made up their mind.
+
+14.4 Procedural fairness and natural justice
+Procedural fairness asks whether the person affected had a fair process. Depending on the context, this may
+include notice of the case to be met, an opportunity to respond, an unbiased decision-maker and reasons or
+disclosure sufficient to make participation meaningful. The content of the duty depends on the statute, the
+nature of the power, the interests affected and the circumstances.
+
+14.5 What can a court do?
+Depending on the legal framework and the case, a court may grant remedies such as a declaration, an order
+setting aside the decision, an order requiring the decision-maker to reconsider the matter lawfully, or other
+relief. Remedies are not automatic. The court considers the nature of the error, practical consequences,
+alternative remedies and the justice of granting relief.
+
+14.6 Worked example: licensing decision
+  EXAMPLE
+  A regulator refuses a licence. The governing Act says the regulator must consider an applicant’s
+  competence, financial capacity and compliance history. The refusal letter relies only on an unrelated
+  political statement made by the applicant. A judicial review claim might argue that the regulator relied on
+  an irrelevant consideration or used the power for an improper purpose. The court would examine the
+  statute, decision record, relevant evidence and applicable review principles.
+
+14.7 What judicial review is not
+  It is not an automatic second hearing of all the evidence.
+  It is not a general right to have a judge choose the policy the judge personally prefers.
+  It is not available only because a person is disappointed by a decision.
+  It does not usually allow the court to disregard the statutory limits on its own powers.
+
+STARTING SOURCES Senior Courts Act 2016 [22] | Judicial Review Procedure Act 2016 [27] | NZBORA 1990, s 27 [20]
+
+CHAPTER 15 | Transparency, Privacy and Public
+Accountability
+Government must be accountable, but individuals also have privacy and information rights.
+
+15.1 Accountability is part of constitutional government
+Democratic government requires more than elections. People need ways to understand government
+decisions, question public authorities and challenge unlawful conduct. New Zealand uses parliamentary
+scrutiny, courts, Ombudsmen, audit mechanisms, official information rights, privacy protections and public
+consultation to support accountability.
+
+15.2 Official information and the Official Information Act 1982
+The Official Information Act 1982 (OIA) supports access to information held by government departments and
+ministers. It is based on the principle that information should be made available unless there is good reason
+under the Act to withhold it. The OIA includes withholding grounds and public-interest considerations. It is
+not a rule that every government document must always be released.
+
+A person making an official information request should identify the information sought clearly. Agencies must
+respond within statutory timeframes, subject to the Act. A refusal or delay may be reviewed through the
+Ombudsman process.
+
+15.3 Privacy Act 2020
+The Privacy Act 2020 regulates how agencies collect, hold, use and disclose personal information. It includes
+information privacy principles and gives individuals rights relating to access to and correction of personal
+information. The Act also creates obligations for agencies and mechanisms for investigating privacy
+complaints.
+
+Privacy and transparency are not opposites. A public body may have to release official information while
+protecting personal information or applying a statutory withholding ground. The correct answer depends on
+the specific information, the Act and the relevant exceptions.
+
+15.4 Ombudsmen
+The Ombudsman is an independent officer of Parliament with functions that include investigating complaints
+about administrative conduct and reviewing decisions to withhold official information under the OIA and
+Local Government Official Information and Meetings Act 1987. The Ombudsman is an important
+accountability institution, especially where a person does not need or cannot afford ordinary court litigation.
+
+15.5 Why these statutes matter to commercial and regulatory work
+Businesses and regulated entities may hold personal information, respond to regulator information requests,
+make official information requests about policy or licensing decisions, and interact with public agencies.
+Understanding privacy, information disclosure and public accountability helps lawyers advise on compliance,
+governance and dispute strategy.
+
+STARTING SOURCES Official Information Act 1982 [28] | Privacy Act 2020 [29] | Ombudsmen Act 1975 [30]
+
+PART VI
+
+THE MAJOR BRANCHES
+OF NEW ZEALAND LAW
+A first map of the subjects you will encounter in legal study, work and everyday life.
+
+This part builds the concepts and practical tools needed for the chapters that follow.
+
+CHAPTER 16 | Civil Law and the Core Private-Law
+Subjects
+Contracts, torts, property, equity, trusts and the legal relationships that govern private life and
+commerce.
+
+16.1 Contract law
+A contract is an agreement that the law recognises as legally enforceable. Contract law governs when
+agreements are formed, what their terms mean, what happens when a party fails to perform and what
+remedies may be available. A typical introductory analysis asks whether there was an offer, acceptance,
+consideration or another recognised basis of enforceability, intention to create legal relations, certainty of
+terms and capacity.
+
+New Zealand contract law is found in common law, equity and statutes. The Contract and Commercial Law
+Act 2017 consolidates several important areas of contract and commercial legislation, including contractual
+privity, mistakes, cancellation, frustrated contracts, sale of goods, electronic transactions and other matters. It
+does not replace the need to study common law principles and other consumer statutes.
+
+16.2 A simple contract example
+  EXAMPLE
+  A business emails a supplier offering to buy 500 units at a stated price, delivery date and quality
+  specification. The supplier accepts without qualification. The parties then disagree about whether the
+  order is binding. A lawyer examines whether an offer was made, whether acceptance was communicated,
+  whether the parties intended legal relations, whether the terms are sufficiently certain and whether any
+  statutory rules apply.
+
+16.3 Tort law and negligence
+A tort is a civil wrong that may give rise to a remedy. Negligence is a major tort. A simplified negligence
+analysis asks whether the defendant owed the claimant a duty of care, breached the applicable standard of
+care, caused the relevant harm and whether the loss is legally recoverable. New Zealand tort law is distinctive
+because the accident compensation scheme under the Accident Compensation Act 2001 generally bars many
+personal injury damages claims for covered personal injuries, subject to statutory exceptions and the precise
+nature of the claim.
+
+16.4 Property law
+Property law deals with rights and interests in land and personal property. It includes ownership, possession,
+leases, mortgages, easements, covenants, security interests and transfers. New Zealand land law includes the
+Land Transfer Act 2017, Property Law Act 2007 and a distinct statutory framework for Māori land.
+
+Property is not always an absolute right to do anything with an asset. Ownership may be limited by planning
+law, environmental rules, lease terms, security interests, easements, trusts and other legal obligations.
+
+16.5 Equity, trusts and fiduciary duties
+A trust separates legal title from beneficial interests. A trustee holds property and must manage it for
+beneficiaries or a permitted purpose in accordance with the trust’s terms and the law. The Trusts Act 2019 is
+a central statute. It contains trustee duties, default and mandatory duties, powers, disclosure provisions and
+other rules.
+
+A fiduciary duty arises in certain relationships where one person undertakes to act for or on behalf of another
+in circumstances giving rise to duties of loyalty. Directors, trustees, agents and other people may owe
+fiduciary duties depending on the legal relationship. A fiduciary must manage conflicts of interest and must
+not make unauthorised profits in breach of duty.
+
+16.6 Employment law
+Employment law regulates the relationship between employers and employees. The Employment Relations
+Act 2000 is central. It emphasises good faith in employment relationships and provides frameworks for
+personal grievances, collective bargaining, mediation and the Employment Relations Authority and
+Employment Court. Other statutes address minimum entitlements, holidays, health and safety, and
+discrimination.
+
+16.7 Family law
+Family law deals with legal relationships and responsibilities within families. It includes marriage and civil
+union, separation, care of children, guardianship, parenting orders, protection from family violence,
+relationship property and child support. Family law often combines private disputes with important public
+interests, particularly the safety and welfare of children.
+
+16.8 Consumer law
+Consumer law protects consumers and regulates trading conduct. The Fair Trading Act 1986 addresses
+misleading or deceptive conduct, false representations and unfair practices. The Consumer Guarantees Act
+1993 creates guarantees for goods and services supplied to consumers, subject to statutory conditions and
+exclusions. A business must consider both contract terms and statutory consumer obligations.
+
+STARTING SOURCES Contract and Commercial Law Act 2017 [31] | Trusts Act 2019 [32] | Employment Relations Act 2000 [33] |
+Fair Trading Act 1986 [34] | Consumer Guarantees Act 1993 [35]
+
+CHAPTER 17 | Criminal Law and Criminal Procedure
+Understand what makes conduct criminal, how offences are proved, and the basic route through the
+criminal courts.
+
+17.1 What is a crime?
+A crime is conduct prohibited by criminal law and subject to public prosecution and criminal sanctions. The
+state prosecutes because an offence is treated as a public wrong, even though a victim may be directly
+affected. Criminal law is not simply a more serious version of a civil claim; it has different purposes,
+procedures, burdens and consequences.
+
+17.2 Elements of an offence
+Many offences require proof of a prohibited act or omission (often called the actus reus) and a required
+mental element (often called the mens rea). The exact elements depend on the wording of the offence. Some
+offences require intention, knowledge, recklessness or another mental state. Some are strict or absolute
+liability offences, where the statutory framework changes the role of fault or available defences.
+
+Do not assume every crime requires proof of intention. Read the exact offence provision and the relevant
+case law. The Crimes Act 1961 is a central statute, but many offences are created in other Acts.
+
+17.3 The burden and standard of proof
+The prosecution generally carries the burden of proving the elements of the offence beyond reasonable
+doubt. The standard is deliberately high because a criminal conviction may result in imprisonment, stigma and
+significant restrictions on liberty. Some statutes create particular defences or reverse-onus provisions, so the
+exact statute must be checked.
+
+17.4 Defences
+A defence may deny an element of the offence or provide a legal reason why criminal responsibility does not
+follow. Examples across the criminal law include self-defence, insanity, automatism, compulsion and other
+statutory or common law defences. The availability and test for a defence depend on the offence and the
+relevant law.
+
+17.5 Criminal procedure
+The Criminal Procedure Act 2011 provides the principal procedural framework for criminal cases. It addresses
+matters such as charging documents, pleas, case management, trials, sentencing processes and appeals. The
+Evidence Act 2006 governs the admissibility and use of evidence. The rights of people arrested, detained or
+charged are also protected by NZBORA.
+
+17.6 A simplified criminal process
+ 34.     Investigation: police or another authorised agency gathers information and evidence.
+ 35.     Charging decision: an authorised prosecutor decides whether to file a charge under the applicable
+    prosecution framework.
+ 36.     First appearance and plea: the defendant is brought before the court and the charge is addressed.
+ 37.     Case management: disclosure, applications, witness issues and trial preparation take place.
+ 38.     Trial or resolution: the prosecution must prove the case, or the matter may resolve through a plea or
+    other lawful process.
+ 39.     Decision and sentence: if guilt is proved, the court determines the appropriate sentence under the
+    governing law.
+
+17.7 Sentencing and purposes
+Sentencing may pursue several purposes, including accountability, denunciation, deterrence, rehabilitation,
+protection of the community and reparation. The Sentencing Act 2002 provides a statutory framework. The
+court must consider the offence, the offender, victims, statutory purposes and principles, and any relevant
+aggravating or mitigating factors.
+
+17.8 Rights of accused persons
+NZBORA protects important criminal procedure rights, including rights on arrest and detention, the right to
+consult and instruct a lawyer, the right to be informed of the reason for arrest, the right to be presumed
+innocent, the right to a fair trial and minimum standards of criminal procedure. Learn ss 23–25 of NZBORA as
+a starting point.
+
+STARTING SOURCES Crimes Act 1961 [36] | Criminal Procedure Act 2011 [37] | Evidence Act 2006 [24] | Sentencing Act 2002 [38]
+| NZBORA 1990, ss 23–25 [20]
+
+CHAPTER 18 | Company, Commercial and Financial
+Services Law
+A first look at the legal framework for businesses, directors, markets, financial products and anti-money
+laundering.
+
+18.1 Why commercial law matters
+Commercial law provides the legal infrastructure for business activity. It governs companies, contracts, sales,
+finance, consumer protection, competition, financial products, disclosure, market conduct and regulatory
+compliance. A company operating in New Zealand may be subject to several overlapping regimes at once.
+
+18.2 Company law: Companies Act 1993
+The Companies Act 1993 is the principal statute governing companies. It addresses incorporation, separate
+legal personality, company powers, shares, directors, shareholder rights, company records, distributions,
+insolvency-related matters and other aspects of corporate life.
+
+A company is legally separate from its shareholders. This means the company owns its assets and incurs its
+liabilities in its own name. Shareholders own shares, not the company’s individual assets. This concept is
+often called separate legal personality.
+
+18.3 Directors’ duties
+Directors manage or supervise the management of a company and owe statutory duties. Important
+provisions include the duty to act in good faith and in what the director believes to be the best interests of
+the company (s 131), the duty to exercise powers for a proper purpose (s 133), the duty to comply with the
+Act and the constitution (s 134), the duty of care (s 137), and rules governing reckless trading and obligations
+(ss 135–136). The exact legal analysis depends on the facts, company type and statutory wording.
+
+  EXAMPLE
+  A director causes a company to enter a transaction that benefits the director personally but exposes the
+  company to serious risk. The legal issues may include conflicts of interest, disclosure, proper purpose,
+  good faith and the statutory duties in the Companies Act. A lawyer must examine the director’s role, the
+  company’s interests, the transaction and the Act’s exact requirements.
+
+18.4 Contract and consumer-facing commercial conduct
+Businesses enter contracts with suppliers, customers, employees, lenders and service providers. They must
+also comply with consumer and trading statutes. The Contract and Commercial Law Act 2017, Fair Trading
+Act 1986 and Consumer Guarantees Act 1993 are foundational starting points, although other industryspecific legislation may apply.
+
+18.5 Competition law: Commerce Act 1986
+The Commerce Act 1986 is the principal competition statute. It regulates anti-competitive conduct, including
+restrictive trade practices and mergers that substantially lessen competition. The Commerce Commission is a
+major enforcement body. Competition law asks whether business conduct harms the competitive process
+and consumers, not simply whether a competitor has been disadvantaged.
+
+18.6 Financial markets: Financial Markets Conduct Act 2013
+The Financial Markets Conduct Act 2013 (FMCA) regulates important aspects of financial products and
+financial markets. It includes requirements concerning offers of financial products, disclosure, fair dealing,
+managed investment schemes, market services and other matters. It is not a complete code of every financial
+service obligation. The correct analysis may also involve regulations, exemptions, licence conditions, market
+rules and other Acts.
+
+18.7 Financial regulators and their roles
+  Institution                        Broad role                                              Beginner’s reminder
+  Financial Markets Authority        Conduct regulator for financial markets and financial   It administers and enforces important parts of
+  (FMA)                              services within its statutory mandate.                  the FMCA and other financial legislation.
+  Reserve Bank of New Zealand        Central bank and prudential regulator for specified     Its prudential and financial stability functions
+  (RBNZ)                             financial institutions and systems.                     are distinct from conduct regulation.
+  Commerce Commission                Competition and consumer regulator.                     Administers competition and consumer
+                                                                                             protection regimes under statutes such as the
+                                                                                             Commerce Act and Fair Trading Act.
+  Department of Internal Affairs     AML/CFT supervisor for specified reporting entities     AML/CFT supervision is divided among
+  (DIA)                              and other functions.                                    supervisors according to the statutory
+                                                                                             framework.
+  Ministry of Business, Innovation   Policy, legislation and administration across           Not every regulator is part of MBIE;
+  and Employment (MBIE)              business, employment and market areas.                  institutional roles differ.
+
+18.8 Anti-money laundering and countering financing of terrorism
+The Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (AML/CFT Act) places
+obligations on reporting entities within its scope. Depending on the business and sector, obligations may
+include customer due diligence, record-keeping, suspicious activity reporting, prescribed transaction
+reporting, risk assessment, compliance programmes and independent audits. The exact obligations differ by
+reporting entity type and the statutory framework.
+
+New Zealand has a multi-supervisor AML/CFT model. The Reserve Bank, Financial Markets Authority and
+Department of Internal Affairs supervise different categories of reporting entities. A lawyer must first classify
+the entity and relevant service before deciding which regulator and obligations apply.
+
+18.9 Privacy and financial services
+Financial institutions process sensitive personal information and may have obligations under the Privacy Act
+2020, financial markets legislation, AML/CFT laws, outsourcing requirements, licensing conditions and other
+
+regulatory standards. This is a good example of why compliance is not a single statute exercise. It requires
+mapping the entity, service, client, risk, regulator and applicable laws.
+
+18.10 A beginner’s regulatory analysis checklist
+  Identify the legal entity and whether it is a company, partnership, trust or another structure.
+  Identify the exact service or product being offered.
+  Identify the customer type and where the service is provided.
+  Check whether the activity is licensed, registered, restricted or exempt.
+  Identify the responsible regulator and the enabling statute.
+  Check disclosure, conduct, governance, privacy, AML/CFT and record-keeping obligations.
+  Check current regulations, licence conditions, guidance and commencement dates.
+
+STARTING SOURCES Companies Act 1993 [39] | Commerce Act 1986 [40] | Financial Markets Conduct Act 2013 [41] | AML/CFT
+Act 2009 [42] | Privacy Act 2020 [29]
+
+CHAPTER 19 | Land, Environment and Māori Land
+Understand that land and natural resources sit at the intersection of property, public regulation, tikanga
+and Treaty relationships.
+
+19.1 Land is more than an ordinary asset
+Land is regulated by property law, planning and environmental statutes, infrastructure rules, Māori land law
+and the Treaty relationship. One parcel may be affected by title records, leases, easements, resource
+consents, heritage protections and settlement legislation.
+
+19.2 General land law
+The Land Transfer Act 2017 governs land registration. The Property Law Act 2007 addresses property rights
+and transactions, including leases, mortgages, covenants and enforcement. A registered title does not remove
+public law restrictions or third-party interests.
+
+19.3 Māori land
+The Te Ture Whenua Māori Act 1993 is central to Māori land law. It promotes the retention, use,
+development and control of Māori land by Māori owners, whānau, hapū and descendants. The Māori Land
+Court and Māori Appellate Court have specialist jurisdiction. Ownership, succession and decision-making
+may differ from ordinary freehold structures, so do not assume that general property law explains every
+Māori land issue.
+
+19.4 Environmental regulation
+Environmental law regulates land, water, air, coastlines and natural resources. At this edition’s research cutoff, the framework was in transition. The Resource Management Act 1991 (RMA) remained operative, but
+the Planning Act 2026 and Natural Environment Act 2026 had been enacted on 30 September 2026 to
+replace it and work together. Some provisions commenced immediately; others depend on later Orders in
+Council. [4] [5]
+
+The transition began on 30 October 2026. The RMA continues to apply, subject to targeted amendments,
+while national direction and new planning instruments are prepared. The official roadmap sets staged
+milestones through 2027–2030+, with repeal of the RMA expected only on a specified transition date after
+key regional and local plans reach the required stages. Do not assume every new-system rule already applies
+everywhere. [6] [11]
+
+19.5 Tikanga and environmental relationships
+Kaitiakitanga and mana whenua may be relevant to environmental policy, planning and Treaty obligations.
+Their role depends on the statutory context; they should neither be treated as decorative words nor assumed
+to create an automatic veto in every resource decision.
+
+Application: A developer proposing to build near a wetland may need to consider the current transition-stage
+planning rules, resource consents, freshwater or coastal regulation, property interests, cultural values and any
+applicable Treaty-related statutory duties. A land title alone does not establish that the development is
+lawful.
+
+STARTING SOURCES Te Ture Whenua Māori Act 1993 [43] | Land Transfer Act 2017 [44] | Property Law Act 2007 [45] | Planning
+Act 2026 and Natural Environment Act 2026 [4] [5]
+
+PART VII
+
+THE NEW ZEALAND
+LEGAL METHOD
+How to research, read and reason like a law student rather than memorise legal labels.
+
+This part builds the concepts and practical tools needed for the chapters that follow.
+
+CHAPTER 20 | How to Research New Zealand Law
+Learn a repeatable process for finding the current law and identifying reliable legal authority.
+
+20.1 Start with the legal question
+Good research begins with a precise question. “Tell me about company law” is too broad. “What statutory
+duties does a director owe when considering a related-party transaction?” is more useful because it identifies
+the legal actor, duty and factual context.
+
+20.2 A primary-source-first workflow
+ 40.     Write the issue as a question that can be answered by law.
+ 41.     Identify the likely Act, statutory Part or legal doctrine.
+ 42.     Open the current consolidated Act on legislation.govt.nz.
+ 43.     Check the version date, commencement provisions, amendment history and notes about
+    amendments not yet incorporated.
+ 44.     Read the relevant section and definitions in context.
+ 45.     Search for New Zealand judgments interpreting that section or doctrine.
+ 46.     Check whether a later decision has followed, distinguished or overruled the case.
+ 47.     Use textbooks, journal articles and Law Commission reports to understand the debate and locate
+    further sources.
+ 48.     Write a short conclusion that explains the rule, source, application and uncertainty.
+
+20.3 Official and secondary sources
+  Source type               Examples                                         Best use
+  Primary legal source      Act, regulation, judgment, treaty text, formal   Establish what the law says or what the court
+                            order.                                           decided.
+  Official institutional    Cabinet Manual, regulator guidance, Ministry     Understand institutional practice and
+  guidance                  of Justice pages.                                administrative expectations.
+  Secondary legal source    Textbook, journal article, commentary, law       Understand context, debate, criticism and
+                            reform report.                                   doctrinal development.
+  General internet source   News, blogs, social media, forums.               Locate leads or current debate, but verify
+                                                                             legal claims independently.
+
+20.4 How to check whether legislation is current
+Do not assume that a webpage headed with an Act’s name shows a fully up-to-date legal position. Check the
+“version as at” date and whether amendments are not yet incorporated. If an amendment has been enacted
+but has not commenced, it is not necessarily part of the operative law. If an amendment has commenced but
+is not yet incorporated into the consolidation, you may need to read the amending Act and commencement
+provisions together.
+
+The official legislation portal explains that it publishes current Acts, as-enacted versions and consolidated
+versions, and provides information about what is and is not available. [1]
+
+20.5 How to verify a case
+  Confirm the exact citation and court.
+  Read the judgment itself, not just a search snippet or blog summary.
+  Check the date and whether the decision was later appealed.
+  Search for later treatment and any statutory amendment following the decision.
+  Check whether the proposition you want to cite was actually necessary to the decision.
+
+20.6 A simple research log
+  Date            Question                Primary source checked          What it establishes           Next step
+
+  RESEARCH DISCIPLINE
+  Never write “the law says” when you have only read a news article, a law firm summary or a search-result
+  snippet. Find the Act or judgment that supports the proposition, then use the secondary source to
+  deepen your understanding.
+
+STARTING SOURCES New Zealand Legislation [1] | Courts of New Zealand [19] | Cabinet Manual 2023 [9] | New Zealand Law
+Commission [13]
+
+CHAPTER 21 | Legal Analysis: From Facts to a
+Reasoned Answer
+Use IRAC/ILAC and structured legal writing to explain not merely what you think, but why the law
+supports your conclusion.
+
+21.1 What is legal analysis?
+Legal analysis is the process of identifying a legal issue, finding the applicable legal rules, interpreting those
+rules, applying them to the facts and reaching a reasoned conclusion. It is not the same as stating your
+personal opinion. A convincing answer explains the source of the rule and why the facts satisfy or fail to
+satisfy it.
+
+21.2 IRAC and ILAC
+  Step               Meaning                                       Question to ask
+  Issue              Identify the legal question.                  What exactly must be decided?
+  Rule / Law         State the relevant law and its source.        Which Act, section, case or principle governs?
+  Application        Apply the legal rule to the material facts.   Which facts satisfy or challenge each element?
+  Conclusion         Give a reasoned answer.                       What is the most likely result, and what remains
+                                                                   uncertain?
+
+Some teachers use IRAC (Issue, Rule, Application, Conclusion); others use ILAC (Issue, Law, Application,
+Conclusion). They are practical structures, not legal rules. Use the format your university or supervisor
+expects.
+
+21.3 A worked administrative-law example
+Facts: A public agency refuses to renew a permit. Its statute says it must consider the applicant’s compliance
+history and public safety. The agency’s letter says the permit is refused because the applicant publicly
+criticised the agency.
+
+Issue
+
+Did the agency use its statutory power for an improper purpose or rely on an irrelevant consideration?
+
+Rule
+
+A public decision-maker must act within the scope and purpose of its statutory power. The decision-maker
+must consider matters the statute makes relevant and must not use the power for an improper purpose.
+
+Application
+
+The statute identifies compliance history and public safety as relevant considerations. The stated reason for
+refusal is the applicant’s criticism of the agency. Unless the statute makes that criticism relevant, the agency
+may have relied on an irrelevant consideration or used the power for an improper purpose. The full decision
+
+record would need to be examined to determine whether the letter accurately records the reasons and
+whether other lawful factors were considered.
+
+Conclusion
+
+There is a credible basis for judicial review, but the outcome cannot be determined from the short facts
+alone. The applicant would need to establish the decision, the statutory framework and the actual reasons
+and process.
+
+21.4 The importance of material facts
+Not every fact matters legally. A material fact is one that affects the application of a legal rule. In a contract
+dispute, the date of acceptance may matter; the colour of the office carpet usually will not. In a judicial review
+case, the decision-maker’s reasons and statutory authority may be central. Learn to separate legally relevant
+facts from background detail.
+
+21.5 Writing a strong legal paragraph
+A clear legal paragraph usually follows this pattern: state the proposition, identify its legal authority, explain
+the rule in your own words, connect it to the material facts, and state the consequence. Avoid unsupported
+statements, dramatic language and long quotations that do not advance the analysis.
+
+21.6 Use careful language
+  Less precise                                        More precise
+  “The government broke the law.”                     “The decision may be unlawful because the agency appears to have acted
+                                                      beyond the power conferred by s X.”
+  “This case proves the Treaty overrides              “The case interprets a particular statutory Treaty clause; it does not establish
+  Parliament.”                                        a general rule that the Treaty automatically overrides every Act.”
+  “The judge said this is the law.”                   “The majority held that the relevant legal test was…”
+  “The Bill changed the law.”                         “The Bill proposed to change the law; it had not become an Act as at the date
+                                                      checked.”
+  “The court can cancel any unfair law.”              “The court’s powers depend on the statute and constitutional framework;
+                                                      NZBORA s 4 prevents refusal to apply an enactment solely for inconsistency.”
+
+  THE BEST HABIT
+  Never move from a fact directly to a conclusion without identifying the legal rule that connects them.
+  That connecting step is the heart of legal analysis.
+
+CHAPTER 22 | Building Your Foundation: Study
+Plan, Case Library and Next Steps
+Turn the textbook into a practical course of study and learn what to read after the foundations are
+secure.
+
+22.1 An eight-week foundation programme
+  Week           Study focus                           Tasks
+  1              History and legal foundations         Read Chapters 1–4. Create a timeline from He Whakaputanga to the Constitution Act
+                                                       1986. Explain the difference between Te Tiriti and the English Treaty text.
+  2              Jurisprudence and constitutional      Read Chapters 5–6. Compare natural law and legal positivism. Explain the rule of law
+                 principles                            and separation of powers.
+  3              The constitution and Treaty           Read Chapters 7–8. Read the Cabinet Manual introduction and the Treaty of Waitangi
+                 relationship                          Act 1975.
+  4              Sources, precedent and                Read Chapters 9–11. Practise reading one Act and writing one case brief.
+                 interpretation
+  5              Courts and public law                 Read Chapters 12 and 14–15. Explain the difference between appeal and judicial
+                                                       review.
+  6              Rights and public law                 Read Chapter 13. Work through the relationship among NZBORA ss 4, 5 and 6.
+  7              Substantive law                       Read Chapters 16–19. Make a one-page map of company, contract, criminal, property
+                                                       and regulatory law.
+  8              Legal research and analysis           Read Chapters 20–22. Complete the practice questions and write two IRAC answers.
+
+22.2 A 30-minute daily routine
+ 49.         5 minutes: recall the previous session without looking at the book.
+ 50.         10 minutes: read a short section of the chapter or one primary legal source.
+ 51.         10 minutes: explain the rule in your own words and apply it to a simple example.
+ 52.         5 minutes: write one question you still have and identify the source that could answer it.
+
+22.3 A first case library
+  Case                                                              Why it belongs in your first library
+  Fitzgerald v Muldoon [1976] 2 NZLR 615                            Rule of law and the limits of executive power.
+  New Zealand Māori Council v Attorney-General [1987] 1             Treaty principles and statutory interpretation.
+  NZLR 641
+  Simpson v Attorney-General [1994] 3 NZLR 667                      Remedies for breach of NZBORA.
+  R v Hansen [2007] NZSC 7                                          Rights-consistent interpretation and justified limits.
+  Attorney-General v Taylor [2018] NZSC 104                         Declarations of inconsistency.
+  Ellis v R [2022] NZSC 114                                         Tikanga and the common law.
+
+22.4 A first legislation library
+  Priority                     Act                                                    Why to know it
+  Core constitutional          Constitution Act 1986                                  Structure of the Sovereign, Executive, Legislature and
+                                                                                      Judiciary.
+
+  Priority                Act                                        Why to know it
+  Core constitutional     New Zealand Bill of Rights Act 1990        Fundamental rights and interpretive framework.
+  Core constitutional     Treaty of Waitangi Act 1975                Waitangi Tribunal and Treaty claims.
+  Core constitutional     Electoral Act 1993                         MMP and electoral rules.
+  Core interpretation     Legislation Act 2019                       Interpretation and legislative framework.
+  Public accountability   Official Information Act 1982              Access to official information.
+  Public accountability   Privacy Act 2020                           Personal information obligations and rights.
+  General legal           Crimes Act 1961                            Major criminal offences.
+  General legal           Evidence Act 2006                          Evidence and admissibility.
+  Commercial              Companies Act 1993                         Company structure and directors’ duties.
+  Commercial              Contract and Commercial Law Act 2017       Key commercial and contractual rules.
+  Commercial              Financial Markets Conduct Act 2013         Financial products, markets and conduct.
+  Commercial              AML/CFT Act 2009                           Anti-money laundering compliance.
+
+22.5 Recommended further reading
+The following are serious starting points for deeper study. Confirm edition availability and library access
+before purchasing. These references complement rather than replace primary legal sources.
+
+  Philip A Joseph, Constitutional and Administrative Law in New Zealand (5th ed, 2021). A major advanced
+    reference on the constitution, public power and administrative law.
+  Grant Morris, Law Alive: The New Zealand Legal System in Context (4th ed, 2019). A more accessible
+    introduction to the New Zealand legal system and its social context.
+  New Zealand Law Commission, He Poutama (NZLC SP24, 2023). A specialist study paper on tikanga
+    Māori and the common law.
+  Department of the Prime Minister and Cabinet, Cabinet Manual 2023. An essential official guide to
+    executive government and conventions.
+
+22.6 What to study next
+Once you can explain the constitution, sources of law, precedent and statutory interpretation, move into
+subjects in a deliberate order. A useful next sequence is: (1) contract law, (2) public and administrative law, (3)
+company law, (4) equity and trusts, (5) evidence and civil procedure, and (6) financial markets and regulatory
+compliance. Your eventual specialisation should rest on the ability to find and interpret the law
+independently.
+
+  FINAL LEARNING OBJECTIVE
+  You are beginning to understand New Zealand law when you can take an unfamiliar problem, identify the
+  likely legal field, find the governing Act or case, explain the rule accurately, apply it to the facts and state
+  what further information is needed.
+
+Appendix A: The essential statute shelf
+This list is a study map, not a claim that these are the only important Acts. The subject and legal question
+determine which statute matters. Open the current version on the official New Zealand Legislation website
+and check amendments and commencement provisions.
+
+  Area                    Act                                                    Why it matters
+  Constitution            Constitution Act 1986                                  Core statutory framework for the Sovereign,
+                                                                                 Executive, Parliament and Judiciary.
+  Constitution / rights   New Zealand Bill of Rights Act 1990                    Civil and political rights; interpretation; limits;
+                                                                                 Attorney-General reporting.
+  Treaty                  Treaty of Waitangi Act 1975                            Waitangi Tribunal and statutory framework for Treaty
+                                                                                 claims.
+  Elections               Electoral Act 1993                                     MMP, electoral rights and parliamentary elections.
+  Interpretation          Legislation Act 2019                                   Interpretation and general legislative framework.
+  Executive /             Official Information Act 1982                          Access to official information held by central
+  accountability                                                                 government.
+  Privacy                 Privacy Act 2020                                       Personal information, access and correction, privacy
+                                                                                 breaches and complaints.
+  Human rights            Human Rights Act 1993                                  Discrimination and human rights framework.
+  Public administration   Ombudsmen Act 1975                                     Ombudsman functions and oversight.
+  Criminal                Crimes Act 1961                                        Many core criminal offences and general criminal law
+                                                                                 provisions.
+  Criminal procedure      Criminal Procedure Act 2011                            Criminal process and procedure.
+  Evidence                Evidence Act 2006                                      Admissibility and use of evidence.
+  Sentencing              Sentencing Act 2002                                    Sentencing purposes, principles and procedures.
+  Civil procedure         High Court Rules 2016                                  Procedure for many High Court civil proceedings.
+  Courts                  Senior Courts Act 2016                                 Senior courts and their jurisdiction.
+  Courts                  District Court Act 2016                                District Court structure and jurisdiction.
+  Contract /              Contract and Commercial Law Act 2017                   Key contract and commercial subjects.
+  commercial
+  Companies               Companies Act 1993                                     Company incorporation, governance, directors and
+                                                                                 shareholders.
+  Competition             Commerce Act 1986                                      Competition and restrictive trade practices.
+  Consumer                Fair Trading Act 1986                                  Misleading conduct, false representations and unfair
+                                                                                 practices.
+  Consumer                Consumer Guarantees Act 1993                           Statutory guarantees for consumer goods and
+                                                                                 services.
+  Financial markets       Financial Markets Conduct Act 2013                     Financial products, offers, disclosure and market
+                                                                                 conduct.
+  AML/CFT                 Anti-Money Laundering and Countering Financing of      Customer due diligence, reporting and compliance
+                          Terrorism Act 2009                                     duties for reporting entities.
+  Trusts                  Trusts Act 2019                                        Trustee duties, powers, disclosure and administration.
+  Employment              Employment Relations Act 2000                          Employment relationships, good faith and dispute
+                                                                                 resolution.
+  Land                    Land Transfer Act 2017                                 Land registration.
+  Property                Property Law Act 2007                                  Property transactions, leases, mortgages and related
+                                                                                 matters.
+  Māori land              Te Ture Whenua Māori Act 1993                          Māori land, ownership, retention and Māori Land
+                                                                                 Court matters.
+  Environment             Planning Act 2026 and Natural Environment Act 2026     New planning and environmental framework; phased
+                                                                                 transition, with the RMA continuing to apply during
+                                                                                 the transition.
+  Environment             Resource Management Act 1991                           Still operates during the transition, subject to
+  (transition)                                                                   amendments; check the specific commencement and
+                                                                                 regional transition position.
+  Compensation            Accident Compensation Act 2001                         No-fault accident compensation framework and limits
+                                                                                 on some personal injury proceedings.
+
+Appendix B: Landmark decisions - a beginner’s
+casebook
+These cases are starting points for learning constitutional principles, rights and tikanga. A summary can help
+you orient yourself, but it is not a substitute for reading the judgment. The legal significance of a case should
+be stated with care and in the context of the issue decided.
+
+B1. Fitzgerald v Muldoon [1976] 2 NZLR 615
+Topic: rule of law and executive power. The Prime Minister announced that a statutory superannuation
+scheme would not be implemented before Parliament had lawfully repealed or amended the relevant
+legislation. The High Court held that the executive could not suspend the law without legal authority. Study
+the case for the principle that executive government must act under law.
+
+B2. New Zealand Māori Council v Attorney-General [1987] 1 NZLR 641 (the Lands
+Case)
+Topic: Treaty principles in legislation. The Court of Appeal interpreted s 9 of the State-Owned Enterprises
+Act 1986, which prohibited the Crown from acting inconsistently with the principles of the Treaty. The case
+is a major source for the judicial development of Treaty principles, including partnership and active
+protection. It does not mean that every Treaty reference in every Act has identical wording or effect.
+
+B3. Simpson v Attorney-General [1994] 3 NZLR 667 (Baigent’s Case)
+Topic: remedies for breach of NZBORA. The Court of Appeal recognised a public law damages remedy for
+certain breaches of rights protected by NZBORA, even though the Act does not set out a simple general
+damages section. Read the judgment to understand the reasoning and the limits of the remedy.
+
+B4. R v Hansen [2007] NZSC 7
+Topic: interpretation and rights. The Supreme Court considered the relationship between s 5 (justified limits)
+and s 6 (rights-consistent interpretation) of NZBORA. It is central to understanding how courts examine a
+statutory provision that may limit a protected right.
+
+B5. Attorney-General v Taylor [2018] NZSC 104
+Topic: declarations of inconsistency. The Supreme Court confirmed that courts can make declarations that
+legislation is inconsistent with NZBORA. Such a declaration does not invalidate the legislation. It is a formal
+judicial statement with constitutional and political significance.
+
+B6. Ellis v R [2022] NZSC 114
+Topic: tikanga and common law. The Supreme Court considered whether an appeal could continue after the
+appellant died. Tikanga was relevant to the Court’s reasoning. The case is an important contemporary
+example of engagement between tikanga and the common law. It is best read alongside the Law
+Commission’s He Poutama study paper.
+
+Appendix C: Glossary of essential legal terms
+Use this glossary as a quick reference. Some terms have more technical meanings in particular statutes or
+cases; the definitions here are introductory.
+
+  Term                    Meaning                                              Term                    Meaning
+  Act                     Primary legislation enacted by Parliament.           Acting ultra vires      Acting beyond the legal authority granted.
+  Administrative law      Law regulating the exercise of public power.         Affidavit               A written statement of evidence sworn or
+                                                                                                       affirmed to be true.
+  Appeal                  A procedure for asking a higher court or body        Appellant               The party bringing an appeal.
+                          to review a decision.
+  Applicant               A person or organisation making an                   Balance of              The usual civil standard: the fact is more likely
+                          application.                                         probabilities           than not.
+  Bill                    A proposed law that has not yet become an            Binding authority       Legal authority that a court is required to
+                          Act.                                                                         follow.
+  Burden of proof         Responsibility to establish a required               Cabinet                 The central collective decision-making body of
+                          proposition.                                                                 ministers.
+  Case law                Legal principles found in judicial decisions.        Claimant / plaintiff    A party bringing a civil proceeding.
+  Common law              Law developed through judicial decisions.            Constitution            The framework establishing and regulating
+                                                                                                       public institutions and powers.
+  Constitutional          A settled political practice guiding                 Defendant               A party responding to a civil claim or a person
+  convention              constitutional conduct.                                                      charged with an offence.
+  Delegated legislation   Secondary legislation made under authority           Declaration             A court statement formally declaring legal rights
+                          conferred by an Act.                                                         or the legal position.
+  Discretion              A lawful choice available to a decision-maker        Equity                  Principles and remedies developed to address
+                          within defined limits.                                                       matters of fairness and conscience.
+  Evidence                Material used to prove or disprove facts in          Executive               The branch of government responsible for
+                          legal proceedings.                                                           administering and implementing law.
+  Fiduciary duty          A duty of loyalty arising in certain relationships   Habeas corpus           A legal procedure requiring justification for
+                          of trust and responsibility.                                                 detention.
+  Head of State           The constitutional office representing the           Injunction              A court order requiring or restraining conduct.
+                          state at its highest formal level.
+  Judgment                A court’s decision and reasons.                      Judicial independence   Freedom of judges to decide cases without
+                                                                                                       improper interference.
+  Judicial review         Court review of the legality of public decision-     Jurisdiction            The legal authority of a court or body to hear
+                          making.                                                                      and decide a matter.
+  Kaitiakitanga           Guardianship and responsibility in relation to       Kāwanatanga             A term in the Māori text of the Treaty,
+                          people, places and resources.                                                commonly discussed in relation to governance.
+  Legal positivism        A theory that separates legal validity from          Liability               Legal responsibility.
+                          moral merit and focuses on recognised legal
+                          sources.
+  Mana                    A concept associated with authority, standing,       Mens rea                A required mental element of an offence, where
+                          prestige and dignity.                                                        the offence requires one.
+  Natural justice         Basic principles of fair decision-making,            Noa                     A state of ordinary or unrestricted status, often
+                          including impartiality and an opportunity to be                              discussed in relation to tapu.
+                          heard where required.
+  Obiter dicta            Judicial observations not necessary to decide        Parliamentary           The principle that Parliament has broad
+                          the case.                                            sovereignty             legislative authority within the constitutional
+                                                                                                       system.
+  Plaintiff               Traditional term for a party bringing a civil        Precedent               An earlier decision relevant to a later case.
+                          claim.
+  Procedural fairness     Fairness in the process used to make a               Proportionality         Assessment of whether a measure is justified in
+                          decision.                                                                    relation to its objective and effects.
+  Prosecution             The party bringing a criminal case on behalf of      Ratio decidendi         The legal principle necessary to the court’s
+                          the state.                                                                   decision.
+  Rangatiratanga          A term associated with chiefly authority and         Regulation              A form of secondary legislation.
+                          Māori authority or self-determination,
+                          depending on context.
+  Remedy                  Legal relief or response available for a wrong.      Respondent              A party responding to an appeal or application.
+  Rule of law             The principle that public and private power          Secondary legislation   Regulations, rules and other instruments made
+                          must be exercised according to law.                                          under delegated authority.
+  Separation of powers    The division of governmental functions among         Sovereignty             Supreme authority; its meaning depends on the
+                          legislature, executive and judiciary.                                        legal and political context.
+  Stare decisis           The practice of following applicable judicial        Statutory               The process of ascertaining the meaning of
+                          precedent.                                           interpretation          legislation.
+
+Term                  Meaning                                           Term                Meaning
+Strict liability      An offence category where proof of a              Substantive law     Law defining rights, duties and legal
+                      specified mental element is not required,                             consequences.
+                      subject to any available defence.
+Tapu                  A concept of sacredness or restriction            Tikanga             Māori principles, values and practices guiding
+                      connected with people, places or things.                              what is appropriate or correct.
+Tino rangatiratanga   A central term in Article 2 of the Māori Treaty   Tort                A civil wrong that may give rise to a legal
+                      text, associated with authority and control                           remedy.
+                      over lands, kāinga and taonga.
+Treaty principles     Principles developed in legal and institutional   Tribunal            A statutory decision-making body with a
+                      contexts to guide the application of Treaty                           defined jurisdiction.
+                      commitments.
+Utu                   Reciprocity, response and restoration of          Whakapapa           Genealogical connections and relationships.
+                      balance in relationships.
+Whanaungatanga        Kinship, relationships and reciprocal             Writ                A formal court order or process with a defined
+                      responsibilities.                                                     legal function.
+
+Appendix D: Knowledge checks and practice
+problems
+Try these questions without looking at the earlier chapters. The answer guide follows the questions. A strong
+answer identifies the source of the legal rule and explains how it applies.
+
+D1. Short-answer questions
+ 53.      1. Why is it inaccurate to say that New Zealand law began in 1840?
+ 54.      2. Explain the difference between Te Tiriti o Waitangi and the English-language Treaty text.
+ 55.      3. What is the difference between an uncodified constitution and an unwritten constitution?
+ 56.      4. Why is the Constitution Act 1986 important, but not the whole New Zealand constitution?
+ 57.      5. Explain parliamentary sovereignty in one paragraph.
+ 58.      6. What is the difference between primary and secondary legislation?
+ 59.      7. Distinguish ratio decidendi from obiter dicta.
+ 60.      8. Explain why the Treaty is constitutionally important but not automatically enforceable as a
+    standalone claim in every dispute.
+ 61.      9. What is the difference between an appeal and judicial review?
+ 62.      10. Explain how NZBORA ss 4, 5 and 6 work together.
+ 63.      11. Why does a company have separate legal personality?
+ 64.      12. What should you check before relying on a consolidated Act online?
+
+D2. Application problems
+
+Problem 1: The minister’s announcement
+
+A minister publicly announces that a statutory payment will stop immediately. The relevant Act has not been
+amended and gives the minister no express power to suspend the payment. What constitutional principle is
+engaged? What sources would you read?
+
+Problem 2: A rights-limiting Bill
+
+A Bill proposes to restrict public demonstrations in specified circumstances. A person argues that the
+proposal limits the right to peaceful assembly. What should you examine before reaching a conclusion about
+its compatibility with NZBORA? Remember that a Bill is not yet an Act.
+
+Problem 3: A financial-services licence
+
+A regulator refuses a company’s licence, relying on a factor not mentioned in the enabling Act. The company
+believes the factor is irrelevant. What is the possible public law issue and what material should a lawyer
+obtain?
+
+D3. Suggested answer guide
+1. Māori communities had established normative orders and tikanga before British colonial institutions. He
+Whakaputanga in 1835 also predates the Treaty.
+
+2. The texts were prepared in different languages and are not identical. Article 1’s sovereignty/kāwanatanga
+language and Article 2’s rangatiratanga guarantee are central to interpretation and Treaty debates.
+
+3. Uncodified means the constitution is not collected in one comprehensive constitutional document. It does
+not mean there are no written constitutional statutes, judgments or documents.
+
+4. It consolidates important rules about the Sovereign, Executive, Legislature and Judiciary, but other
+statutes, common law, conventions, Treaty relationships and practices are also constitutional sources.
+
+5. Parliament has broad legal authority to enact, amend and repeal legislation. New Zealand courts do not
+generally invalidate primary Acts solely for inconsistency with NZBORA or broad constitutional principles,
+although statutory entrenchment and political accountability are important qualifications.
+
+6. Primary legislation is enacted by Parliament. Secondary legislation is made by a person or body under
+authority delegated by an Act and must stay within that authority.
+
+7. Ratio is the legal principle necessary to decide the case. Obiter is an observation not necessary to the
+decision; it may be persuasive but is not usually binding in the same way.
+
+8. The Treaty has foundational constitutional significance, but direct domestic legal consequences depend on
+legislation, common law development and the specific legal context. The Treaty of Waitangi Act gives the
+Tribunal a defined statutory jurisdiction.
+
+9. An appeal follows a statutory or procedural right to challenge a decision. Judicial review examines the
+legality of public decision-making and does not simply rehear the merits.
+
+10. Section 4 prevents a court from refusing to apply an enactment solely for inconsistency. Section 5
+recognises justified limits on rights. Section 6 requires a rights-consistent interpretation where the enactment
+can bear one.
+
+11. The Companies Act recognises the company as a legal person distinct from its shareholders. The company
+owns assets and incurs liabilities in its own name, subject to exceptions and other legal doctrines.
+
+12. Check version as at date, unincorporated amendments, commencement dates, amendment history,
+transitional provisions and relevant regulations or cases.
+
+Problem 1. The rule of law and the principle that executive power must have legal authority are engaged.
+Read the enabling Act, the Constitution Act framework and Fitzgerald v Muldoon [1976] 2 NZLR 615. Obtain
+the announcement, decision record and statutory provisions.
+
+Problem 2. Read the proposed Bill, identify the exact right in NZBORA (likely s 16), consider the purpose and
+scope of the proposed limit, examine s 5 justification and the drafting under s 6 where applicable, and
+distinguish the Bill stage from enacted law. Section 7 reporting may also be relevant.
+
+Problem 3. Possible grounds include irrelevant consideration, improper purpose or error of law. Obtain the
+enabling Act, regulations, licence criteria, application, decision letter, internal reasons or record, consultation
+material and any relevant guidance or precedents.
+
+Appendix E: Essential online research library
+These are the principal official and specialist starting points used in preparing this edition. They are selected
+because they provide access to legislation, judgments, official constitutional guidance and credible historical
+or legal research.
+
+[1] New Zealand Legislation, “About this website”
+
+   Open official / research source
+   Official explanation of the legislation portal and its contents.
+
+[2] Constitution Act 1986, current consolidated text
+
+   Open official / research source
+   Core constitutional statute. Check the version and 2026 amendments.
+
+[3] Constitution Amendment Act 2026
+
+   Open official / research source
+   Amended Constitution Act 1986 ss 6 and 8; commenced 10 July 2026.
+
+[4] Planning Act 2026
+
+   Open official / research source
+   New planning framework, with transitional provisions.
+
+[5] Natural Environment Act 2026
+
+   Open official / research source
+   Framework for the use, protection and enhancement of the natural environment.
+
+[6] Planning.govt.nz, “Key milestones in the transition”
+
+   Open official / research source
+   Official staged transition roadmap.
+
+[7] NZHistory, “He Whakaputanga - Declaration of Independence, 1835”
+
+   Open official / research source
+   Historical introduction and reproduction of He Whakaputanga.
+
+[8] Treaty of Waitangi Act 1975, current consolidated text
+
+   Open official / research source
+   Waitangi Tribunal’s statutory framework and jurisdiction.
+
+[9] Department of the Prime Minister and Cabinet, Cabinet Manual 2023
+
+   Open official / research source
+   Authoritative guide to central government decision-making and executive conventions.
+
+[10] Ministry of Justice, “The role of New Zealand’s courts”
+
+   Open official / research source
+   Official explanation of the general court hierarchy and role of courts.
+
+[11] Resource Management Act 1991
+
+   Open official / research source
+   The RMA continues during the transition to the new planning framework, subject to amendments.
+
+[12] Ministry for the Environment, Natural Environment Act 2026
+
+   Open official / research source
+   Official overview of the new Act and its objectives.
+
+[13] New Zealand Law Commission, He Poutama (NZLC SP24, 2023)
+
+   Open official / research source
+   Study paper on tikanga Māori and the common law.
+
+[14] Electoral Act 1993
+
+   Open official / research source
+   Electoral law and MMP framework.
+
+[15] New Zealand Parliament
+
+   Open official / research source
+   Parliamentary information, Bills, select committees and legislative process.
+
+[16] Ministry of Justice, “A Treaty Principles Bill”
+
+   Open official / research source
+   Official summary of the Bill’s introduction, process and rejection at second reading on 10 April 2025.
+
+[17] References to Tiriti o Waitangi/Treaty of Waitangi (Standardisation) Amendment Bill
+
+   Open official / research source
+   Official parliamentary status page; status checked 18 November 2026.
+
+[18] Legislation Act 2019
+
+   Open official / research source
+   General legislative framework and s 10 interpretation rule.
+
+[19] Ellis v R [2022] NZSC 114 - Courts of New Zealand
+
+   Open official / research source
+   Official Supreme Court judgment page.
+
+[20] New Zealand Bill of Rights Act 1990
+
+   Open official / research source
+   Rights and freedoms; ss 4–7 are especially important.
+
+[21] R v Hansen [2007] NZSC 7 - Courts of New Zealand
+
+   Open official / research source
+   Supreme Court judgment on NZBORA interpretation.
+
+[22] Senior Courts Act 2016
+
+   Open official / research source
+   Statutory framework for the senior courts.
+
+[23] District Court Act 2016
+
+   Open official / research source
+
+  Statutory framework for the District Court.
+
+[24] Evidence Act 2006
+
+  Open official / research source
+  Evidence law.
+
+[25] Human Rights Act 1993
+
+  Open official / research source
+  Discrimination and human rights framework.
+
+[26] Attorney-General v Taylor [2018] NZSC 104 - Courts of New Zealand
+
+  Open official / research source
+  Supreme Court judgment on declarations of inconsistency.
+
+[27] Judicial Review Procedure Act 2016
+
+  Open official / research source
+  Statutory procedure for judicial review.
+
+[28] Official Information Act 1982
+
+  Open official / research source
+  Official information access and withholding framework.
+
+[29] Privacy Act 2020
+
+  Open official / research source
+  Personal information, agency duties and privacy rights.
+
+[30] Ombudsmen Act 1975
+
+  Open official / research source
+  Ombudsman framework.
+
+[31] Contract and Commercial Law Act 2017
+
+  Open official / research source
+  Core contract and commercial provisions; check unincorporated amendments.
+
+[32] Trusts Act 2019
+
+  Open official / research source
+  Trustee duties, powers and trust administration.
+
+[33] Employment Relations Act 2000
+
+  Open official / research source
+  Employment relations and dispute resolution.
+
+[34] Fair Trading Act 1986
+
+  Open official / research source
+  Fair trading and consumer conduct.
+
+[35] Consumer Guarantees Act 1993
+
+  Open official / research source
+  Statutory guarantees for consumer goods and services.
+
+[36] Crimes Act 1961
+
+  Open official / research source
+  Core criminal offences.
+
+[37] Criminal Procedure Act 2011
+
+  Open official / research source
+  Criminal procedure.
+
+[38] Sentencing Act 2002
+
+  Open official / research source
+  Sentencing purposes, principles and procedures.
+
+[39] Companies Act 1993
+
+  Open official / research source
+  Company law. Official page noted unincorporated amendments at research date.
+
+[40] Commerce Act 1986
+
+  Open official / research source
+  Competition and market conduct.
+
+[41] Financial Markets Conduct Act 2013
+
+  Open official / research source
+  Financial products and market conduct.
+
+[42] Anti-Money Laundering and Countering Financing of Terrorism Act 2009
+
+  Open official / research source
+  AML/CFT obligations; check amendments and supervisor guidance.
+
+[43] Te Ture Whenua Māori Act 1993
+
+  Open official / research source
+  Māori land law and specialist court framework.
+
+[44] Land Transfer Act 2017
+
+  Open official / research source
+  Land registration.
+
+[45] Property Law Act 2007
+
+  Open official / research source
+  Property transactions, leases, mortgages and related matters.
+
+[46] NZHistory, “Statute of Westminster enacted”
+
+  Open official / research source
+  Historical explanation of Dominion autonomy and the 1947 adoption.
+
+[47] State-Owned Enterprises Act 1986
+
+  Open official / research source
+  Includes s 9, central to the Lands Case.
+
+[48] New Zealand Māori Council v Attorney-General [1987] 1 NZLR 641
+
+  Open official / research source
+  Reproduced Court of Appeal judgment.
+
+[49] Fitzgerald v Muldoon [1976] 2 NZLR 615
+
+  Open official / research source
+  Judgment resource and case summary.
+
+[50] Statute of Westminster Adoption Act 1947
+
+  Open official / research source
+  Historical statute adopting the Statute of Westminster.
+
+[51] New Zealand Constitution Act 1852 (UK)
+
+  Open official / research source
+  Historical constitutional statute; use the NZ Legislation portal search and archival material.
+
+Appendix F: A quick checklist for checking a legal
+proposition
+ Have I identified whether the statement is a rule of statute, common law, Treaty principle, convention or
+  policy?
+ Have I found the exact primary source?
+ Is the version current, and have I checked amendments not yet incorporated?
+ Has the provision commenced, or is commencement delayed?
+ Does a definition or exception change the apparent meaning?
+ Have I read the section in context, not in isolation?
+ Have I checked binding cases and later treatment?
+ Have I distinguished the court’s ratio from obiter dicta?
+ Have I separated legal validity from moral or policy evaluation?
+ Have I stated uncertainty and facts that still need to be established?
+
+ END OF THE FIRST FOUNDATION COURSE
+ You now have a map of New Zealand law. The next stage is to use that map: read the Acts, examine the
+ judgments, and practise explaining legal rules in your own words.
+
+                  END OF FIRST EDITION
+
+AOTEAROA NEW ZEALAND LAW
+    Learn the history. Understand the principles. Read the law.
