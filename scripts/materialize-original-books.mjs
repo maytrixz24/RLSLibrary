@@ -190,6 +190,7 @@ function addBodyBlock(doc, lines, book) {
   if (kind === "chapter") {
     if (!doc._partOpen) doc.addPage({ margins: book.notesPanels ? { ...MARGIN, bottom: 126 } : MARGIN });
     doc._partOpen = false;
+    const chapterPage = doc._rlsPageNumber;
     doc.moveDown(0.15);
     doc.fillColor(book.palette.burgundy).font("Helvetica-Bold").fontSize(9)
       .text(first.toUpperCase(), { width, characterSpacing: 0.3 });
@@ -253,8 +254,10 @@ async function buildBook(book) {
   });
 
   let pageNumber = 1;
+  doc._rlsPageNumber = 1;
   doc.on("pageAdded", () => {
     pageNumber += 1;
+    doc._rlsPageNumber = pageNumber;
     drawFurniture(doc, book, pageNumber);
   });
 
@@ -291,14 +294,10 @@ async function buildBook(book) {
   for (const lines of blocks) {
     const kind = classifyHeading(lines);
     if (kind === "chapter") {
-      if (!partOpen) {
-        doc.addPage({ margins: book.notesPanels ? { ...MARGIN, bottom: 126 } : MARGIN });
-      }
       doc._partOpen = partOpen;
       const currentChapter = headingLabel(lines).replace(/\s+/g, " ").slice(0, 120);
-      // PDFKit increments pageNumber in pageAdded, so this is the exact new chapter page.
-      chapterPages.push({ label: currentChapter, page: pageNumber });
       const result = addBodyBlock(doc, lines, book);
+      chapterPages.push({ label: currentChapter, page: result.page || pageNumber });
       partOpen = false;
       doc._partOpen = result.partOpen;
       continue;
