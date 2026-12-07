@@ -135,7 +135,7 @@ function makeBlocks(content) {
     const joined = lines.join(" ");
     const words = joined.split(/\s+/).filter(Boolean).length;
     const citationLead =
-      /^\d{1,3}(?:[.)]\s+|\s+)/.test(first) ||
+      /^\d{1,3}[.)]\s+(?:Source note:|[A-Z][A-Za-z'-]+,?\s+(?:“|"))/.test(first) ||
       /^https?:\/\//i.test(first) ||
       /\bdoi\.org\//i.test(joined) ||
       /^(?:Source|Reference|Retrieved|Accessed):?\s/i.test(first);
