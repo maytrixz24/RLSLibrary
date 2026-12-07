@@ -125,7 +125,8 @@ async function writePdf(book, body) {
       Subject: book.subtitle,
       Keywords: "RLSlibrary, public reading library"
     },
-    compress: true
+    compress: true,
+    bufferPages: true
   });
 
   const stream = fs.createWriteStream(outputPath);
@@ -153,12 +154,22 @@ async function writePdf(book, body) {
       paragraphGap: 3
     });
 
+  const wordCount = body.split(/\\s+/).filter(Boolean).length;
+  const pageCount = doc.bufferedPageRange().count;
+  if (wordCount < 5000) {
+    throw new Error(`Source text unexpectedly short for ${book.title}: ${wordCount} words.`);
+  }
+  if (pageCount > 180) {
+    throw new Error(`Pagination quality gate failed for ${book.title}: ${pageCount} pages for ${wordCount} words.`);
+  }
+
   doc.end();
   await new Promise((resolve, reject) => {
     stream.once("finish", resolve);
     stream.once("error", reject);
     doc.once("error", reject);
   });
+  console.log(`Generated ${path.relative(root, outputPath)} (${fs.statSync(outputPath).size} bytes; ${pageCount} pages; ${wordCount} words)`);
   return outputPath;
 }
 
@@ -167,5 +178,5 @@ fs.mkdirSync(outputDir, { recursive: true });
 for (const book of seedBooks) {
   const text = normalizeText(readSeedText(book.prefix));
   const outputPath = await writePdf(book, text);
-  console.log(`Generated ${path.relative(root, outputPath)} (${fs.statSync(outputPath).size} bytes)`);
+  // Metrics and pagination safeguards are emitted by writePdf().
 }
