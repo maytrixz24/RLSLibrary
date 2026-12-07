@@ -199,7 +199,10 @@ function addBodyBlock(doc, lines, book) {
       doc.fillColor(book.palette.navy).font("Times-Italic").fontSize(11)
         .text(rest.join(" "), { width, lineGap: 2 });
     }
-    if (book.notesPanels) addNotesPanel(doc);
+    if (book.notesPanels) {
+      doc.page.margins.bottom = 126;
+      addNotesPanel(doc);
+    }
     doc.moveDown(0.85);
     return { partOpen: false, page: chapterPage };
   }
@@ -235,7 +238,8 @@ function addBodyBlock(doc, lines, book) {
 async function buildBook(book) {
   const sourcePath = path.join(seedDir, book.source);
   if (!fs.existsSync(sourcePath)) throw new Error(`Missing source text: ${sourcePath}`);
-  const content = normalizeText(fs.readFileSync(sourcePath, "utf8"));
+  let content = normalizeText(fs.readFileSync(sourcePath, "utf8"));
+  if (book.notesPanels) content = content.replace(/^\\s*NOTES\\s*$/gim, "");
   const blocks = makeBlocks(content);
   const contents = collectContents(blocks);
   const outPath = path.join(outputDir, book.filename);
