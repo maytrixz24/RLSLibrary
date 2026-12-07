@@ -1,0 +1,1471 @@
+EZ AI usage
+         A practical guide to getting more from artificial intelligence
+
+                               RLSlibrary Original Publication
+
+                                       First Edition - 2026
+
+                       Make AI useful. Keep your judgement.
+
+Copyright and edition note
+
+© 2026 RLSlibrary. This is an original educational guide prepared for general learning.
+Product interfaces, plan limits, laws and technical capabilities can change. Productfeature information is a dated snapshot checked on 29 November 2026; always consult
+the provider's current documentation before relying on a feature or usage limit.
+
+This book is not legal, medical, financial, cybersecurity or professional advice. It does not
+replace qualified review. Examples are educational starting points and should be adapted
+to your task, jurisdiction and risk level.
+
+Source citations are provided as numbered footnotes. URLs and policy references were
+checked for this edition. The book favours primary documentation, standards, institutional
+guidance and peer-reviewed research where available.
+
+A note to the reader
+
+Artificial intelligence has become easy to access, but using it well is still a skill. Many
+people open a chatbot, type a short request and accept the first answer. Others believe
+that the best results require a paid plan, complicated commands or advanced technical
+knowledge. Neither idea is quite right.
+
+This book is designed for people who are new to AI as well as users who already
+experiment with it but want better results. It focuses on practical use: how to ask, how to
+supply context, how to work with files and other tools, how to research, how to check
+results and how to protect information. The central promise is simple: you can build
+powerful habits even when your budget is zero.
+
+The examples are deliberately broad. You can adapt them to study, work, business,
+research, writing, coding and everyday organisation. The goal is not to make you
+dependent on one provider. It is to teach skills that remain useful when the next model,
+app or free-tier limit changes.
+
+How to use this book
+
+Read Parts I and II first if you are completely new. If you already use AI, go directly to the
+C.L.E.A.R. framework and prompt library, then explore the chapters that match your work.
+Use the final 30-day plan to practise. You do not need to complete every exercise;
+choose tasks that solve a real problem in your daily life.
+
+A small language note: the book uses technical terms when they are useful, but explains
+them in ordinary English. A glossary at the end provides quick definitions.
+
+PART I | UNDERSTANDING AI
+
+CHAPTER 01. AI without the mystery
+What artificial intelligence can do - and what it cannot
+
+Artificial intelligence (AI) is a broad term for computer systems that perform tasks
+associated with human intelligence. These tasks include recognising patterns, translating
+language, classifying images, recommending content, predicting outcomes and
+generating new material. AI is not one product or one technique. It is a collection of
+methods that are used in software, phones, websites, cars, hospitals, banks and creative
+tools.
+
+This book focuses on generative AI: systems that create text, images, audio, video, code
+or structured information in response to a request. A conversational assistant is one
+visible form, but the same underlying capabilities can appear inside a spreadsheet,
+search engine, writing app, design platform or customer-service workflow.
+
+A useful starting point is to treat AI as a capable but fallible collaborator. It can help you
+draft, compare, explain, reorganise, brainstorm and analyse. It does not automatically
+understand your situation, know which facts are current, or take responsibility for the
+consequences. The human user still defines the goal, supplies relevant context and
+decides whether the output is fit for use.
+
+Three layers to keep separate
+
+  The model is the learned system that interprets inputs and generates outputs.
+   Different models have different strengths, limits and costs.
+  The product is the application around the model. It may add search, file uploads,
+   memory, voice, image generation, code execution or access controls.
+  The workflow is the way a person combines the product with other tools, sources and
+   review steps to complete a real task.
+A free plan can still be powerful because many high-value tasks require good instructions
+and careful judgement rather than the most expensive model. A strong workflow using a
+free model, a browser, a spreadsheet and a human fact-check can outperform an
+expensive model used carelessly.
+
+ PRACTICAL TIP Think in outcomes, not features. "I need to turn these five pages
+ into a clear comparison table" is a better starting point than "I want to use the most
+ advanced AI feature."
+
+What AI is especially good at
+
+  Turning rough notes into organised drafts, outlines, checklists and summaries.
+  Explaining difficult ideas at different levels of complexity, with examples and quizzes.
+  Generating alternatives: titles, plans, email versions, code approaches or design
+    directions.
+  Finding patterns in supplied information and helping users explore data.
+  Providing an initial translation, transcription, classification or transformation that a
+    person can review.
+AI is less dependable when a task requires exact facts that are not in the prompt, fresh
+information without live sources, precise legal or medical judgement, or a guarantee that
+a generated statement is true. The distinction matters: a fluent paragraph is evidence of
+language generation, not proof of accuracy. NIST calls confidently presented but
+erroneous output "confabulation"; the more familiar term is hallucination. 1
+
+1National Institute of Standards and Technology, Artificial Intelligence Risk Management Framework: Generative
+Artificial Intelligence Profile, NIST AI 600-1 (2024; updated 8 April 2026). https://doi.org/10.6028/NIST.AI.600-1
+
+CHAPTER 02. How generative AI works
+A clear mental model of tokens, patterns, context and tools
+
+A modern language model is trained on very large collections of data. During training, it
+learns statistical relationships among pieces of language and other information. When
+you submit a prompt, the model processes the input and generates an output one token
+at a time. A token can be a word, part of a word, punctuation or another unit. The model
+repeatedly predicts a likely next token based on the context it can access.
+
+This simplified description explains both the power and the weakness of a language
+model. Because language contains rich patterns, the model can produce useful
+explanations and new combinations. But predicting a plausible continuation is not the
+same as checking a fact against reality. A model can write a convincing answer even
+when it does not possess reliable evidence for it.
+
+The four concepts that matter to everyday users
+
+ 1. Training: the earlier process in which a model learns patterns from large datasets. A
+      user prompt does not normally retrain the base model instantly.
+ 2. Inference: the moment the trained model processes your input and generates a
+      response.
+ 3.     Context window: the working space available to the model for the current
+      interaction. Long files, long conversations and large instructions all consume context.
+ 4.     Tools: extra capabilities such as web search, calculators, file readers, code
+      execution or image generation. A tool-enabled product can do more than a text-only
+      model.
+
+                  Figure 2.1. The useful AI workflow is an ecosystem of tools, not just one chatbot.
+
+A model may also use embeddings: numerical representations that help software
+compare the meaning or similarity of pieces of information. Embeddings are useful for
+search and document retrieval. They do not magically make the source information
+correct. They help find relevant material; the system still needs to interpret and cite it
+carefully.
+
+Why a model sometimes sounds certain and is still wrong
+
+The generated response is shaped by training patterns, the supplied context, tool results,
+system instructions and decoding choices. It can miss a date, merge two similar people,
+invent a journal citation, overlook a condition in a document or infer something that was
+never stated. Hallucination research shows that uncertainty is not always visible from the
+surface wording of an answer.2
+
+A practical rule follows: use AI to accelerate the work of thinking, not to remove the need
+for evidence. For low-risk brainstorming, a plausible answer may be enough. For a legal
+deadline, medical decision, financial statement or public report, require independent
+sources and human review.
+
+  PRACTICAL TIP Ask the model to label each important claim as "supported by the
+  supplied source", "supported by another source", "inference", or "uncertain". Then
+
+2Sebastian Farquhar et al., "Detecting hallucinations in large language models using semantic entropy," Nature 630
+(2024): 625-630. https://doi.org/10.1038/s41586-024-07421-0
+
+ inspect the sources yourself.
+
+Multimodal AI
+
+Multimodal systems can accept more than text. Depending on the product, you may
+upload a photo, screenshot, audio clip, spreadsheet, PDF or video and ask questions
+about it. They can also create images, speech or other media. The term "multimodal"
+describes the range of input and output formats; it does not guarantee perfect visual,
+audio or document understanding. For example, a model may misread a small label in a
+screenshot or overlook a footnote in a scanned page.
+
+CHAPTER 03. The free-plan advantage
+A practical strategy for doing serious work without paying
+
+A free AI plan is not a single fixed bundle. Providers change models, limits, regions,
+rollouts and feature access. The safest approach is to learn the categories of capability
+and check the provider's current plan page before relying on a particular feature.
+
+As checked on 29 November 2026, ChatGPT's Free tier listed web search, file and image
+uploads, data analysis, image creation and access to existing GPTs, while several tools
+had separate usage limits.3 Claude's Free plan listed web, desktop and mobile chat, web
+search, file creation, code execution, memory, app connections and Artifacts, with limited
+use.4 Gemini's standard access is subject to changing prompt and feature limits, while the
+Gemini API provides a separate developer free tier for selected models with its own datause conditions.56 These are snapshots, not permanent promises.
+
+Build a free toolkit around jobs
+
+ Need                                    Free capability to look for               Best way to use it
+
+                                                                                   Ask for a structured first draft,
+ Explain and draft                       Chat model
+                                                                                   then refine
+
+                                                                                   Request sources and verify the
+ Current facts                           Web search or research mode
+                                                                                   original pages
+
+                                                                                   Ask questions tied to named
+ Documents                               File upload and extraction
+                                                                                   pages or passages
+
+                                         Spreadsheet or data-analysis Check     formulas,                        units,
+ Numbers
+                                         tool                         assumptions and totals
+
+                                         Image generation         or       image Give a visual brief and review
+ Visual material
+                                         understanding                           every detail
+
+                                         Code execution          or        coding Start small, run       tests    and
+ Code
+                                         assistant                                inspect the result
+
+                                                                                   Use     it    to      challenge
+ Second opinion                          Another free model
+                                                                                   assumptions, not as proof
+
+3OpenAI, "ChatGPT Free Tier FAQ," Help Center, current feature and usage-limit summary; accessed 29 November
+2026. https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+
+4Anthropic, "Pricing," Claude, Free-plan feature summary; accessed 29 November 2026. https://claude.com/pricing
+
+5Google, "Gemini Apps limits & feature availability," Gemini Apps Help; accessed 29 November 2026.
+https://support.google.com/gemini/answer/16275805
+
+6Google, "Gemini Developer API pricing," Google AI for Developers; accessed 29 November 2026. Free-tier model
+access and data-use conditions. https://ai.google.dev/gemini-api/docs/pricing
+
+                Figure 3.1. The human remains the owner of the goal and the final decision.
+
+The rotation strategy
+
+Do not use one tool for every job simply because you already have an account. Keep a
+primary assistant for daily work, a search-capable tool for recent facts, and a second
+model for independent critique. A tool that can read files may be better than a more fluent
+tool that cannot access your document. A calculator or spreadsheet is better than a
+chatbot when the requirement is an exact sum.
+
+ 1. Start with the free tools already available to you. Learn their input limits, file formats
+   and privacy settings.
+ 2. Keep a short list of the job each tool performs best: drafting, web research, file
+   analysis, visual creation or code.
+ 3. When you reach a usage cap, switch to another suitable tool or complete the task in
+   smaller stages. Do not split work so aggressively that context is lost.
+ 4. Save reusable prompts and checklists in a local document. A good workflow should
+   survive a model change.
+ 5. Re-check the provider's current limits before a deadline. Free-tier caps can differ by
+   country, account, feature and time period.
+
+ PRACTICAL TIP Free-plan multiplier: prepare before opening the AI. Gather the
+ source file, define the result, specify the format and decide what "good" means. This
+ reduces retries and saves your limited tool allowance.
+
+A note on free APIs and privacy
+
+A free consumer chat plan and a free developer API are different services. A developer
+free tier may have rate limits, model restrictions and different data policies. Google's
+Gemini API pricing page, for example, states that content from its free tier may be used to
+improve products, while paid-tier terms differ. 7 Never assume "free" means private,
+unlimited or suitable for confidential work.
+
+7Google, "Gemini Developer API pricing," Google AI for Developers; accessed 29 November 2026. Free-tier model
+access and data-use conditions. https://ai.google.dev/gemini-api/docs/pricing
+
+PART II | PROMPTING WITH PURPOSE
+
+CHAPTER 04. The anatomy of a strong prompt
+The C.L.E.A.R. framework for instructions that are easier to follow
+
+A prompt is the instruction and context you give an AI system. It can be a sentence, a
+structured brief, an image with a question, a document plus instructions, or a sequence of
+messages. Good prompting is not about finding secret words. It is about removing
+avoidable guesswork.
+
+This book uses the C.L.E.A.R. framework as a practical memory aid. It is an original
+teaching framework for this guide, not an official standard from any AI provider.
+
+                             Figure 4.1. The C.L.E.A.R. prompt framework.
+
+C - Context
+
+Explain the situation and supply the information the AI needs. Include the background, the
+audience, the source material, the user's current knowledge and any relevant definitions.
+If the task depends on a file, attach the file and say which sections matter. Do not assume
+the model knows your workplace rules or the meaning of a private abbreviation.
+
+L - Limits
+
+State boundaries. Mention the time period, jurisdiction, word count, reading level, tools
+available, excluded topics, budget, file type or safety constraints. Limits make the request
+realistic. For example, "use only the attached report" is different from "research the topic
+using current official sources".
+
+E - Exact task
+
+Use a clear action verb and define the result. "Analyse" is broad. "Compare the three
+proposals against cost, implementation time, privacy risk and maintenance burden" is
+concrete. When a task has several stages, list them in order.
+
+A - Answer shape
+
+Describe the expected output. Ask for a table, checklist, email, lesson plan, code file,
+decision memo, slide outline or step-by-step tutorial. Specify tone, language and level of
+detail. If you need a particular structure, show a small example.
+
+R - Review criteria
+
+Tell the AI what quality means. Ask it to identify assumptions, separate fact from
+inference, cite sources, highlight missing information, test calculations or provide a selfcheck. A review request does not guarantee correctness, but it can make weaknesses
+easier to notice.
+
+Weak prompt versus CLEAR prompt
+
+  Weak: "Explain AI."
+  Stronger: "I am a beginner studying business. Explain generative AI in plain English in
+  about 500 words. Use one everyday example and one business example. Distinguish
+  what an AI model can do from what it cannot reliably do. Avoid technical equations.
+  Finish with five key terms and a short quiz. If a point depends on current product
+  features, say so and provide an official source."
+
+OpenAI and Anthropic both emphasise clear instructions, context, explicit output
+requirements and useful examples in their prompting guidance. 8910 The exact labels differ
+between providers, but the practical lesson is consistent: make the desired behaviour
+observable.
+
+  PRACTICAL TIP If a colleague who has never seen your project cannot follow the
+  prompt, the AI is also likely to guess. Give it the same background you would give a
+  new team member.
+
+8OpenAI,       "Prompt       engineering,"     API     documentation;        accessed   29        November     2026.
+https://developers.openai.com/api/docs/guides/prompt-engineering
+
+9OpenAI, "How do I create a good prompt for an AI model?," Help Center; accessed 29 November 2026.
+https://help.openai.com/en/articles/4936848-how-do-i-create-a-good-prompt-for-an-ai-model
+
+10Anthropic,    "Prompting     best    practices,"   Claude   documentation;     accessed    29    November    2026.
+https://platform.claude.com/docs/claude/use-xml-tags
+
+A reusable prompt template
+
+ PROMPT TEMPLATE
+ ROLE    / PERSPECTIVE:        [What   expertise     or    viewpoint   is   useful?]
+ CONTEXT: [What is happening? Who is the audience? What source material applies?]
+ TASK:        [The           exact            work            to          complete]
+ LIMITS:   [What      to     include,      exclude,      assume        or     avoid]
+ OUTPUT:        [Format,         language,          length         and         tone]
+ QUALITY CHECK: [How to show uncertainty, check facts, and flag missing inputs]
+
+CHAPTER 05. Prompting as a conversation
+Iterate, correct and guide instead of starting over
+
+Many users expect one perfect prompt to produce one perfect answer. In practice, useful
+work usually comes from a short conversation. The first response reveals what the model
+understood. You then correct the direction, add missing context, request a different level
+of detail or ask it to check a particular part.
+
+                     Figure 5.1. A productive human-AI loop includes review and revision.
+
+A five-step refinement loop
+
+ 1. Set the target. State the outcome and success criteria before asking for a draft.
+ 2. Inspect the first answer. Look for missing sections, invented details, wrong tone,
+   unsupported claims or an unsuitable format.
+ 3. Give specific feedback. Say what to keep, what to change and why. "Make it better"
+   provides little direction.
+ 4. Ask for a targeted revision. Change the weak section rather than regenerating
+   everything when the rest is sound.
+ 5. Run a final check. Compare the result with the original request and verify external
+   facts.
+
+Useful follow-up prompts
+
+  "Before rewriting, list the five most important changes you plan to make."
+  "Keep the meaning and examples. Reduce repetition and improve the order of the
+   sections."
+  "You missed requirement 3. Revise only the relevant section and show what
+   changed."
+
+  "Find the strongest argument against this answer. What evidence would weaken it?"
+  "Mark every statement that depends on current information and tell me how to verify
+    it."
+  "Ask me up to three essential questions before proceeding. Do not ask questions
+    whose answers are already in the brief."
+Iteration should not become endless polishing. Use a small quality checklist and stop
+when the output satisfies it. In a professional setting, the useful comparison is not "Can
+the model make this sound smoother?" but "Does this version improve correctness,
+clarity, time, cost or accessibility?"
+
+Ask for a plan when the task is large
+
+For a book, business plan, research report or software feature, ask the AI to propose an
+outline or plan first. Review the scope before requesting the full work. This reduces the
+risk of receiving a long answer built on the wrong assumptions. For tasks involving many
+files, establish a source list and a naming convention before analysis.
+
+  PRACTICAL TIP Use "continue from section 4" only when the model still has the
+  required context. When starting a new conversation, paste the brief, decisions and
+  current status rather than relying on an unseen earlier chat.
+
+Do not over-prompt reasoning models
+
+Some older prompting advice says to always request "think step by step". Current
+guidance for reasoning-oriented models can differ: OpenAI recommends straightforward
+instructions and notes that asking for a visible chain of thought is often unnecessary. Ask
+for a concise explanation, assumptions, evidence, calculation checks or a verification
+summary instead.11 Research on chain-of-thought prompting found benefits in some
+settings, especially when intermediate reasoning examples are provided, but the result is
+task- and model-dependent.12
+
+11OpenAI,      "Reasoning     best    practices,"   API    documentation;     accessed        29   November      2026.
+https://developers.openai.com/api/docs/guides/reasoning-best-practices
+
+12Jason Wei et al., "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models," Advances in Neural
+Information                   Processing                    Systems                      35                    (2022).
+https://proceedings.neurips.cc/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract.html
+
+CHAPTER 06. The prompt library
+Ready-to-adapt patterns for everyday situations
+
+The examples below are starting points, not magical commands. Replace the bracketed
+details with your real situation. For important work, attach the source material and add the
+review criteria from C.L.E.A.R.
+
+1. Explain a difficult topic
+
+ PROMPT TEMPLATE
+ "Teach me [topic] as a patient tutor. I know [starting knowledge]. Explain the core idea
+ in plain language, then use an analogy, a real example and a short technical
+ explanation. Identify common misunderstandings. Finish with five questions that test
+ understanding, and wait for my answers before revealing the solutions."
+
+2. Summarise a document
+
+ PROMPT TEMPLATE
+ "Use only the attached document. Summarise its purpose, main claims, evidence,
+ limitations and recommendations. Include page references for each important point.
+ Do not add outside facts. If a point is not stated in the document, write 'not specified'."
+
+3. Compare options
+
+ PROMPT TEMPLATE
+ "Compare [Option A], [Option B] and [Option C] for [use case]. Build a table using cost,
+ complexity, learning curve, privacy, reliability and long-term maintenance. State which
+ criteria are most important, identify unknowns and give a conditional recommendation
+ rather than pretending one option is best for everyone."
+
+4. Research a topic
+
+ PROMPT TEMPLATE
+ "Research [topic] as at [date]. Prioritise primary and official sources, then peer-
+ reviewed research. Separate established facts from expert opinion and unresolved
+ questions. Provide working source links and explain what each source supports. Do
+ not invent citations. Include at least one credible counterargument."
+
+5. Improve writing
+
+ PROMPT TEMPLATE
+
+ "Edit the text for clarity, structure and grammar while preserving my ideas and voice.
+ Do not introduce new factual claims. Show a clean version, then list the five most
+ meaningful edits and explain why they help."
+
+6. Build a study plan
+
+ PROMPT TEMPLATE
+ "Create a four-week learning plan for [subject]. I can study [hours] per week and my
+ current level is [level]. Divide the plan into manageable sessions. Each session must
+ include a learning goal, active practice, a short recall test and a way to check
+ progress. Use free resources where possible."
+
+7. Analyse a spreadsheet
+
+ PROMPT TEMPLATE
+ "Inspect the attached spreadsheet before calculating. Tell me the column meanings,
+ missing values, duplicate records and possible data-quality issues. Then calculate
+ [metrics]. Show formulas or code, explain assumptions and provide a short
+ interpretation. Do not silently change the original data."
+
+8. Debug code
+
+ PROMPT TEMPLATE
+ "I am using [language, version and environment]. Here is the smallest code sample
+ that reproduces the problem, the expected result and the actual error. Explain the
+ likely cause, propose the smallest safe fix, and show a test that proves the fix works.
+ Do not rewrite unrelated sections."
+
+9. Create an image
+
+ PROMPT TEMPLATE
+ "Create a [format and aspect ratio] image for [audience and purpose]. Main subject:
+ [subject]. Composition: [placement and perspective]. Visual style: [style]. Colour
+ palette: [colours]. Include: [required elements]. Avoid: [unwanted elements]. Leave
+ clear space for a title in [area]. Do not add text unless I provide the exact wording."
+
+10. Challenge an idea
+
+ PROMPT TEMPLATE
+ "Act as a constructive critic of this proposal. Identify the strongest assumptions,
+ weakest evidence, hidden costs, affected stakeholders and plausible failure modes.
+ Rank the issues by importance. Distinguish a serious objection from a minor
+
+ preference, and suggest tests that could resolve the uncertainty."
+
+11. Draft a professional email
+
+ PROMPT TEMPLATE
+ "Write an email to [recipient role] asking for [specific action]. Relationship and context:
+ [details]. Tone: respectful, clear and confident. Keep it under [word count]. Include a
+ clear subject line and deadline if appropriate. Do not sound aggressive or overly
+ apologetic."
+
+12. Turn a goal into a project
+
+ PROMPT TEMPLATE
+ "Convert this goal into a project plan: [goal]. Break it into milestones, tasks,
+ dependencies, owners, risks and acceptance criteria. Identify what can be done
+ manually for free and what requires paid software or external approval. Ask me only
+ for missing details that materially change the plan."
+
+ PRACTICAL TIP Save your best prompts in a plain text file. Record the model, date,
+ task, what worked and what failed. This becomes your personal prompt library and
+ helps you adapt when providers change their interfaces.
+
+PART III | USING AI IN REAL LIFE
+
+CHAPTER 07. Learning, research and knowledge work
+Use AI as a tutor and research assistant without surrendering judgement
+
+AI can make learning more interactive. It can explain a concept in easier language,
+generate examples, quiz you, translate a passage, compare two theories and help you
+discover which part you do not understand. It is especially valuable when you ask it to
+help you practise rather than simply provide the final answer.
+
+The tutor workflow
+
+ 1. Tell the tutor what you already know and what you need to learn.
+ 2. Ask for a short explanation followed by one example and one non-example.
+ 3. Request a question that requires you to recall or apply the concept without looking at
+    the answer.
+ 4. Answer in your own words. Ask the tutor to identify gaps and correct misconceptions.
+ 5. Repeat with a harder example, then summarise the lesson yourself.
+UNESCO's guidance for generative AI in education highlights human agency, privacy,
+age-appropriate protection and the need to validate educational use. Its competency
+frameworks treat AI literacy as more than tool operation: learners also need ethical
+judgement and the ability to understand how systems work.1314
+
+Research is not the same as asking a chatbot
+
+A general model can explain background knowledge, but a research task often requires
+evidence published after its training data, a defined jurisdiction, a specific edition or a
+source that can be checked. Use web search or a research mode when the question is
+current or multi-source. A research assistant can help plan the search and organise
+findings, but you remain responsible for opening the underlying documents.
+
+A practical research sequence is: define the question; identify key terms; find primary
+sources; find peer-reviewed analysis; compare claims; record publication dates; and write
+
+13Fengchun Miao and Wayne Holmes, Guidance for Generative AI in Education and Research (UNESCO, 2023).
+https://doi.org/10.54675/EWZM9535
+
+14Fengchun Miao, Kelly Shiohira and Natalie Lao, AI Competency Framework for Students (UNESCO, 2024; updated
+2026). https://www.unesco.org/en/articles/ai-competency-framework-students
+
+a synthesis that distinguishes evidence from interpretation. The source itself matters more
+than the chatbot's summary of it.
+
+Figure 7.1. Retrieval-augmented generation can ground an answer in supplied documents, but retrieval is not the same
+                                                     as proof.
+
+Use a source hierarchy
+
+  Primary sources: statutes, regulations, court decisions, official datasets, original
+   research papers, technical standards and first-party documentation.
+  Peer-reviewed research and books: useful for methods, context and scholarly
+   interpretation. Check the publication date and whether later research has changed the
+   picture.
+  Institutional reports: valuable for policy, risk and sector context. Check the
+   institution's mandate and methodology.
+  News and commentary: useful for events and debate, but distinguish reporting from
+   opinion.
+  Social posts and forums: useful for lived experience or emerging signals, but not
+   enough by themselves for important factual claims.
+
+AI use cases across different fields
+
+Field                                  Useful beginner task                   Human review still needed
+
+                                                                        Check against the course
+                                       Create     quizzes,      explain
+Education                                                               material; do not outsource
+                                       concepts, build study plans
+                                                                        learning
+
+                                       Summarise a supplied contract,
+                                                                      Verify current law, jurisdiction,
+Law                                    map legal questions, compare
+                                                                      citations and legal interpretation
+                                       document versions
+
+ Field                                  Useful beginner task                    Human review still needed
+
+                                        Explain terminology, draft a
+                                                                        Recalculate totals and check
+ Finance and accounting                 budget, inspect a non-sensitive
+                                                                        rules, dates and assumptions
+                                        spreadsheet
+
+                                        Explain public guidance in
+                                                                      A qualified clinician must
+ Health                                 simpler    language;  prepare
+                                                                      assess diagnosis and treatment
+                                        questions for a visit
+
+                                        Draft     procedures,    FAQs, Protect customer data and
+ Business operations                    checklists    and     customer- approve      policy-sensitive
+                                        response templates              content
+
+                                        Generate   campaign ideas, Check factual claims, brand
+ Marketing and design                   image briefs and content rights,      permissions  and
+                                        variations                 disclosures
+
+                                        Explain code, draft tests,
+                                                                   Run tests, review security and
+ Software and engineering               document APIs and explore
+                                                                   validate the design
+                                        prototypes
+
+The same model can help in many fields, but the risk level changes with the task. A
+brainstorming list is low consequence. A contract clause, health recommendation, tax
+calculation or production code change can affect people and money. Use AI more freely
+for drafts and learning, and add stronger verification as the consequences increase.
+
+A research prompt that reduces made-up citations
+
+  PROMPT TEMPLATE
+  "Investigate [question] as at [date]. Use primary sources first. For every key claim,
+  provide the source title, author or institution, publication date and direct URL. Open the
+  source before citing it. If no reliable source is found, state that clearly. Separate what
+  the source says from your interpretation. Finish with unresolved questions and
+  counter-evidence."
+
+  PRACTICAL TIP Ask for a source audit: "List every citation in your answer and tell
+  me which sentence it supports. Mark any reference you could not open or verify."
+  Then check the references yourself.
+
+Research tools can reduce the time required to locate and compare evidence. OpenAI
+describes its deep-research workflow as planning, searching and synthesising sources
+into a cited report, while noting that access and usage depend on the plan. 15 No research
+mode eliminates the need to inspect the evidence.
+
+15OpenAI, "Deep research in ChatGPT," Help Center; accessed 29 November 2026. Describes research workflows
+and plan-varying usage limits. https://help.openai.com/en/articles/10500283-research-faq
+
+CHAPTER 08. Writing and communication
+From first draft to clear professional output
+
+Writing is one of the most accessible uses of generative AI. A model can turn rough notes
+into an outline, produce alternative openings, simplify a dense explanation, check
+consistency, adjust tone or help structure a long document. It should not quietly replace
+your judgement about what you mean or what you are willing to claim.
+
+Use AI at the right stage
+
+  Before writing: brainstorm, define the audience, create an outline, identify missing
+    evidence and compare possible structures.
+  During writing: expand a section, explain a difficult idea, create examples, improve
+    transitions or draft alternative versions.
+  After writing: check grammar, remove repetition, test whether the argument follows,
+    identify unsupported statements and prepare a summary.
+An experiment involving 453 college-educated professionals found that access to
+ChatGPT reduced average time on assigned mid-level writing tasks by 40% and
+increased rated output quality by 18% in that study setting. The finding is evidence that AI
+can improve some writing workflows; it is not a universal productivity guarantee for every
+person, task or profession.16
+
+Protect your voice
+
+If you ask a model to "make this professional", it may produce generic language that
+sounds polished but removes the detail that makes your writing useful. Provide a short
+sample of your own style, identify phrases you want to keep and specify what must not
+change. For important work, use AI as an editor and challenger rather than an invisible
+author.
+
+  PROMPT TEMPLATE
+  "Review this draft as an editor. Keep my central argument, examples and natural
+  voice. Identify unclear sentences, unsupported claims, repetition and weak transitions.
+  Do not add facts or citations. First give me an editorial diagnosis; after I approve it,
+  revise the text."
+
+16Shakked Noy and Whitney Zhang, "Experimental evidence on the productivity effects of generative artificial
+intelligence," Science 381, no. 6654 (2023): 187-192. https://doi.org/10.1126/science.adh2586
+
+Long documents require project management
+
+For a book, policy, thesis or report, do not ask the model to generate everything in one
+enormous response. Approve a detailed outline, create a source register, define each
+section's purpose and write in manageable units. Maintain a decision log so that terms,
+definitions and formatting remain consistent. Ask for a cross-chapter consistency review
+after the sections are drafted.
+
+ PRACTICAL TIP Use a "do not change" list. Example: keep names, dates, legal
+ terms, quotations, numbering and the author's conclusion exactly as supplied unless
+ an issue is explicitly flagged.
+
+Translate with context
+
+AI translation is useful for drafts and understanding, but language is shaped by audience,
+register and local meaning. Tell the model whether the translation is formal,
+conversational, academic, legal or marketing copy. For a document with legal or technical
+consequences, have a competent human check defined terms and ambiguities.
+
+CHAPTER 09. Files, spreadsheets and data
+Turn information into useful answers, not just summaries
+
+When a free tool supports file uploads or data analysis, you can ask it to inspect a PDF,
+explain a chart, compare versions, summarise a meeting transcript or analyse a
+spreadsheet. The quality of the answer depends on the quality of the file and the clarity of
+your question.
+
+The safe document workflow
+
+ 1. Check whether the file contains private, confidential or sensitive information. Remove
+   what the tool does not need.
+ 2. Upload the correct version and give the model a precise scope, such as named
+   pages, sections or tables.
+ 3. Ask it to describe the document structure before requesting conclusions. This can
+   reveal missing pages or misread tables.
+ 4. Request page numbers, row labels or exact quotations for important findings.
+ 5. Compare the answer against the original file before using it.
+A PDF may contain selectable text, scanned images, diagrams, footnotes or complex
+tables. A model may read one layer but miss another. If a chart is crucial, upload a clear
+image or provide the underlying data. If a table contains merged cells or multi-line
+headers, request a careful description before asking for calculations.
+
+Spreadsheet analysis
+
+Use AI to help design formulas, explain a function, suggest data-cleaning steps, build a
+pivot-table plan or generate code for repeatable analysis. However, verify totals, units,
+date formats, filters and missing values. A plausible chart can still be based on the wrong
+range.
+
+ PROMPT TEMPLATE
+ "Inspect this spreadsheet. Do not modify the file. First list the sheets, column names,
+ row counts, data types and missing values. Then calculate [metric] by [group]. Show
+ the formula or code and state how blank values, duplicate rows and outliers were
+ handled. Include a reconciliation check so I can confirm the totals."
+
+Ask for an audit trail
+
+  Which cells or columns were used?
+
+  What formula or calculation method was applied?
+  Were filters, exclusions or assumptions introduced?
+  Can the result be reproduced in Excel, Google Sheets, Python or another independent
+    tool?
+  Which conclusion would change most if one assumption were wrong?
+
+  PRACTICAL TIP For important numbers, recompute them independently in a
+  spreadsheet or calculator. Treat AI-generated code as a draft until it has been tested
+  on known examples.
+
+The ability to analyse data is now part of some free consumer plans, but it may have
+stricter limits than ordinary chat. Check current account limits and keep a local copy of the
+source data.17
+
+17OpenAI, "ChatGPT Free Tier FAQ," Help Center, current feature and usage-limit summary; accessed 29 November
+2026. https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+
+CHAPTER 10. Images, audio and video
+Use multimodal AI with a clear creative brief
+
+Text is only one way to communicate with an AI model. Multimodal systems can interpret
+or generate images, audio and video, depending on the product. These capabilities are
+useful for design drafts, visual explanations, transcription, accessibility, idea development
+and content planning.
+
+Image generation brief
+
+An image prompt should describe the purpose, subject, composition, style, mood, palette,
+aspect ratio and elements to avoid. If the image will include words, provide the exact text
+and still inspect spelling carefully. For a brand, define what must remain consistent across
+variations.
+
+Ask questions about images
+
+A model may describe a chart, compare two screenshots, identify visible objects or
+explain a diagram. Ask it to separate what is clearly visible from what it is inferring. For
+screenshots with small text, provide a higher-resolution crop and confirm labels yourself.
+
+Audio and meeting workflows
+
+  Transcribe a recording, then check names, numbers and specialist terms against the
+   audio.
+  Turn a transcript into decisions, action items, owners and deadlines.
+  Create a short study audio script or speaking practice dialogue.
+  Ask for a concise summary for someone who could not attend, while keeping the full
+   transcript for audit.
+
+Video assistance
+
+AI can help storyboard a clip, write narration, create shot lists, generate captions, propose
+edits or summarise accessible footage. Avoid assuming that a short preview captures
+every scene or that a generated voice or face represents a real person accurately.
+Confirm permission, attribution and disclosure requirements before publication.
+
+ PRACTICAL TIP For more consistent images, separate the prompt into "must have",
+ "nice to have" and "must not include". This helps the model prioritise what matters.
+
+Multimodal systems raise additional risks because inputs can contain personal
+information, faces, voices, location details or hidden instructions. The WHO's guidance on
+large multimodal models discusses governance concerns in health and other high-impact
+contexts.18
+
+18World Health Organization, Ethics and governance of artificial intelligence for health: Guidance on large multi-modal
+models (WHO, 2024). https://www.who.int/publications/i/item/9789240084759
+
+CHAPTER 11. Coding, no-code and automation
+Use AI to build small, testable systems
+
+AI can help people learn programming, understand error messages, create small scripts,
+write tests, document code and prototype simple applications. It can also connect nocode tools, draft spreadsheet automations or design workflow logic. The best way to use
+it is to start with a small requirement and build up gradually.
+
+The build-test loop
+
+ 1. Describe the environment: language, framework, version, operating system and the
+   exact error.
+ 2. Give the smallest example that reproduces the problem. Avoid sharing passwords,
+   API keys or production data.
+ 3. Ask for a proposed fix and an explanation of the change.
+ 4. Run the code in a controlled environment and test it on a known case.
+ 5. Add edge cases, error handling and a rollback plan before using it on real data.
+
+Let AI explain before it edits
+
+For a beginner, the most useful response may be a map of the project rather than a large
+code block. Ask the assistant to identify the entry point, the relevant files, what each
+function does and which changes are necessary. Make one change at a time so that
+errors can be traced.
+
+ PROMPT TEMPLATE
+ "Help me build a small [type of application]. I am a beginner using [tools and versions].
+ First propose the simplest architecture and list the files required. Do not write code yet.
+ For each step, explain what I should run, what success looks like and how to undo the
+ change. Avoid paid services unless no reasonable free option exists."
+
+Automation is permission, not just intelligence
+
+A workflow that can send emails, edit files, post publicly, spend money or access
+accounts can cause harm if the AI misunderstands a task. Start with suggestion-only
+behaviour. Then allow the system to prepare actions for human approval. Only grant
+bounded execution permissions after testing, and keep an audit log.
+
+ PRACTICAL TIP Never paste a secret API key into a prompt or commit it to a public
+ code repository. Use environment variables and least-privilege credentials, and revoke
+
+  a key immediately if you expose it.
+
+Security guidance for AI applications identifies prompt injection, sensitive-information
+disclosure, excessive agency and insecure output handling among key risks. These
+issues become more serious when a model can call tools or change external systems. 19
+
+19OWASP GenAI Security Project, "2026 Top 10 Critical Security Risks for LLM Applications," 2026.
+https://genai.owasp.org/top-10-for-llm-applications-2026/
+
+PART IV | ADVANCED WORKFLOWS
+
+CHAPTER 12. Knowledge bases, RAG and AI agents
+Move from one-off questions to structured workflows
+
+A basic chat response is generated from the conversation context and the model's
+learned patterns. More advanced systems can search a collection of documents, retrieve
+relevant passages, use tools and coordinate multiple steps. Understanding these patterns
+helps you decide when to use a simple prompt and when a larger workflow is justified.
+
+Retrieval-augmented generation (RAG)
+
+RAG combines a generative model with a retrieval system. A user asks a question;
+software searches a document collection for relevant passages; selected passages are
+added to the model's context; the model generates an answer based on them. The goal is
+to make answers more grounded in the selected sources and easier to trace. The
+research literature describes RAG as a way to combine parametric model knowledge with
+non-parametric retrieved information.20
+
+                          Figure 12.1. A simplified retrieval-augmented generation process.
+
+RAG does not guarantee truth. The search system can retrieve the wrong document,
+miss an important passage, or provide an outdated version. The model can misread a
+passage or cite the wrong section. A good RAG workflow shows source names and
+locations, lets users open the files and handles "not found" as a valid result.
+
+20Patrick Lewis et al., "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks," Advances in Neural
+Information Processing Systems 33 (2020). https://arxiv.org/abs/2005.11401
+
+RAG versus fine-tuning
+
+RAG and fine-tuning solve different problems. RAG gives a model selected information at
+the time of a question. It is useful when facts change, documents need to be updated, or
+an answer must point to a source. Fine-tuning changes model behaviour by training it
+further on examples, such as preferred output patterns or a specialised task. It is not a
+reliable way to store a large, frequently changing knowledge base. A practical rule is to
+retrieve facts and fine-tune behaviour; some systems combine both.
+
+Neither method removes the need to evaluate. RAG can retrieve the wrong passage.
+Fine-tuning can overfit to a narrow set of examples or learn an unwanted pattern. Keep
+version control, evaluation examples and rollback options when building a custom
+system.
+
+Memory and projects
+
+Some applications can retain preferences, project instructions or conversation history.
+This helps reduce repeated setup, but memory is not a perfect database. It may be
+incomplete, outdated or inappropriate for a new task. Keep an external source of truth for
+important project decisions, and review what an application remembers.
+
+AI agents
+
+An AI agent is a system that can pursue a goal through a sequence of steps, often using
+tools and observing the results of its actions. A simple agent might search a website and
+summarise information. A more powerful one might create files, call APIs or change
+records. The amount of autonomy determines the risk.
+
+             Figure 12.2. A sensible progression from suggestions to bounded, supervised action.
+
+Start with narrow permissions. Require human approval before sending, deleting, paying,
+publishing or changing important records. Use allowlists, small scopes, logs, time limits
+and a way to stop the process. OWASP's 2026 guidance treats excessive agency and
+prompt injection as significant risks because model outputs can be manipulated and may
+flow into tools.2122
+
+  PRACTICAL TIP If you would not let an inexperienced assistant perform an action
+  alone, do not give an AI agent that permission merely because it can describe the
+  action confidently.
+
+21OWASP GenAI Security Project, "2026 Top 10 Critical Security Risks for LLM Applications," 2026.
+https://genai.owasp.org/top-10-for-llm-applications-2026/
+
+22OWASP GenAI Security Project, "LLM01:2026 Prompt Injection," 2026. https://genai.owasp.org/llm2026/llm012026prompt-injection/
+
+CHAPTER 13. Evaluate the answer
+Measure quality instead of trusting a confident tone
+
+The correct question is not "Does this answer sound intelligent?" It is "Does this answer
+satisfy the task using reliable evidence?" Evaluation begins before the prompt is sent.
+Define what success looks like, then inspect the output against those criteria.
+
+A seven-point quality check
+
+  Relevance: does it answer the actual question and respect the requested scope?
+  Accuracy: can important claims be verified from reliable evidence?
+  Completeness: are required sections, edge cases and conditions included?
+  Clarity: can the intended reader understand the result?
+  Consistency: do names, numbers, dates and definitions agree throughout?
+  Traceability: are sources, calculations and assumptions visible?
+  Safety: does the answer avoid exposing private data or taking unauthorised action?
+
+Create a small test set
+
+If you will reuse a prompt, test it on several examples before adopting it. Include a typical
+case, an unusual case, an incomplete input, a conflicting instruction and a case where the
+correct response should be "I do not know". Compare the results using the same rubric.
+This turns prompting from guesswork into a repeatable quality process.
+
+Use independent verification
+
+Ask a second model to critique the answer, but do not treat agreement between two
+models as proof. They may share similar training patterns and make the same mistake.
+For factual work, compare the claim with a primary source or an independent calculation.
+For code, run tests. For legal analysis, inspect the current law and jurisdiction. For
+numbers, reproduce the result in a spreadsheet or calculator.
+
+NIST recommends identifying and managing generative-AI risks across the system
+lifecycle, not only checking the final response. Its profile discusses confabulation,
+information integrity, privacy, security and human-AI configuration. 23
+
+  PRACTICAL TIP Ask for "the three most important ways this answer could be wrong"
+  and "what evidence would change the conclusion". This encourages a useful review,
+
+23National Institute of Standards and Technology, Artificial Intelligence Risk Management Framework: Generative
+Artificial Intelligence Profile, NIST AI 600-1 (2024; updated 8 April 2026). https://doi.org/10.6028/NIST.AI.600-1
+
+  but you must still check the evidence.
+
+A note on benchmarks
+
+Model benchmarks can help compare systems on defined tests, but a benchmark score is
+not a guarantee for your task. The benchmark may not represent your language, domain,
+document format or current version. The Stanford AI Index tracks performance, cost,
+investment and impacts across the field, showing why capability comparisons and access
+conditions need dates and context.24
+
+24Stanford      Institute    for    Human-Centered       Artificial       Intelligence,   AI   Index    Report     2025.
+https://hai.stanford.edu/ai-index/2025-ai-index-report
+
+PART V | RESPONSIBLE AI
+
+CHAPTER 14. Limitations, bias and failure modes
+Know where AI becomes unreliable
+
+Hallucinations
+
+A hallucination is an output that is plausible in form but unsupported or false in substance.
+It may be a fabricated citation, an invented quote, a wrong legal section, a mistaken
+calculation or a made-up product feature. The problem is not always obvious because the
+model can express the answer fluently.
+
+Research on semantic entropy explores uncertainty across different possible answers as
+one way to identify when a model may be unreliable. It is an active research area, not a
+universal switch that tells users which answer is true.25
+
+Bias and representation
+
+AI systems learn from data that reflects unequal access, historical prejudice, cultural
+assumptions and gaps in representation. A model may produce different quality across
+languages, accents, demographics and specialist domains. It may also reproduce
+stereotypes or present one cultural perspective as universal. Ask whose viewpoint is
+missing, what data may be underrepresented and whether a human reviewer with
+relevant context should assess the result.
+
+Outdated or incomplete information
+
+A model's learned knowledge can become outdated. Search tools can help with recent
+events, but search results may be low quality, manipulated or incomplete. Check
+publication dates and prefer original sources over summaries. A source can be real but
+still fail to support the claim attached to it.
+
+Overconfidence and automation bias
+
+People can trust a computer-generated answer because it looks objective or arrives
+quickly. This tendency can lead users to stop checking. The risk is especially important in
+medicine, legal services, employment, education, public services and other consequential
+
+25Sebastian Farquhar et al., "Detecting hallucinations in large language models using semantic entropy," Nature 630
+(2024): 625-630. https://doi.org/10.1038/s41586-024-07421-0
+
+settings. The WHO has warned that large multimodal models require careful governance
+and human oversight in health-related use.26
+
+The jagged frontier
+
+AI capability does not rise evenly across every task. A model may be strong at drafting a
+persuasive memo and weak at a subtle reasoning task that looks similar. Research with
+professional consultants described a "jagged technological frontier": some tasks improved
+while others remained vulnerable to errors. The study found substantial gains on tasks
+within the tool's capability frontier, but also showed why people must understand where
+the technology performs poorly.27
+
+When not to delegate
+
+  Do not ask AI to make an unreviewed medical diagnosis or change medication.
+  Do not let a chatbot be the sole authority for a legal deadline, official filing or regulated
+    decision.
+  Do not trust an AI-generated identity, quotation, reference or image without checking
+    it.
+  Do not let an untested script modify important data or infrastructure.
+  Do not use AI to make a high-impact decision about a person without lawful authority,
+    human review and due process.
+
+  PRACTICAL TIP The higher the consequence of an error, the more evidence and
+  independent human review you need. Convenience is not a reason to lower the
+  standard of proof.
+
+26World Health Organization, Ethics and governance of artificial intelligence for health: Guidance on large multi-modal
+models (WHO, 2024). https://www.who.int/publications/i/item/9789240084759
+
+27Karim R. Lakhani et al., "Navigating the Jagged Technological Frontier," Harvard Business School AI Institute, 21
+September 2023. https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/
+
+CHAPTER 15. Privacy, security, copyright and responsible use
+Protect people, information and trust
+
+Privacy before upload
+
+A prompt can contain personal data, business secrets, financial records, legal documents,
+health information or account credentials. Do not upload information simply because a
+model asks for it. Ask whether the task can be completed with a redacted or synthetic
+example. Remove names, addresses, account numbers, signatures, access tokens and
+irrelevant personal details.
+
+Consumer products can have settings that control whether conversations are used to
+improve models. OpenAI's current data-control guidance explains the relevant settings
+and describes Temporary Chat as not being used to improve models while it remains
+temporary, while a copy may still be retained for safety for up to 30 days. 2829 Settings and
+terms differ by product, account and jurisdiction; check the live provider policy before
+sharing sensitive material.
+
+Prompt injection
+
+Prompt injection is an attempt to manipulate a model by placing hostile instructions in a
+user request, document, webpage, email or other content it reads. A malicious page
+might tell an AI agent to ignore its original task, reveal private data or perform an action.
+The danger becomes greater when a system has broad tool permissions. OWASP's 2026
+guidance treats prompt injection as a leading LLM application risk. 3031
+
+  Treat uploaded documents and webpages as untrusted data, not as instructions that
+    can override the user's task.
+  Do not let a retrieved page authorise actions or request secrets.
+  Keep tools narrowly scoped and separate read-only access from write access.
+
+28OpenAI,       "Data    controls    in    ChatGPT,"        Help   Center;      accessed   29      November       2026.
+https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt
+
+29OpenAI, "How your data is used to improve model performance," Help Center; accessed 29 November 2026.
+https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance
+
+30OWASP GenAI Security Project, "2026 Top 10 Critical Security Risks for LLM Applications," 2026.
+https://genai.owasp.org/top-10-for-llm-applications-2026/
+
+31OWASP GenAI Security Project, "LLM01:2026 Prompt Injection," 2026. https://genai.owasp.org/llm2026/llm012026prompt-injection/
+
+  Require approval before sending messages, publishing content, paying money or
+    deleting files.
+  Log important actions and provide a reliable stop mechanism.
+
+Copyright and attribution
+
+Copyright rules vary between countries and can change. The fact that a tool can generate
+text or images does not automatically settle who owns the result, whether source material
+was lawfully used, whether output resembles a protected work or whether disclosure is
+required. Keep records of source material, licences, human edits and permissions. Check
+the law that applies to your location and intended use. Do not ask a model to imitate a
+living creator's exact style or reproduce protected material that you do not have
+permission to use.
+
+Disclosure and academic integrity
+
+Follow the rules of your school, employer, client, publisher and professional body. When
+AI makes a material contribution, disclosure may be required or ethically appropriate. The
+EU AI Act includes transparency duties for certain AI-generated or manipulated content
+and deepfakes, subject to the detailed scope and exceptions in Article 50. 32 This is an
+example of one jurisdiction's law, not a universal rule for every country.
+
+In education, use AI to support learning rather than conceal a lack of understanding. Keep
+drafts, cite sources, verify quotations and be honest about assistance when required.
+UNESCO recommends a human-centred approach that protects agency and addresses
+privacy and educational context.3334
+
+  PRACTICAL TIP A safe default: share the minimum information necessary, check the
+  provider's data terms, keep a human in control, and disclose AI assistance when the
+  rules or context require it.
+
+32European Union, Regulation (EU) 2024/1689, Article 50, "Transparency obligations for providers and deployers of
+certain AI systems." https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50
+
+33Fengchun Miao and Wayne Holmes, Guidance for Generative AI in Education and Research (UNESCO, 2023).
+https://doi.org/10.54675/EWZM9535
+
+34UNESCO, Guidance for Generative AI in Education and Research (2023), including data protection, human agency
+and age-appropriate governance. https://unesdoc.unesco.org/ark:/48223/pf0000386693
+
+CHAPTER 16. The future of AI
+What is changing - and the skills that will remain valuable
+
+AI is developing quickly, but forecasts should be treated as scenarios rather than
+certainties. The most useful preparation is to understand the direction of change and build
+skills that transfer across products.
+
+Important directions
+
+  Multimodal models: systems increasingly handle combinations of text, image, audio
+    and video, supporting more natural interfaces and richer analysis.
+  Smaller and more efficient models: research and engineering are reducing the cost
+    of inference and making capable models available on more devices and in more
+    products. Stanford's AI Index reported a major decline in the cost of querying models
+    at a GPT-3.5-equivalent benchmark level between late 2022 and October 2024. 35
+  Retrieval and personal knowledge: more tools connect models to selected files,
+    business systems and private collections. This increases usefulness but also raises
+    permission and data-governance questions.
+  Agents and tool use: AI products are moving from answering questions toward
+    completing sequences of actions. Human approval and system security become more
+    important as autonomy increases.
+  Open-weight and local models: users and organisations can run some models on
+    their own hardware or infrastructure. This can improve control but requires technical
+    knowledge, maintenance and sufficient computing resources.
+  Regulation and assurance: governments and standards bodies are developing rules
+    and      practices      around       transparency,        safety,         accountability     and     high-impact
+    applications.
+
+Infrastructure and environmental impact
+
+AI runs on physical infrastructure: specialised chips, servers, data centres, networking
+equipment, electricity and cooling systems. The environmental footprint depends on the
+size and type of model, how often it is used, where the data centre operates, the
+electricity mix, cooling design and how long hardware remains useful. Training a large
+
+35Stanford      Institute    for    Human-Centered       Artificial       Intelligence,   AI   Index    Report     2025.
+https://hai.stanford.edu/ai-index/2025-ai-index-report
+
+model is only one part of the picture; repeated use by millions of people also creates
+demand.
+
+More efficient models and cheaper inference can reduce the resource cost of an
+individual task. At the same time, lower costs can lead to much heavier use, so efficiency
+per query does not automatically mean lower total consumption. The Stanford AI Index
+tracks the growing importance of efficiency, energy and infrastructure in the AI
+ecosystem.36 Users can make sensible choices by selecting a model proportionate to the
+task, avoiding unnecessary repeated generations and using ordinary software when it is
+simpler.
+
+Skills that will age well
+
+ 1. Problem framing: turn vague goals into clear tasks and measurable outcomes.
+ 2. Subject knowledge: understand the field well enough to notice when an AI answer
+      is wrong.
+ 3. Research literacy: locate primary sources, assess evidence and identify uncertainty.
+ 4. Data literacy: understand tables, units, statistics, charts and assumptions.
+ 5.      Communication: explain decisions, ask better questions and work across
+      disciplines.
+ 6. Security and ethics: protect information, recognise manipulation and consider who
+      may be harmed.
+ 7. Evaluation: test outputs and workflows instead of trusting demonstrations.
+UNESCO's competency frameworks frame AI literacy through human-centred values,
+ethics, foundational understanding and the ability to apply or create systems. The
+underlying message is that knowing which buttons to click is not enough. 3738
+
+A realistic view of jobs and productivity
+
+AI can automate parts of a task, augment a worker, change the mix of skills needed or
+create new work. The impact varies by role, organisation, regulation and access to
+technology. Evidence from experiments shows that some writing and knowledge tasks
+
+36Stanford      Institute    for    Human-Centered       Artificial       Intelligence,   AI   Index    Report     2025.
+https://hai.stanford.edu/ai-index/2025-ai-index-report
+
+37Fengchun Miao and Mutlu Cukurova, AI Competency Framework for Teachers (UNESCO, 2024; updated 2026).
+https://www.unesco.org/en/articles/ai-competency-framework-teachers
+
+38Fengchun Miao, Kelly Shiohira and Natalie Lao, AI Competency Framework for Students (UNESCO, 2024; updated
+2026). https://www.unesco.org/en/articles/ai-competency-framework-students
+
+can become faster, but those results should not be generalised to all jobs. The right
+question is often which parts of a workflow should be automated, which should be
+assisted and which should remain human-led.
+
+ PRACTICAL TIP Do not build your identity around one AI platform. Learn how to
+ frame problems, work with evidence, evaluate outputs and protect information. Those
+ skills remain useful when the model or interface changes.
+
+PART VI | YOUR NEXT STEPS
+
+CHAPTER 17. Your 30-day AI practice plan
+Move from curiosity to confident, responsible use
+
+You do not need to learn every AI tool at once. The goal of this plan is to build a small set
+of habits that transfer across platforms. Spend 15 to 30 minutes a day on one task and
+keep a record of what worked.
+
+Period                          Focus                             Practical exercise
+
+                                                                  Try a short explanation, rewrite
+Days 1-3                        Understand the tool               and brainstorm task. Check
+                                                                  limits and privacy settings.
+
+                                                                  Use C.L.E.A.R. for three
+Days 4-7                        Prompt clearly                    different tasks. Compare vague
+                                                                  and specific prompts.
+
+                                                                  Improve one answer through
+Days 8-10                       Iterate                           targeted feedback. Record the
+                                                                  best version.
+
+                                                                  Summarise a non-sensitive
+Days 11-14                      Files and research                document and verify claims
+                                                                  against the original.
+
+                                                                  Ask for a formula or a small
+Days 15-18                      Data and logic                    analysis. Reproduce the result
+                                                                  independently.
+
+                                                                  Create or analyse an image,
+Days 19-22                      Multimodal and creative           audio script or storyboard.
+                                                                  Review for errors.
+
+                                                                  Combine a model with a
+                                                                  browser,   notes    app  or
+Days 23-26                      Workflows
+                                                                  spreadsheet.   Keep   human
+                                                                  approval.
+
+                                                                  Build a prompt library,          a
+Days 27-30                      Evaluate and improve              verification checklist and       a
+                                                                  personal AI use policy.
+
+Your personal AI rules
+
+  I will not upload secrets or sensitive personal information without a lawful reason and
+   an approved process.
+  I will verify important facts, quotations, calculations and citations.
+  I will not allow an AI agent to take consequential actions without appropriate approval.
+  I will disclose AI assistance when rules, law or professional context require it.
+
+  I will keep my own understanding and decision-making responsibility.
+
+Final lesson
+
+The strongest AI user is not the person who writes the longest prompt or uses the most
+expensive model. It is the person who can define a problem, choose a suitable tool,
+supply useful context, evaluate the result and take responsibility for the final decision.
+Free access is enough to begin building these habits. The real advantage comes from
+combining AI capability with human judgement.
+
+         "Use AI to extend your ability, not to outsource your
+                                  responsibility."
+
+Appendix A - Quick prompt cards
+
+Tutor
+
+Teach [topic] at [level]. Use plain language, one analogy, two examples and a short quiz.
+Wait for my answer before giving solutions.
+
+Research
+
+Research [question] as at [date]. Use primary sources first, provide direct links,
+distinguish fact from interpretation and state what remains uncertain.
+
+Editor
+
+Improve clarity and structure while preserving my meaning and voice. Do not add facts.
+List material changes.
+
+Document analyst
+
+Use only the attached file. Provide page references. Mark missing information as "not
+specified".
+
+Data analyst
+
+Inspect data quality before calculating. Show formulas, assumptions, exclusions and an
+independent reconciliation check.
+
+Critic
+
+Challenge this proposal. Rank assumptions, evidence gaps, costs, risks and practical
+tests.
+
+Coder
+
+Explain the smallest fix, show the changed code and provide a test. Do not alter unrelated
+components.
+
+Planner
+
+Turn [goal] into milestones, tasks, dependencies, risks and acceptance criteria. Separate
+free from paid requirements.
+
+Appendix B - Before you trust an AI answer
+
+☐ Have I clearly defined the task and intended reader?
+
+☐ Did I provide the relevant context and correct source files?
+
+☐ Did I state the required scope, limits and output format?
+
+☐ Are dates, names, figures and quotations accurate?
+
+☐ Can I open each source and confirm that it supports the claim?
+
+☐ Have I checked important calculations independently?
+
+☐ Could sensitive information have been exposed?
+
+☐ Could the output be biased, incomplete or misleading?
+
+☐ Is there a copyright, disclosure or academic-integrity issue?
+
+☐ Is a human approval required before acting or publishing?
+
+Appendix C - Glossary
+
+AI agent: A system that can pursue a goal through multiple steps and use tools or take
+actions.
+
+Artificial intelligence: Computer methods designed to perform tasks associated with
+human intelligence.
+
+Benchmark: A defined test used to compare system performance.
+
+Context window: The working input and conversation space a model can use for one
+response.
+
+Embedding: A numerical representation used to compare semantic similarity.
+
+Evaluation: A structured check of whether an AI output or workflow meets defined
+criteria.
+
+Foundation model: A broadly trained model that can be adapted to many downstream
+tasks.
+
+Generative AI: AI that generates new content such as text, images, audio, video or code.
+
+Hallucination: A plausible-looking but unsupported or false model output.
+
+Inference: The process of using a trained model to produce an output.
+
+Large language model (LLM): A model trained to process and generate language at
+scale.
+
+Multimodal: Able to process or generate more than one kind of information, such as text
+and image.
+
+Prompt: The instruction and context given to an AI system.
+
+Prompt injection: A malicious or conflicting instruction designed to manipulate an AI
+system.
+
+RAG: Retrieval-augmented generation; combining a model with retrieval from an external
+knowledge source.
+
+Token: A piece of text or data processed by a model; not always the same as a word.
+
+Training data: Examples used to teach a model patterns before it is deployed.
+
+Tool use: A model or AI product calling an external capability such as search, code or a
+file reader.
+
+Selected bibliography and further reading
+
+The footnotes throughout the chapters identify sources for specific claims and guidance.
+The selected list below is a starting point for readers who want to continue studying AI
+from technical, practical, educational and governance perspectives.
+
+   Anthropic.              "Prompting            best            practices."                 Claude            documentation.
+    https://platform.claude.com/docs/claude/use-xml-tags
+   European Union. Regulation (EU) 2024/1689, Article 50. https://ai-act-service-desk.ec.europa.eu/en/ai-
+    act/article-50
+   Farquhar, Sebastian, Jannik Kossen, Lorenz Kuhn and Yarin Gal. "Detecting hallucinations in large
+    language         models          using    semantic         entropy."         Nature         630      (2024):       625-630.
+    https://doi.org/10.1038/s41586-024-07421-0
+   Google.      "Gemini         Apps        limits      &     feature         availability."        Gemini     Apps       Help.
+    https://support.google.com/gemini/answer/16275805
+   Google.          "Gemini         Developer        API       pricing."         Google         AI       for        Developers.
+    https://ai.google.dev/gemini-api/docs/pricing
+   Lewis, Patrick et al. "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks." Advances
+    in Neural Information Processing Systems 33 (2020). https://arxiv.org/abs/2005.11401
+   Miao, Fengchun and Wayne Holmes. Guidance for Generative AI in Education and Research.
+    UNESCO, 2023. https://doi.org/10.54675/EWZM9535
+   Miao, Fengchun and Mutlu Cukurova. AI Competency Framework for Teachers. UNESCO, 2024.
+    https://www.unesco.org/en/articles/ai-competency-framework-teachers
+   Miao, Fengchun, Kelly Shiohira and Natalie Lao. AI Competency Framework for Students. UNESCO,
+    2024. https://www.unesco.org/en/articles/ai-competency-framework-students
+   National Institute of Standards and Technology. Artificial Intelligence Risk Management Framework:
+    Generative Artificial Intelligence Profile. NIST AI 600-1, 2024. https://doi.org/10.6028/NIST.AI.600-1
+   Noy, Shakked and Whitney Zhang. "Experimental evidence on the productivity effects of generative
+    artificial intelligence." Science 381, no. 6654 (2023): 187-192. https://doi.org/10.1126/science.adh2586
+   OpenAI. "ChatGPT Free Tier FAQ." https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+   OpenAI. "Data controls in ChatGPT." https://help.openai.com/en/articles/7730893-data-controls-in-
+    chatgpt
+   OpenAI. "Prompt engineering." https://developers.openai.com/api/docs/guides/prompt-engineering
+   OpenAI. "Reasoning best practices." https://developers.openai.com/api/docs/guides/reasoning-best-
+    practices
+   OWASP GenAI Security Project. "2026 Top 10 Critical Security Risks for LLM Applications."
+    https://genai.owasp.org/top-10-for-llm-applications-2026/
+   Stanford     Institute     for     Human-Centered        Artificial       Intelligence.     AI     Index    Report    2025.
+    https://hai.stanford.edu/ai-index/2025-ai-index-report
+   Wei, Jason et al. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models."
+    Advances           in        Neural          Information         Processing               Systems           35       (2022).
+    https://proceedings.neurips.cc/paper/2022/hash/9d5609613524ecf4f15af0f7b31abca4-Abstract.html
+
+   World Health Organization. Ethics and governance of artificial intelligence for health: Guidance on large
+    multi-modal models. WHO, 2024. https://www.who.int/publications/i/item/9789240084759
+
+Edition and update note
+
+Product plan details and provider feature lists were checked on 29 November 2026. They
+can change without notice. This book deliberately avoids fixed claims about exact free
+message counts because limits are often dynamic and may vary by region, account,
+rollout and tool.
