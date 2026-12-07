@@ -154,7 +154,7 @@ async function writePdf(book, body) {
       paragraphGap: 3
     });
 
-  const wordCount = body.split(/\\s+/).filter(Boolean).length;
+  const wordCount = body.split(/\s+/).filter(Boolean).length;
   const pageCount = doc.bufferedPageRange().count;
   if (wordCount < 5000) {
     throw new Error(`Source text unexpectedly short for ${book.title}: ${wordCount} words.`);
