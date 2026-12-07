@@ -201,7 +201,7 @@ function addBodyBlock(doc, lines, book) {
     }
     if (book.notesPanels) addNotesPanel(doc);
     doc.moveDown(0.85);
-    return { partOpen: false };
+    return { partOpen: false, page: chapterPage };
   }
 
   doc._partOpen = false;
