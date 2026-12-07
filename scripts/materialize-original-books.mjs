@@ -135,9 +135,10 @@ function makeBlocks(content) {
     const joined = lines.join(" ");
     const words = joined.split(/\s+/).filter(Boolean).length;
     const citationLead =
-      /^\d{1,3}[.)]\s+(?:Source note:|[A-Z][A-Za-z'-]+,?\s+(?:“|"))/.test(first) ||
-      /^https?:\/\//i.test(first) ||
+      /^\d{1,3}\s*(?:Source note:|[A-Z][A-Za-z&.'’ -]{2,80},\s*(?:["'“]|[A-Z]))/.test(first) ||
+      /^(?:https?:\/\/|www\.|hash\/)/i.test(first) ||
       /\bdoi\.org\//i.test(joined) ||
+      /^(?:OWASP|NIST|BIS|Bank of Japan|Ministry of Finance|Bitcoin Developer Reference|Bitcoin Improvement Proposals)\b/i.test(first) && words <= 45 ||
       /^(?:Source|Reference|Retrieved|Accessed):?\s/i.test(first);
     if (citationLead && words <= 80 && blocks.length > 0) {
       blocks[blocks.length - 1].push("Source note: " + joined);
