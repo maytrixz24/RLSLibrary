@@ -89,11 +89,18 @@ function makeBlocks(content) {
       }
       if (raw[j] && /^TRY THIS$/i.test(raw[j][0] || "")) {
         combined.push("TRY THIS");
-        j += 1;
-        if (raw[j]) {
-          combined.push(...raw[j]);
+        const inlineExercise = raw[j].slice(1);
+        if (inlineExercise.length > 0) {
+          // Most source extracts keep the TRY THIS heading and its text
+          // in one paragraph block. Do not consume the next chapter.
+          combined.push(...inlineExercise);
+        } else if (raw[j + 1] &&
+          !isPartHeading(raw[j + 1][0] || "") &&
+          !isChapterHeading(raw[j + 1][0] || "")) {
+          combined.push(...raw[j + 1]);
           j += 1;
         }
+        j += 1;
       }
       blocks.push(combined);
       i = j - 1;
