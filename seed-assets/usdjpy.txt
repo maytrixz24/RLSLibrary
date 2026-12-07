@@ -1,0 +1,1365 @@
+A quick note before we start
+
+This book is for learning, research, and strategy testing. It is not financial
+advice, a signal service, or a promise of profit. Foreign-exchange trading
+uses leverage and can create losses larger than a beginner expects. Use a
+demo account first, understand your broker’s contract size and costs, and
+never risk money needed for daily life.
+
+The main idea A professional trader is not someone who wins every
+day. A professional trader follows a repeatable process, measures risk,
+and keeps learning when the market says, “Not today.”
+
+How this mini book works
+
+The English is intentionally friendly and simple. Important trading words
+are explained in plain language, and a few IELTS-style reading tasks
+appear near the end. You will see paragraphs, short lists, tables, and
+diagrams so the book does not feel like a long academic paper.
+
+All clock times are written in Jakarta time (WIB, UTC+7). New York and
+London daylight-saving changes can move their sessions by one hour.
+Japan and Indonesia do not use daylight saving time, so the Tokyo fixing
+time stays stable.
+
+01 | Meet USDJPY: what the price actually means
+
+USDJPY tells you how many Japanese yen are needed to buy one U.S.
+dollar. For example, if USDJPY is 150.00, one dollar costs 150 yen. If the
+price rises to 151.00, the dollar has become stronger against the yen. If it
+falls to 149.00, the yen has become stronger against the dollar.
+
+Tiny memory trick USDJPY UP = USD stronger / JPY weaker. USDJPY
+DOWN = USD weaker / JPY stronger.
+
+Pips, lots, and the small details
+
+For most USDJPY quotes, one pip is 0.01. A move from 150.00 to 150.25
+is 25 pips. A quote such as 150.257 includes a fractional pip, often called a
+pipette. Brokers may display different decimal places, so check the
+symbol specification before calculating a trade.
+
+Price move                Pip movement              What happened
+
+150.00 → 150.10           +10 pips                  USD strengthened
+
+150.00 → 149.50           −50 pips                  JPY strengthened
+
+150.257 → 150.267         +1 pip                    Small upward move
+
+Why USDJPY feels different
+
+USDJPY is a major currency pair with deep institutional activity. The Bank
+for International Settlements reported global FX turnover of about USD
+9.6 trillion per day in April 2025, and the U.S. dollar was on one side of
+89.2% of trades. The Japanese yen accounted for 16.8% of global
+turnover. USDJPY was still one of the two most traded currency pairs.
+These are market-wide figures, not a promise that every broker offers a
+tight spread at every minute.¹
+
+ 1. Source note: BIS, Triennial Central Bank Survey press release (30
+ September 2025).
+
+Japan’s own survey recorded average daily FX turnover of USD 440.2
+billion in Japan during April 2025. This is a reminder that USDJPY is
+connected to a large institutional market, even though a retail trader sees
+only one broker’s price feed.²
+
+ 2. Source note: Bank of Japan, Japan FX turnover survey for April 2025
+ (6 October 2025).
+
+A beginner-friendly mental picture
+
+Imagine two teams pulling a rope. Team USA represents U.S. interest
+rates, economic data, and dollar demand. Team Japan represents Bank of
+Japan policy, Japanese flows, and yen demand. When one team gets
+stronger, USDJPY may move. But both teams can pull at the same time.
+That is why one headline rarely tells the whole story.
+
+02 | What moves the pair: rates, risk, and policy
+
+1. Interest-rate expectations
+
+The market compares expected returns in U.S. dollars and Japanese yen.
+When traders expect U.S. interest rates to stay high while Japanese rates
+remain lower, holding dollars can look more attractive. That can support
+USDJPY. The key word is “expect.” Prices often move before a central
+bank changes its policy because traders are reacting to what they think
+will happen next.
+
+Watch the difference between U.S. and Japanese government bond
+yields, central-bank statements, inflation reports, wage data, and
+employment numbers. Do not treat a higher U.S. yield as an automatic
+buy signal: the market may already have priced it in.
+
+2. Risk appetite and the yen carry trade
+
+A carry trade borrows or funds in a low-interest-rate currency and invests
+in a higher-yielding currency. For years, the yen has often been used as a
+funding currency. When markets feel calm, investors may be comfortable
+holding higher-yielding assets. When fear rises, they may close those
+positions quickly. Buying back yen can make USDJPY fall sharply.
+
+Brunnermeier, Nagel, and Pedersen document that carry trades can
+suffer sudden crashes when risk appetite and funding liquidity decline.
+The lesson for a USDJPY trader is simple: a quiet trend can reverse quickly
+when many traders try to exit the same crowded position.³
+
+ 3. Source note: Brunnermeier, Nagel & Pedersen, “Carry Trades and
+ Currency Crashes” (2009).
+
+3. Bank of Japan policy and intervention
+
+The Bank of Japan can affect the yen through monetary policy,
+communication, and foreign-exchange intervention conducted by Japan’s
+Ministry of Finance. A policy shift can change interest-rate expectations.
+An intervention can create a fast move, but it does not mean a long-term
+trend must reverse forever.
+
+A real example: Japan reported foreign-exchange intervention on 29 April
+and 1 May 2024, selling U.S. dollars and buying yen. The total was JPY
+9,788.5 billion. This is not a small trader entering the market; it is official
+policy action with the power to change short-term order flow.⁴
+
+ 4. Source note: Japan Ministry of Finance, intervention operations for
+ April–June 2024 (7 August 2024).
+
+4. News and surprise
+
+The market reacts to the gap between the result and expectations, not
+just whether a number looks good or bad. A strong U.S. jobs report may
+support the dollar if it is stronger than expected. But if traders expected
+an even stronger result, USDJPY could fall instead. Always ask: “What did
+the market expect?”
+
+A useful daily question What is the market expecting from the Fed and
+the BOJ, and what new information could change that expectation?
+
+03 | The trading day in Jakarta time
+
+FX trades across global time zones. There is no single exchange opening
+bell for spot FX, but activity tends to change as Tokyo, London, and New
+York participants become active. The times below are practical reference
+windows, not strict rules.
+
+Market event                 Jakarta time (WIB)              Why it matters
+
+Tokyo business day                                           Asian liquidity and Japan-
+                             07:00–15:00
+reference                                                    related news
+
+                                                             Benchmark orders can
+Tokyo 9:55 fixing            07:55
+                                                             cluster here
+
+London cash-market           14:00–23:00 in UK summer;       European activity becomes
+reference                    15:00–00:00 in UK winter        more important
+
+                             19:00–04:00 in US daylight
+New York cash-market
+                             time; 20:00–05:00 in US         U.S. data and dollar flows
+reference
+                             standard time
+
+Common London–New York                                       Often a busy period for
+                             19:00–23:00 or 20:00–00:00
+overlap                                                      major FX pairs
+
+                                                             Jobs, inflation, and other key
+Common U.S. 8:30 a.m. data   19:30 or 20:30
+                                                             releases
+
+                             22:00 in UK summer; 23:00
+London 4 p.m. fixing                                         Benchmark-related flow
+                             in UK winter
+
+Daylight saving is the tricky part. The United States and the United
+Kingdom change clocks on different dates. For a short period each year,
+the usual one-hour relationship can shift. Japan and Jakarta do not
+change clocks. Check the official calendar for the week you plan to trade.
+
+A practical schedule for an H1/M15 trader
+
+   Before 07:00: mark the previous day high and low, weekly levels, and
+    the overnight range. Do not rush into the Tokyo fixing just because it
+    is on the clock.
+   Around 07:55: be aware of the Tokyo fixing. Observe first; do not
+    assume the first spike is a clean breakout.
+   From 14:00 onward: watch European participation, but remember
+    the London clock changes with daylight saving.
+   From 19:00 or 20:00: U.S. data and the London–New York overlap
+    may bring faster moves. Reduce size or stand aside around major
+    scheduled releases.
+   After your planned trading window: stop. A trader does not need to
+    catch every move.
+
+Time rule Every clock time in this book is Jakarta time (UTC+7). When
+your economic calendar shows New York or London time, convert it
+before planning the trade.
+
+04 | Research case study: the Tokyo fixing puzzle
+
+This is the kind of research that makes USDJPY interesting. Takatoshi Ito
+and Masahiro Yamada studied the Tokyo fixing, a benchmark process
+used by Japanese banks when settling certain customer FX transactions.
+Their 2017 article uses tick-by-tick market data and explains why price
+movement can become unusually concentrated around the fixing.⁵
+
+ 5. Source note: Ito & Yamada, Journal of International Economics 109
+ (2017), 214–234.
+
+What is the Tokyo fixing?
+
+At 09:55 Tokyo time - 07:55 Jakarta time - Japanese banks determine
+their own fixing rates using interbank market prices during a defined
+window. Customers such as importers and exporters may use the bank
+fixing for their currency transactions. The exact bank procedures are not
+the same thing as the price displayed by your retail broker.
+
+The three puzzles in the paper
+
+1. Price spikes can occur even when the market is liquid. A large amount
+   of trading is concentrated into a narrow time window, so high
+   liquidity does not automatically mean a smooth price path.
+2. Customer order flow is tilted toward buying foreign currency,
+   especially U.S. dollars. Japanese importers need foreign currency to
+   pay overseas suppliers, which can create predictable demand for
+   dollars.
+3. Bank-announced fixing prices showed an upward bias toward dollar
+   appreciation. The authors report that before 2008, fixing prices could
+
+    be above the highest transaction price in the window. After 2008,
+    they remained above the median transaction price in the window.
+The authors explain these patterns through the market structure: banks
+have customer orders to fill, and those orders can create temporary
+demand for dollars. The result can look like a price hump: USDJPY is
+pushed upward before or around the fixing, then some of that move
+fades afterwards.
+
+Conceptual illustration only. The study documents a fixing-related
+intraday pattern; this drawing is not a tick-data reconstruction.
+
+What should a retail trader do with this?
+
+   Treat 07:55 as a market-structure event, not as a guaranteed buy or
+    sell signal.
+   Mark the short pre-fix range and watch whether price accepts above
+    it or quickly falls back below it.
+   Wait for an M15 candle to close. A wick through a level is not the
+    same as a confirmed breakout.
+   Test any pre-fix or post-fix idea with your broker’s actual spread,
+    slippage, and execution rules.
+
+Important difference Ito and Yamada explain price formation and order
+imbalance. Their paper is not a ready-made retail trading system with a
+complete profit curve, stop-loss rule, and broker-cost backtest.
+
+05 | Research case study: the fixing reversal and its backtest
+
+A later and especially useful study is “Foreign Exchange Fixings and
+Returns around the Clock” by Ingomar Krohn, Philippe Mueller, and Paul
+Whelan. It was published in the Journal of Finance in 2024. The authors
+analyse high-frequency data from January 1999 to December 2019 for
+nine major currencies. The yen is one of the currencies in their sample.⁶
+
+  6. Source note: Krohn, Mueller & Whelan, Journal of Finance 79(1)
+  (2024), 541–578.
+
+The main finding
+
+On average, the U.S. dollar strengthened before the Tokyo, Frankfurt,
+and London benchmark fixings and gave back part of the move
+afterwards. The authors connect the pattern to predictable demand for
+dollars and the inventory risk faced by dealers who provide liquidity to
+customers.
+
+Tokyo fixing window result   Reported value                  How to read it
+
+                             −1.61 bps in the paper’s
+                                                             JPY weakened; standard
+JPY before Tokyo fix         foreign-currency return
+                                                             USDJPY direction is upward
+                             convention
+
+                             +3.15 bps in the paper’s
+                                                             JPY strengthened; standard
+JPY after Tokyo fix          foreign-currency return
+                                                             USDJPY direction is downward
+                             convention
+
+                                                             Gross return before
+Tokyo reversal strategy      +4.76 bps average per day
+                                                             transaction costs
+
+                                                             More than half, but not a huge
+Positive days                57%
+                                                             win rate
+
+                                                             Strong statistical evidence in
+t-statistic                  10.12
+                                                             the sample
+
+                                                             Compounded gross index, not
+USD 1 initial wealth         Over USD 12.2 by end-2019
+                                                             a retail account forecast
+
+The study defines a simple reversal portfolio: hold the U.S. dollar before
+the Tokyo fix, then reverse the position after the fix. For standard broker
+notation, that means a long USDJPY position before the fixing and a short
+USDJPY position afterwards. The reported JPY reversal portfolio earned
+4.76 basis points per day on average, and USD 1 grew to more than USD
+12.2 over the 1999–2019 sample before transaction costs.
+
+The uncomfortable part: costs
+
+The large-looking compounded result is gross. When the authors model a
+trader who demands liquidity and pays bid–ask spreads, the reversal
+strategy becomes negative after transaction costs in the cost-analysis
+examples. Their detailed cost table covers AUD and GBP rather than a
+direct retail USDJPY test. So we should not claim that the exact USDJPY
+strategy has a proven negative net return; we should say that the gross
+edge is not enough to establish a tradable retail edge.
+
+The real lesson A statistically strong pattern can still be a poor retail
+trade. Your spread, slippage, entry timing, and exit timing decide
+whether the idea survives.
+
+What the research means for an H1/M15 trader
+
+You do not need to trade the fixing itself. A safer research idea is to treat
+the 07:55 event as a possible volatility and liquidity boundary: observe
+the pre-fix range, wait for the initial flow to settle, then look for a clear
+H1 direction and an M15 confirmation. This is a testable idea, not a
+proven edge.
+
+06 | Technical trading rules: what historical tests really say
+
+A good trading book should show evidence that works and evidence that
+disappoints. This chapter does both. We will start with a classic
+systematic test, then compare it with later research that found weaker
+results.
+
+Backtest A: Min Qi and Yangru Wu (2001)
+
+Qi and Wu tested 2,127 technical trading rules on seven dollar exchange
+rates, including the Japanese yen. Their daily sample ran from 2 April
+1973 to 31 December 1998 and contained 6,463 observations per
+currency. They used moving-average, filter, trading-range-break, and
+channel-breakout rules. They also used White’s Reality Check bootstrap
+to reduce the risk of selecting a lucky rule from a large search.⁷
+
+  7. Source note: Qi & Wu, Hong Kong Institute for Monetary Research
+  Working Paper (2001).
+
+For the yen series, the best mean-return rule was a five-day channel
+breakout. In simple language, a channel is a recent high–low range. The
+rule looks for a close outside that range, then holds the position for a
+specified number of days. It is a daily system, not an H1 or M15 system.
+
+Backtest detail                        Reported result
+
+Data period                            2 Apr 1973 – 31 Dec 1998
+
+Universe searched                      2,127 rules
+
+Japanese yen observations              6,463 daily observations
+
+Selected yen rule                      5-day channel breakout
+
+Trades with 0.05% one-way cost         758
+
+Annualized excess return vs neutral USD
+                                               10.64%
+benchmark
+
+White Reality Check p-value vs neutral
+                                               0.000
+benchmark
+
+Annualized excess return vs buy-and-hold FX
+                                               6.99%
+benchmark
+
+White Reality Check p-value vs buy-and-hold
+                                               0.306
+benchmark
+
+The detail that matters most is the benchmark. After a 0.05% one-way
+transaction cost, the selected yen rule showed a 10.64% annualized
+excess return relative to holding U.S. dollars, with a White p-value
+reported as 0.000. But relative to buying and holding the foreign
+currency, the excess return was 6.99% and the White p-value was 0.306.
+That result is not statistically significant at common 5% or 10% levels. The
+paper therefore supports some evidence of rule profitability versus sitting
+in dollars, but it does not prove universal superiority over every
+alternative.
+
+One more warning: the study is old and daily. Its quote convention is the
+inverse of the normal retail USDJPY display in places, so a trader copying
+the rule into a USDJPY chart must reverse the signal direction where
+appropriate. Also, its historical spreads and market structure are not
+today’s broker costs. Do not copy the parameter and start trading live.
+
+Backtest B: later evidence is less exciting
+
+Hutchinson and co-authors (2022) re-examined currency technical rules
+and their relationship with momentum. They found that the mean Sharpe
+ratio of their strategy portfolios fell from 0.66 in-sample to 0.06 out-ofsample, and the out-of-sample returns did not survive modest
+transaction costs. This is a strong reminder that a rule can look excellent
+in the period used to discover it, then become much weaker in new
+data.⁸
+
+ 8. Source note: Hutchinson et al., Research in International Business and
+ Finance 63 (2022), 101779.
+
+Evidence-based conclusion Technical tools can help organise a trade,
+but a famous indicator is not an edge by itself. The proof must come
+from a clean out-of-sample test after realistic costs.
+
+07 | Bank of Japan intervention: why 15-minute data matters
+
+A 2025 study by Opale Guyot and Heather A. Montgomery examines
+Japanese foreign-exchange intervention from 2008 to 2024. It uses daily
+data and high-frequency 15-minute data. This is relevant to traders who
+use M15 charts, but be careful: the study models when authorities
+intervene. It does not test a retail M15 entry system.⁹
+
+    9. Source note: Guyot & Montgomery, Journal of the Japanese and
+    International Economies (2025), Article 101392.
+
+What did the researchers find?
+
+    At the daily frequency, Japanese authorities tended to lean against
+     the wind and appeared to consider a long-run exchange-rate level.
+     Daily volatility was not a significant trigger in their daily model.
+    At the 15-minute frequency, intervention was more likely when
+     volatility and trading volume were high.
+    At that intraday frequency, the authors found authorities were more
+     likely to lean in the direction of the short-term trend, rather than
+     always fighting it.
+This sounds confusing at first: why would officials lean against the market
+in one model and with it in another? Because a daily chart and a 15minute chart answer different questions. The long-run policy objective
+can be to resist a persistent move, while the exact intraday timing may
+happen during an active move. This is a good reason not to assume that
+intervention always arrives at the first sign of a sharp candle.
+
+A simple intervention checklist
+
+4. Check the official intervention releases from Japan’s Ministry of
+   Finance. Headlines and rumours are not the same as confirmed
+   intervention data.
+5. Look for unusual range expansion and fast volume changes around
+   known policy events. Treat these as risk warnings, not as an
+   automatic entry signal.
+6. Avoid placing a tight stop exactly where a sudden spread widening or
+   price gap could hit it.
+7. After a shock, wait for the spread and candle structure to become
+   normal before returning to your plan.
+
+M15 research note A study that uses 15-minute observations is relevant
+to your chart timeframe. It does not validate every 15-minute breakout,
+pullback, or candlestick pattern.
+
+08 | Your H1 + M15 top-down framework
+
+You use H1 for context and M15 for execution. That is a sensible way to
+keep the chart simple: the H1 chart helps answer “Where is the market
+going?”, and the M15 chart helps answer “Where can I enter with a clear
+invalidation point?”
+
+The top-down sequence: context → location → trigger → risk.
+
+Step 1: read the H1 chart
+
+   Trend: are price swings making higher highs and higher lows, or lower
+    highs and lower lows?
+   Range: has price repeatedly bounced between two clear areas? If yes,
+    do not force a trend trade in the middle of the range.
+   Location: mark the previous day high (PDH), previous day low (PDL),
+    weekly high/low, and obvious H1 swing points.
+   Volatility: compare recent candle ranges with the normal range. If
+    candles suddenly become much larger, reduce size or wait.
+
+Step 2: wait for an M15 trigger
+
+   A candle closes beyond a meaningful level, not just a wick.
+
+   Price retests the level and fails to move back through it.
+   A fresh M15 candle confirms the direction, so the entry is not based
+    on hope.
+
+Step 3: define the trade before clicking
+
+   Entry: where the trigger is confirmed.
+   Stop: beyond the price level that proves your idea wrong.
+   Target: a realistic next liquidity area, swing high/low, or a pre-defined
+    R multiple.
+   Size: calculated from the stop distance and your risk limit, not from
+    how confident you feel.
+
+No trade is a valid decision If H1 is messy, price is in the middle of a
+range, or M15 gives no clean trigger, do nothing. Waiting is a trading
+skill.
+
+09 | Two testable setups (not magic signals)
+
+Setup A: H1 trend + M15 pullback
+
+This is a clean trend-following template. It is not a published, proven
+USDJPY system. Your job is to define it clearly and test it before using real
+money.
+
+8. H1 shows a clear trend. For a long, price makes higher highs and
+   higher lows. For a short, it makes lower highs and lower lows.
+9. Price pulls back toward a prior H1 swing level, support/resistance, or
+   a broken structure level. Avoid entering in the middle of nowhere.
+10. On M15, price closes back in the trend direction after testing the
+   level.
+11. Place the stop beyond the pullback swing. If that stop is too wide for
+   your risk limit, skip the trade.
+12. Target the next H1 swing area or use a fixed R plan. Record the
+   outcome in R, not only in dollars.
+
+Stylized M15 break-and-retest example. The bars are illustrative, not
+historical USDJPY prices.
+
+Setup B: session range breakout + retest
+
+Mark the Asian session high and low before the more active European or
+U.S. periods. A breakout is interesting only when it closes outside the
+range and has room to travel. If price immediately returns inside the
+range, the breakout may have failed.
+
+   Do not buy the first green candle just because it is large. A large
+    candle can be the end of the move, not the beginning.
+   Wait for the retest. Ask whether the broken boundary is now acting
+    as support or resistance.
+   Avoid fresh entries into major scheduled news unless your test
+    specifically models news volatility and slippage.
+   If both sides of the range are swept and price returns to the middle,
+    treat the session as unclear.
+
+A useful filter: one clean reason is better than five weak reasons
+
+A trade can have several supporting facts, but do not add indicators until
+the chart says what you need. A simple combination might be H1 trend, a
+key level, and one M15 confirmation. More indicators do not
+automatically mean more evidence.
+
+10 | Risk management: protect the account first
+
+Risk management is the boring part that keeps you in the game. A trader
+can have a good entry idea and still lose money because the position size
+is too large. Start with the amount you are willing to lose if the stop is hit.
+Then calculate the lot size.
+
+The position-size formula
+
+Formula Position size = money risked ÷ (stop distance in pips × pip value
+per unit).
+
+Example: suppose your account is USD 1,000 and you choose to risk 0.5%,
+or USD 5. Your stop is 25 pips. The maximum pip value you can afford is
+USD 5 ÷ 25 = USD 0.20 per pip. Convert that pip value into lots using your
+broker’s contract specification and the current USDJPY exchange rate.
+
+For a standard 100,000 USD base-currency lot, one pip in USDJPY is JPY
+1,000 (100,000 × 0.01). A 0.10 lot position is about JPY 100 per pip. The
+value in USD changes with the exchange rate, so use your broker’s
+calculator or confirm the conversion before entry.
+
+Break-even win rate before costs
+
+Reward-to-risk                          Break-even win rate
+
+1:1                                     50.0%
+
+1:1.5                                   40.0%
+
+1:2                                     33.3%
+
+1:3                                     25.0%
+
+These are mathematical break-even rates before spread, commission,
+swaps, slippage, and missed exits. Real trading needs a little more than
+the table shows. A 1:3 target is not automatically better than a 1:1 target
+because it may be reached less often.
+
+Risk rules worth testing
+
+   Choose a fixed risk budget before the session. Many beginners start
+    by testing 0.25%–0.5% per trade on demo or very small size.
+   Set a daily loss limit. Stop trading when it is reached; do not try to win
+    the money back immediately.
+   Do not widen a stop just to avoid accepting a loss. That changes the
+    original trade risk.
+   Avoid adding to a losing position unless the complete method has
+    been tested and the total risk remains capped.
+   Track costs in pips and money. A strategy that earns a few pips gross
+    can be unprofitable after execution costs.
+
+A professional sentence “I am wrong at this price, so I will exit.” A stop
+is not an insult. It is part of the plan.
+
+11 | Build a proper backtest and trading journal
+
+A backtest is a replay of old market data using rules that were written
+before the result was known. The goal is not to find a perfect past. The
+goal is to ask whether a repeatable idea survives different market
+conditions and realistic costs.
+
+A minimum test design for H1/M15 USDJPY
+
+13. Write every rule first: session, H1 bias, key level, M15 trigger, stop,
+   target, and conditions that cancel the trade.
+14. Use enough data to include different markets: strong trends, ranges,
+   high-volatility events, and calm months. Record the exact data vendor
+   and broker feed.
+15. Split the data chronologically. For example, use an earlier period to
+   design, the next period to validate, and the latest untouched period
+   for final out-of-sample testing.
+16. Include spread, commission, slippage, swap/rollover, and realistic
+   order timing. Use bid/ask data where possible.
+17. Avoid look-ahead bias. Do not enter at a candle close if your signal is
+   only known after that close unless the execution model adds realistic
+   delay.
+18. Report more than profit: number of trades, expectancy in R, win rate,
+   average win/loss, profit factor, maximum drawdown, worst day, and
+   time-of-day breakdown.
+19. Run sensitivity tests. If a tiny change in one parameter destroys the
+   result, the system may be over-fitted.
+
+The statistics to record
+
+Metric                                               Meaning in plain English
+
+                                                     Average amount won or lost per trade,
+Expectancy (R)
+                                                     measured in risk units
+
+Profit factor                                        Gross profit divided by gross loss
+
+                                                     Largest fall from an equity peak to a later
+Maximum drawdown
+                                                     low
+
+Win rate                                             Share of trades that close with a profit
+
+                                                     Average winner and loser relative to the
+Average R
+                                                     initial risk
+
+Trade count                                          How many signals support the result
+
+                                                     How results change when spread/slippage
+Cost sensitivity
+                                                     assumptions rise
+
+A simple journal row
+
+Date / time
+                   H1 bias         M15 trigger       Risk (R)          Result (R)      Lesson
+(WIB)
+
+                   Bull / Bear /   Break-retest /                                      Waited for
+YYYY-MM-DD                                           0.5R              +1.2R
+                   Range           None                                                close
+
+The lesson column is important. Write one sentence about whether you
+followed the plan. “I lost because the setup failed” is different from “I lost
+because I entered before the candle closed.” One is a normal loss. The
+other is a process mistake.
+
+12 | IELTS reading practice, glossary, and final checklist
+
+Reading passage: Why the fixing matters
+
+The foreign-exchange market is large, but it is not a single room where
+every trader sees the same order book. Banks, institutions, companies,
+and retail brokers interact through different trading venues. A currency
+fixing is a benchmark price used for some customer transactions. Around
+a fixing, customer orders may arrive at similar times. Dealers must
+manage those orders and the risk created by them. As a result, the
+exchange rate can move in a way that looks unusual to a trader who only
+watches a normal candlestick chart.
+
+Research on the Tokyo fixing found that customer demand for dollars can
+be one-sided before the benchmark is set. Other research found that the
+dollar often appreciates before major currency fixes and reverses
+afterwards. However, a pattern in market data is not the same as a
+profitable retail strategy. The spread between buying and selling prices,
+execution delays, and slippage can remove a small statistical advantage.
+A careful trader therefore treats research as a starting point, not as
+permission to take a trade.
+
+IELTS-style questions
+
+20. According to the passage, why can prices move unusually around a
+   fixing?
+21. Name two trading costs that may reduce a small market advantage.
+22. Does the passage say that every fixing-related move is profitable for
+   retail traders? Explain briefly.
+23. Find a word in the passage that means “a price used as a reference”.
+
+Speaking practice Explain the difference between a market pattern and
+a profitable trading strategy in 45–60 seconds. Try to use “however”,
+“therefore”, and “for example”.
+
+Small glossary
+
+Word                               Simple meaning
+
+Benchmark                          A reference point used for comparison
+
+                                   The buying and selling pressure created by
+Order flow
+                                   orders
+
+                                   How easily you can trade without moving
+Liquidity
+                                   the price too much
+
+                                   The difference between the bid and ask
+Spread
+                                   price
+
+                                   The difference between the expected and
+Slippage
+                                   actual fill price
+
+Volatility                         How much and how quickly price moves
+
+                                   Borrowing/funding in a lower-rate
+Carry trade
+                                   currency to invest in a higher-rate one
+
+Drawdown                           A fall from a previous account equity high
+
+                                   Data that was not used to design or
+Out of sample
+                                   choose the strategy
+
+Overfitting                        Making a strategy fit old data too closely
+
+Your USDJPY pre-trade checklist
+
+☐ Have I checked the economic calendar and central-bank events?
+
+☐ Have I converted every event time into Jakarta time (UTC+7)?
+
+☐ Is the H1 market trending or ranging clearly?
+
+☐ Am I trading near a meaningful level rather than in the middle of
+nowhere?
+
+☐ Has the M15 candle closed and confirmed the trigger?
+
+☐ Is the stop at a genuine invalidation point?
+
+☐ Is position size calculated from the stop distance?
+
+☐ Are spread, commission, swap, and slippage acceptable?
+
+☐ Is there enough room to the target to justify the risk?
+
+☐ Will I stop for the day if my loss limit is reached?
+
+The final message
+
+Do not chase the market. Do not worship an indicator. Do not treat one
+academic chart as a money machine. Learn the behaviour of USDJPY,
+build a repeatable H1/M15 process, and test it with honest costs. Some
+days your best trade will be the one you decide not to take.
+
+One line to remember First protect your capital. Then protect your
+process. Profit is the result you are trying to earn, not a result you can
+demand.
+
+13 | Reading the USDJPY chart without guessing
+Price action is a story told by buyers and sellers. Your job is not to predict
+every candle. Your job is to identify where the story would become
+invalid. Start with structure: a trend has a sequence of swings; a range
+has repeated reactions around boundaries; a transition is the messy
+space between them.
+
+Three market states
+   Trend: higher highs and higher lows for an uptrend, or lower highs
+    and lower lows for a downtrend. Prefer pullbacks over chasing
+    extended candles.
+   Range: price repeatedly rejects a ceiling and a floor. The middle is
+    usually a poor location because reward-to-risk becomes unattractive.
+   Transition: the old structure is weakening but the new one is not
+    confirmed. Reduce activity until a clear break and acceptance appear.
+
+Use candle closes to judge acceptance. A wick can show rejection, but a
+close beyond a level gives stronger evidence that price was accepted
+there. Neither one guarantees continuation.
+
+A practical chart-marking routine
+24. On H1, mark the previous day high and low, weekly high and low, and
+    the nearest two obvious swing points.
+25. Mark the current range. Do not draw ten lines; keep only levels that
+    have a clear reason to matter.
+26. On M15, wait for price to reach one of those locations. If price is far
+    from every level, there is no need to manufacture a setup.
+
+Quick question: if price is in the middle of a 60-pip range, why might a
+breakout trade be unattractive? Because there may be little room before
+the opposite boundary. A good trade needs space, not just a signal.
+
+14 | Support, resistance, and liquidity
+Support and resistance are areas, not magical exact prices. A level
+matters because traders have reacted there before. When many orders
+gather around an obvious high or low, price may accelerate after those
+orders are triggered. Traders often call this a liquidity sweep.
+
+A sweep is not automatically a reversal
+A sweep happens when price trades beyond a visible high or low and
+then returns. It may trap breakout traders, but it may also be the first
+step of a real breakout. Context decides which interpretation is more
+useful.
+
+   Rejection idea: price trades beyond a prior high, closes back below it,
+    and then breaks a nearby M15 low. This is a possible short trigger, not
+    a guarantee.
+   Continuation idea: price breaks a high, closes above it, retests the
+    area, and holds above. This may support a long if H1 context agrees.
+   No-trade idea: price repeatedly crosses the level with long wicks and
+    no follow-through. The market may be balanced and noisy.
+
+Mark zones with discipline
+Use the candle bodies and wicks that created the reaction. A narrow zone
+is easier to test than a huge rectangle. Record the zone width in pips so
+you can compare results across different volatility regimes.
+
+Exercise: open a clean USDJPY H1 chart. Mark yesterday’s high and low
+without looking at M15. Then switch to M15 and observe how price
+
+behaves when it reaches those areas. Save screenshots before and after
+the session. This trains observation rather than hindsight.
+
+15 | Volatility: ATR, range, and the danger of quiet markets
+Volatility describes how much price moves, not which direction it will
+move. A quiet market can suddenly become active after a data release. A
+highly volatile market can also move in both directions and stop out
+traders repeatedly.
+
+Use ATR as a measuring tape
+The Average True Range (ATR) estimates typical candle movement over a
+chosen lookback period. On H1, ATR can help you judge whether the
+current stop is unusually wide. On M15, it can help compare the size of a
+trigger candle with recent conditions.
+
+   If the M15 signal candle is several times larger than recent candles,
+    avoid chasing it. The stop may become too wide.
+   If the market is extremely quiet, a small target may not cover spread
+    and slippage.
+   Do not use one fixed pip stop in every market condition without
+    testing it.
+
+A simple volatility classification
+For research, divide each session into low, medium, and high volatility
+using ATR percentiles calculated from past data only. For example, below
+the 30th percentile can be called low, 30th–70th medium, and above the
+70th high. These are research buckets, not universal trading thresholds.
+
+Keep the method consistent. Do not change the ATR period after seeing
+which setting produced the best historical profit. That is a classic way to
+overfit.
+
+16 | Candlestick confirmation: what counts and what does
+not
+A candle pattern is useful only when it appears at a meaningful location.
+A bullish engulfing candle in the middle of nowhere is less interesting
+than a bullish rejection at a well-tested H1 support area. Context first,
+candle second.
+
+Three confirmation patterns to study
+   Rejection candle: a long wick beyond a level and a close back inside. It
+    suggests that the breakout attempt did not hold.
+   Engulfing candle: the real body covers the previous candle body. It
+    can show a shift in short-term pressure, but it is not a standalone
+    entry system.
+   Break-and-retest: a close beyond a level followed by a retest that
+    holds. This is often easier to define and backtest than subjective
+    candle names.
+
+A confirmation checklist
+27. Did the candle close? Do not act on a candle that is still forming.
+28. Did it form at a level marked before the move?
+29. Does the H1 structure support the direction?
+30. Is there enough room to the next opposing level?
+
+If you cannot answer these questions clearly, wait. Missing a trade is not
+a loss. A forced trade can be.
+
+17 | USDJPY macro drivers: a practical dashboard
+USDJPY is influenced by the expected path of U.S. and Japanese interest
+rates. The word expected matters. Markets often move before a central
+bank actually changes rates because traders are pricing the future.
+
+A weekly dashboard
+   Federal Reserve: policy-rate decisions, FOMC statements, projections,
+    and speeches.
+   Bank of Japan: policy decisions, outlook reports, wage and inflation
+    discussions, and government bond operations.
+   United States: CPI, PCE inflation, payrolls, unemployment, retail sales,
+    and ISM surveys.
+   Japan: Tokyo CPI, national CPI, wage data, Tankan survey, GDP, and
+    trade figures.
+   Bond yields: compare U.S. Treasury yields with Japanese government
+    bond yields. Watch the change, not only the level.
+
+Make a scenario, not a prediction
+Write two scenarios before the event. Example: “If U.S. inflation is above
+expectations and yields rise, the dollar may strengthen, unless the market
+had already priced an even hotter result.” Then write the opposite
+scenario. This forces you to consider what would prove your idea wrong.
+
+Never assume that good U.S. data must push USDJPY higher. The result
+may already be priced in, the details may be mixed, or the market may be
+focused on a different risk. Reaction matters more than the headline.
+
+18 | News trading and the economic calendar
+News can create fast movement, wide spreads, and slippage. A stop
+order does not promise an exact exit price during a sudden gap or thin
+liquidity. For a developing trader, avoiding the first reaction is often more
+sensible than trying to be faster than institutions.
+
+Jakarta-time event routine
+31. Check the calendar before the session and convert every event to
+   WIB (UTC+7).
+32. Identify high-impact U.S. and Japanese events that could affect
+   USDJPY.
+33. Record the consensus forecast and previous reading, but do not trade
+   from the forecast alone.
+34. Decide whether your strategy permits trading before or after the
+   release. If it does not, stay flat.
+35. After the release, wait for spreads and candle ranges to return to
+   conditions your strategy has tested.
+
+Daylight-saving warning
+Tokyo and Jakarta do not use daylight saving time. New York and London
+do. Therefore, the same U.S. data release can appear one hour earlier or
+later in Jakarta depending on the U.S. calendar. Always verify the official
+release schedule on the day. Never rely on a fixed annual timetable.
+
+For your journal, record both the scheduled WIB time and the actual
+broker-server timestamp. This helps you identify timezone errors in a
+backtest.
+
+19 | Correlation and cross-market clues
+USDJPY does not move in isolation. U.S. Treasury yields, Japanese
+government bond yields, equity-market sentiment, and other yen pairs
+can provide context. But correlation is not a command to enter a trade.
+
+Useful relationships to observe
+   U.S. yields: rising U.S. yields can support USDJPY when the move
+    reflects higher expected U.S. returns. The relationship can weaken
+    during risk shocks.
+   Nikkei and global equities: stronger risk appetite can sometimes
+    weaken the yen through carry demand, while sharp equity sell-offs
+    can support the yen.
+   EURJPY and GBPJPY: broad yen strength or weakness may appear
+    across several yen pairs. Check whether the move is yen-led or dollar-
+    led.
+   DXY: broad dollar strength can support USDJPY, but the dollar index
+    does not include the yen. It is context, not a direct substitute.
+
+A simple relative-move question
+If USDJPY rises while EURJPY and GBPJPY fall, the move may be more
+dollar-specific than yen-specific. If all three yen pairs rise together, yen
+weakness may be a larger part of the story. This is only a diagnostic clue;
+confirm with price structure and current news.
+
+Do not build a strategy by eyeballing correlations. If you want to trade a
+correlation filter, calculate it on a rolling sample and test whether it
+improves out-of-sample expectancy after costs.
+
+20 | Carry trade and the yen funding story
+A carry trade seeks to earn the interest-rate difference between two
+currencies. Traders may fund in a lower-yielding currency such as the yen
+and invest in a higher-yielding currency. The strategy can look calm for a
+long time, then suffer a sharp loss when exchange rates move against it.
+
+Why carry trades can unwind quickly
+When volatility rises, leveraged investors may reduce positions. If many
+investors are short yen, buying yen to close those positions can push yen
+pairs down quickly. This is one reason USDJPY can fall sharply even when
+there is no single dramatic Japanese economic release.
+
+   Watch broad risk sentiment and funding stress, not only the interest-
+    rate gap.
+   A large carry differential does not prevent a large spot loss.
+   Do not hold a leveraged position through a major risk event simply
+    because the swap is positive.
+
+Practical lesson
+Before holding a position overnight, check swap charges, rollover timing,
+weekend exposure, and upcoming events. A short-term H1/M15 strategy
+should have a clear rule for whether positions may remain open during
+rollover. Record swap in the backtest rather than treating it as free
+money.
+
+21 | The Tokyo fixing: a deeper trader interpretation
+The Tokyo fixing is usually associated with 09:55 Japan time, which is
+07:55 in Jakarta. Ito and Yamada explain how Japanese banks collect
+customer orders and hedge exposures around this benchmark. Their
+work documents dollar-buying order imbalances and fixing-related price
+behaviour; it does not publish a universal retail entry signal.
+
+Three practical hypotheses to test
+36. Pre-fix drift: does USDJPY show a directional tendency in the minutes
+   before 07:55 WIB on your broker feed?
+37. Post-fix reversal: does price retrace after the fixing window, and does
+   the result depend on the day or broader trend?
+38. Volatility burst: are M15 ranges and spreads materially different
+   around the event than during a matched control window?
+
+How to test it fairly
+Collect at least bid/ask or tick data if possible. Define the event window
+before analysing results. Compare fixing days with Japanese holidays and
+ordinary trading days. Separate pre-2008 evidence from later years
+because market practices changed. Measure returns in both directions
+and report the full distribution, not only the average.
+
+For an H1/M15 trader, the most useful first question may be whether the
+event changes volatility and stop-out probability. You do not need to
+trade the event to benefit from understanding it.
+
+22 | London and New York activity in Jakarta time
+The London and New York sessions can create a second phase of activity
+after the Asian session. Their exact Jakarta clock times shift with daylight
+saving. Instead of memorising a fixed time, use a calendar and mark the
+session open in WIB each day.
+
+What to observe
+   Does London break the Asian range or reject it?
+   Does New York continue the London move, reverse it, or create a new
+    range?
+   Do major U.S. releases occur near your planned entry?
+   Does liquidity improve or do spreads widen around the event?
+
+Session comparison exercise
+For 20 trading days, record the Asian range, London first-hour range, and
+New York first-hour range in pips. Also record the maximum favourable
+excursion (MFE) and maximum adverse excursion (MAE) after a valid
+signal. At the end, compare the distributions. Averages alone can hide
+outliers, so include the median and 90th percentile.
+
+Your goal is not to prove that one session is always best. Your goal is to
+learn which session fits your schedule, execution costs, and
+temperament.
+
+23 | Trade management: entry is only the beginning
+A good entry can become a poor trade if you manage it emotionally.
+Before entering, define what you will do if price moves in your favour,
+moves against you, or goes nowhere. A plan written after entry is usually
+a negotiation with fear.
+
+Three management styles to compare
+   Fixed target: exit at a pre-defined reward-to-risk multiple. It is simple
+    to test and easy to follow.
+   Structure target: exit near the next H1 swing or liquidity area. It
+    adapts to the chart but needs clear rules.
+   Trailing stop: move the stop according to a tested rule, such as recent
+    M15 swings or ATR. Avoid moving it randomly.
+
+Partial exits are not automatically better
+Closing half the position early may feel comfortable, but it changes the
+average win and the distribution of outcomes. Test the exact partial-exit
+rule against a full-exit baseline. Include commissions and the spread paid
+on each execution.
+
+Never move a stop farther away merely because you dislike the loss. If
+the original invalidation point is reached, the trade idea has failed.
+Accepting a small planned loss is a professional skill.
+
+24 | Trading psychology: staying boring when the market is
+exciting
+Trading psychology is not about feeling no emotion. It is about building
+rules that still work when you feel excited, tired, angry, or afraid. USDJPY
+can move quickly around policy news, so a calm routine is more useful
+than trying to become fearless.
+
+Four common traps
+   FOMO: entering because a candle is moving fast. Solution: require the
+    same trigger every time.
+   Revenge trading: increasing size after a loss. Solution: pre-set a daily
+    loss limit and stop when reached.
+   Overconfidence: increasing risk after a winning streak. Solution: keep
+    risk fixed until a scheduled review.
+   Analysis paralysis: adding indicators whenever a trade loses. Solution:
+    change rules only after a documented review of enough trades.
+
+A two-minute reset
+After every trade, step away briefly. Record whether you followed the
+rules, not whether the result was green or red. A profitable rule-break is
+still a bad process. A losing trade that followed the plan may be a good
+execution.
+
+Keep your trading window limited. If you planned to trade from 19:00 to
+23:00 WIB, do not extend it simply because you are bored or want to
+recover a loss.
+
+25 | Advanced backtesting: avoid fooling yourself
+Backtesting is easy to misuse. If you test many indicators, stop sizes,
+targets, and time windows, some combination will look profitable by
+chance. This is called data snooping or multiple testing. A robust strategy
+should survive fresh data and modest changes in assumptions.
+
+A stronger validation process
+39. Write the hypothesis and exact rules before collecting results.
+40. Use an in-sample period for development and a separate out-of-
+   sample period for evaluation.
+41. Use walk-forward testing: periodically recalibrate on past data and
+   test on the next unseen block.
+42. Test different spread and slippage assumptions, including a stressed-
+   cost scenario.
+43. Compare against a simple benchmark, such as no trade or a basic
+   time-of-day rule.
+44. Keep a final untouched holdout period. Do not tune the strategy after
+   seeing its results.
+
+Report these metrics
+Expectancy in R, profit factor, win rate, average win, average loss,
+maximum drawdown, longest losing streak, number of trades, exposure
+time, and monthly returns. Also report the confidence interval or
+uncertainty around key metrics when possible.
+
+A strategy with 25 trades and a high profit factor may simply be lucky.
+More data does not guarantee truth, but too little data makes false
+confidence especially easy.
+
+26 | A worked H1/M15 trade plan (hypothetical)
+This example is fictional. It is designed to show how a trader can turn a
+chart idea into a testable plan. It is not a live signal and does not use
+current USDJPY prices.
+
+The situation
+On H1, price has made higher highs and higher lows. It pulls back toward
+a previous H1 resistance area that was broken earlier in the day. The
+trader marks the zone before switching to M15.
+
+The trigger
+On M15, price tests the zone, forms a rejection candle, and then closes
+above the high of that rejection candle. The trader considers a long only
+after the candle closes. If the next candle immediately collapses below
+the zone, the setup is cancelled.
+
+The risk plan
+Entry is placed after confirmation. The stop goes below the pullback
+swing, not at an arbitrary fixed distance. Position size is calculated so that
+the loss at the stop equals the pre-set risk budget. The target is the next
+H1 resistance area, provided the potential reward is sufficient after costs.
+
+What would invalidate the idea?
+   H1 structure turns bearish before entry.
+   The M15 candle closes back below the reclaimed zone.
+   Spread widens beyond the tested maximum.
+   A high-impact event is too close to the planned execution time.
+
+After the trade, record the screenshot, entry, stop, target, costs, MFE,
+MAE, and whether every rule was followed. The result is one observation,
+not proof.
+
+27 | Build your personal USDJPY playbook
+A playbook is a short document containing only the setups you are
+allowed to trade. It should be easy to read before a session. If your
+playbook has twenty different entry patterns, you may not have a system
+yet.
+
+One-page playbook template
+   Market condition: trend, range, or transition.
+   Trading window: exact Jakarta-time start and end, including daylight-
+    saving checks.
+   H1 location: the level or structure that must be present.
+   M15 trigger: the candle-close condition that confirms entry.
+   Invalidation: the exact price condition that proves the setup wrong.
+   Risk: maximum percentage or cash amount per trade and daily stop.
+   No-trade filters: news, spread, volatility, late entry, and emotional
+    state.
+
+Review every 20 trades, not every 2
+After a small number of trades, randomness dominates the story. Review
+in batches. Ask whether the setup was followed, which market condition
+performed best, whether costs were higher than expected, and whether
+losses cluster at a certain time. Do not change the strategy because of
+one painful day.
+
+Keep one version number for every rule set. If you change the entry or
+exit, call it a new version and test it separately. This makes your journal
+honest.
+
+28 | IELTS reading: the discipline of waiting
+
+Reading passage
+In financial markets, activity is not the same as opportunity. A currency
+pair may move quickly, but speed alone does not create a good trade. A
+disciplined trader waits for a location, a clear reason to enter, and a
+defined point where the idea is no longer valid. This process can feel
+slow, especially when a large candle appears on the screen. However,
+waiting is an active decision. It protects the trader from entering after the
+best part of a move has already happened.
+
+USDJPY is affected by two economies, two central banks, and changing
+global demand for risk. A trader who focuses only on a candlestick
+pattern may miss the larger context. For example, a bullish signal can fail
+when the market suddenly reprices Japanese monetary policy or reacts
+to a U.S. inflation surprise. This does not mean that macroeconomic
+analysis can predict every move. It means that the trader should know
+when important information is due and avoid taking risks that have not
+been tested.
+
+Backtesting offers a way to examine a trading idea using historical data.
+Yet a profitable historical result is not a promise about the future.
+Transaction costs, changing market structure, and overfitting can reduce
+performance. The best approach is to write rules in advance, test them
+on unseen data, and keep a detailed journal. A trader becomes more
+professional not by taking more trades, but by making decisions that can
+be explained, measured, and repeated.
+
+IELTS-style questions
+45. Why does the passage say that speed alone does not create a good
+   trade?
+46. Name two factors that can cause a bullish signal to fail.
+47. What does “overfitting” mean in the context of backtesting?
+48. Find a word meaning “valid or dependable”.
+49. Do you agree that waiting can be an active decision? Explain in two or
+   three sentences.
+
+Vocabulary builder
+Opportunity (noun): a situation that gives a chance to do something.
+Reprice (verb): to adjust the value of an asset when new information
+arrives. Unseen data (noun phrase): historical observations not used to
+design the strategy. Repeatable (adjective): able to be performed in a
+consistent way.
+
+Suggested answers
+1. Because fast movement does not guarantee a favourable entry or
+enough room for profit. 2. A change in Japanese monetary-policy
+expectations or a U.S. inflation surprise. 3. Choosing rules that fit
+historical noise rather than a durable pattern. 4. Reliable. 5. Personal
+answer; explain how waiting prevents impulsive entries.
+
+29 | A 30-day USDJPY study programme
+The purpose of this programme is to build skill before increasing risk.
+Spend more time observing and recording than searching for a perfect
+indicator. Use demo or replay mode for the exercises.
+
+Week 1: learn the pair
+   Day 1–2: mark H1 swing highs and lows, previous day high/low, and
+    weekly levels.
+   Day 3–4: classify sessions as trend, range, or transition.
+   Day 5: record the Asian range and compare it with later session
+    ranges.
+
+Week 2: learn the event clock
+   Track the Tokyo fixing at 07:55 WIB and observe without trading.
+   Record U.S. and Japanese high-impact releases in Jakarta time.
+   Compare M15 range and spread before, during, and after selected
+    events.
+
+Week 3: test one setup
+   Choose either H1 trend + M15 pullback or session breakout + retest.
+   Replay at least 20 historical examples using fixed rules.
+   Record every valid setup, including losses and skipped trades.
+
+Week 4: review and improve
+   Calculate expectancy, average R, drawdown, and rule-following
+    percentage.
+   Separate results by session and volatility regime.
+
+   Write one change for the next test. Do not change multiple rules at
+    once.
+
+At the end of 30 days, the goal is not necessarily profit. The goal is a clear
+dataset and a better understanding of your own execution.
+
+30 | Final field guide: the professional habits
+
+Before the session
+   Check the calendar and confirm event times in WIB.
+   Mark H1 structure and key levels before M15 execution.
+   Set the maximum daily loss and the maximum number of trades.
+
+During the session
+   Wait for price to reach a pre-marked location.
+   Require a completed M15 trigger.
+   Calculate size from the stop distance and current exchange rate.
+   Do not chase, widen stops, or increase risk after a loss.
+
+After the session
+   Save screenshots and record costs.
+   Score process separately from profit or loss.
+   Stop at the planned time and review in batches.
+
+One final thought: the market does not owe you a trade today. Your job
+is to protect capital, gather evidence, and act only when your tested
+conditions appear. Consistency is built through many ordinary decisions,
+not one heroic prediction.
+
+Research notes and sources
+
+The notes below identify the evidence used in the book. Journal papers,
+NBER working papers, and central-bank publications are prioritised. The
+backtest results are quoted with their sample periods and benchmark
+definitions so the numbers are not taken out of context.
+
+1. Bank for International Settlements (2025), “Global FX trading hits $9.6
+trillion per day in April 2025,” Triennial Central Bank Survey press release,
+30 September 2025. https://www.bis.org/media-releases/20250930global-fx-trading-hits-96-trillion-day-april-2025-and-otc-interest-ratederivatives-surge-79
+
+2. Bank of Japan (2025), “Central Bank Survey of Foreign Exchange and
+Derivatives Market Activity in April 2025: Turnover Data, Japan,” 6
+October 2025. https://www.boj.or.jp/en/statistics/bis/deri/deri2504.htm
+
+3. Brunnermeier, M. K., Nagel, S., & Pedersen, L. H. (2009), “Carry Trades
+and Currency Crashes,” NBER Macroeconomics Annual, 23, 313–348.
+https://doi.org/10.1086/593088
+
+4. Ministry of Finance, Japan (2024), “Foreign Exchange Intervention
+Operations       (April–June       2024),”         7        August          2024.
+https://www.mof.go.jp/english/policy/international_policy/reference/
+feio/quarter/2024_2Qe.html
+
+5. Ito, T., & Yamada, M. (2017), “Puzzles in the Tokyo fixing in the forex
+market: Order imbalances and bank pricing,” Journal of International
+Economics, 109, 214–234. https://doi.org/10.1016/j.jinteco.2017.09.005
+
+6. Krohn, I., Mueller, P., & Whelan, P. (2024), “Foreign Exchange Fixings
+and Returns around the Clock,” Journal of Finance, 79(1), 541–578.
+https://doi.org/10.1111/jofi.13306
+
+7. Qi, M., & Wu, Y. (2001), “Technical Trading-Rule Profitability, Data
+Snooping, and Reality Check: Evidence from the Foreign Exchange
+Market,” Hong Kong Institute for Monetary Research working paper, June
+2001.
+
+https://www.aof.org.hk/docs/default-source/hkimr/seminars/sem_paper
+_0_46_wu.pdf
+
+8. Hutchinson, M. C., Kyziropoulos, P. E., O’Brien, J., O’Reilly, P., &
+Sharma, T. (2022), “Technical trading rule profitability in currencies: It’s
+all about momentum,” Research in International Business and Finance,
+63, 101779. https://doi.org/10.1016/j.ribaf.2022.101779
+
+9. Guyot, O., & Montgomery, H. A. (2025), “Against the wind or with it?
+The intraday and daily dynamics of yen interventions,” Journal of the
+Japanese            and          International              Economies,               Article          101392.
+https://doi.org/10.1016/j.jjie.2025.101392
+10. Ito, T., & Hashimoto, Y. (2006), “Intraday seasonality in activities of the foreign exchange markets:
+Evidence from the electronic broking system,” Journal of the Japanese and International Economies, 20(4),
+637–664. https://doi.org/10.1016/j.jjie.2006.06.005
+
+Notes on limitations
+
+The 1973–1998 technical-rule backtest is historical daily evidence, not a
+modern H1/M15 test. The fixing-reversal portfolio is reported gross
+before costs; the detailed cost analysis in the Journal of Finance article
+does not provide a full retail USDJPY execution test. The 2025
+intervention paper models intervention timing using 15-minute data; it
+does not validate a retail entry rule. These distinctions matter.
+
+Prepared as a learning handbook. Research cut-off for this edition: 25
+November 2026.
