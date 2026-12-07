@@ -141,18 +141,29 @@ function drawCover(doc, book) {
 
 function drawFurniture(doc, book, pageNumber) {
   const w = PAGE.width, h = PAGE.height;
+  // Fixed-position header/footer text must not use the body text area's
+  // bottom limit, otherwise PDFKit tries to auto-create another page
+  // while handling the pageAdded event.
+  const previousMargins = doc.page.margins;
+  const previousMaxY = doc.page.maxY;
+  doc.page.margins = { top: 0, right: 0, bottom: 0, left: 0 };
+  doc.page.maxY = h - 4;
   doc.save();
   doc.strokeColor("#D9DDE4").lineWidth(0.55)
     .moveTo(MARGIN.left, 42).lineTo(w - MARGIN.right, 42).stroke();
   doc.fillColor("#667080").font("Helvetica").fontSize(7.2)
-    .text("RLSLIBRARY  /  READ. LEARN. SMART.", MARGIN.left, 29, { lineBreak: false });
+    .text("RLSLIBRARY  /  READ. LEARN. SMART.", MARGIN.left, 29, {
+      lineBreak: false, height: 10
+    });
   doc.text(book.title.toUpperCase(), MARGIN.left, h - 30, {
-    width: w - MARGIN.left - MARGIN.right - 40, lineBreak: false, ellipsis: true
+    width: w - MARGIN.left - MARGIN.right - 40, lineBreak: false, ellipsis: true, height: 10
   });
   doc.text(String(pageNumber), w - MARGIN.right - 28, h - 30, {
-    width: 28, align: "right", lineBreak: false
+    width: 28, align: "right", lineBreak: false, height: 10
   });
   doc.restore();
+  doc.page.margins = previousMargins;
+  doc.page.maxY = previousMaxY;
 }
 
 function addNotesPanel(doc) {
