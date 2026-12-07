@@ -1,0 +1,2129 @@
+Publication and learning notice
+
+The World of Bitcoin is an educational introduction to Bitcoin and the technology that supports it.
+It is written for readers who are new to the subject, while also introducing technical ideas that a
+curious amateur can explore further. The book uses plain English, defines specialist terms, and
+includes concise vocabulary notes, examples and reflection questions to help readers build a clear
+understanding of the technology.
+
+This is not a guide to trading, speculation, investment selection, or short-term price prediction. It
+does not recommend buying, selling, holding or using Bitcoin. Technical descriptions explain how
+the system works and where it can fail. They are not a substitute for professional cybersecurity,
+legal, accounting or engineering advice.
+
+Bitcoin is an evolving open-source project. This edition records protocol and policy information
+checked on 28 November 2026. A proposal can change, be delayed or never be adopted. A
+software release does not automatically change consensus rules. Readers should check cited
+primary specifications and current official documentation before relying on details for software
+implementation or legal compliance.
+
+The book distinguishes three kinds of statement: (1) a rule or behaviour defined by deployed
+Bitcoin software; (2) an interpretation or research finding; and (3) a possible future design. Those
+categories should not be confused. Where evidence is contested, competing perspectives are
+presented rather than hidden.
+
+This is an original RLSlibrary educational work. Short factual descriptions and technical
+paraphrases are supported by footnotes. The Bitcoin white paper, BIPs, standards, books,
+academic papers and institutional reports are cited as sources, not reproduced as substitute
+copies.
+
+A note to the reader
+
+Bitcoin is easier to understand when it is treated as a system rather than as a single app or coin. It
+combines cryptography, networking, economics, computer science and human coordination. No
+one part explains the whole. A secure hash function does not, by itself, create money. A
+blockchain does not, by itself, create decentralisation. A digital signature does not, by itself, solve
+the problem of double spending. Bitcoin emerged from the way these pieces work together.
+
+You do not need to be a programmer to follow this book. You should, however, be comfortable
+with the idea that a computer follows precise rules. Some chapters include small examples,
+simple diagrams and technical vocabulary. When a formula appears, its purpose is explained in
+ordinary language before the details are introduced.
+
+A useful habit is to ask four questions whenever a new Bitcoin feature is introduced: What
+problem does it solve? What information does it use? Who verifies it? What new limitation or risk
+does it create? This habit prevents technology from sounding more powerful than it really is.
+
+The word 'Bitcoin' is used in two related ways. With a capital B, Bitcoin usually means the
+network, protocol and software ecosystem. With a lower-case b, bitcoin (BTC) means the unit of
+value recorded by that system. In ordinary writing, both forms are common; this book uses the
+distinction when it helps clarity.
+
+A final point: Bitcoin is not the same thing as every cryptocurrency, digital token or blockchain
+project. It is one particular design with particular rules and trade-offs. Understanding those
+choices is the main goal of this book.
+
+How to use this book
+
+   Read Parts I and II in order. They provide the history and technical foundations needed for the
+    later chapters.
+   Use the diagrams as maps, not as complete technical specifications. Each diagram simplifies a
+    real system so its relationships are easier to see.
+   When a technical word appears in orange or bold, pause and explain it in your own words.
+    The glossary at the back can help.
+   Use footnotes to locate primary sources. A footnote may point to a BIP, Bitcoin Core source
+    file, academic paper, book or institutional report.
+   Do not assume that a proposal is active. Check whether the BIP is deployed and whether the
+    feature is a consensus rule, relay policy, wallet behaviour or an optional application feature.
+   After each part, complete the language practice prompts. Try to summarise the idea in two or
+    three sentences without copying the book.
+
+A word on terminology: 'blockchain' is often used as a broad label for many systems. In this book,
+'the Bitcoin blockchain' means the specific chain of blocks maintained under Bitcoin's consensus
+rules. A different ledger may use the same data structure but rely on different validators,
+incentives and governance.
+
+   PART IV | SECURITY AND LIMITATIONS
+   14. Bitcoin's security model                                                                39
+   15. Weaknesses, attacks and threats                                                         41
+   16. Energy, mining and decentralisation                                                     44
+   PART V | BITCOIN IN THE WORLD
+   17. Governments, law and regulation                                                         48
+   18. Global perspectives and social questions                                                51
+   PART VI | THE FUTURE
+   19. Protocol research and possible futures                                                  55
+   20. What Bitcoin can - and cannot - do                                                      57
+   APPENDICES
+   A. The white paper: a section-by-section map                                                59
+   B. SHA-256 and proof of work: a simple model                                                60
+   C. A short Bitcoin timeline                                                                 62
+   D. Glossary of essential terms                                                              63
+   E. Further reading and primary sources                                                      65
+Technical and policy references are listed in Appendix E. Each source is also cited in context
+through a footnote.
+
+PART I
+
+Origins and the idea
+
+Bitcoin did not appear from nowhere. It grew from decades of work on cryptography, privacy,
+electronic payments and distributed computing. This part explains the problem that early digitalcash systems faced, the ideas that came before Bitcoin, the public launch in 2008-2009, and the
+white paper's central design.
+
+                 Figure 1.1. A short timeline of ideas that helped make Bitcoin possible. 1
+
+1
+    Wei Dai, 'b-money' (1998), http://www.weidai.com/bmoney.txt; Adam Back, 'Hashcash - A Denial of
+    Service Counter-Measure' (2002), https://www.hashcash.org/papers/hashcash.pdf.
+
+ORIGINS AND THE IDEA | CHAPTER 01
+
+Why digital money was difficult
+
+The difference between a digital record and digital cash
+
+Money can be digital, but control still matters
+
+Most people already use digital money. A bank app shows a balance, a payment card sends
+instructions, and an online store updates its records after a purchase. Yet these systems are not
+the same as a person handing another person a banknote. The bank or payment company
+maintains the official record and decides which entries are accepted. The digital balance is a claim
+recorded by an institution.
+
+The key technical difficulty is copying. A digital file can be copied perfectly. If a digital object
+represents a unit of money, a user might try to copy it and spend both versions. Computer
+scientists call this the double-spending problem. With physical cash, handing over the same note
+twice is difficult because the first recipient keeps the note. With digital information, a trusted
+process must prevent two conflicting spends from being accepted.
+
+A conventional online payment system solves the problem through a central ledger. A bank or
+payment processor checks the sender's account, records the transfer, and updates the balances.
+This design is efficient and familiar. Its weakness is not that it never works; it is that users must
+trust the operator, its database, its security, its rules and its legal environment. The operator can
+freeze an account, reverse a payment under its rules, refuse service, or become unavailable.
+
+Bitcoin asks a different question: can a network of independent computers agree on the order of
+payments without appointing one organisation as the final bookkeeper? The answer requires
+more than encryption. It needs a way to order transactions, make conflicting history expensive to
+replace, and let each participant check the rules for themselves. Nakamoto's paper proposed
+combining digital signatures, a peer-to-peer network and proof of work to address this problem. 2
+
+Three problems that must be solved together
+
+     Ownership: how can the system recognise that a person is authorised to spend a particular
+      output?
+     Ordering: if two conflicting transactions appear, how does the network decide which one
+      came first?
+
+2
+    Satoshi Nakamoto, 'Bitcoin: A Peer-to-Peer Electronic Cash System' (31 October 2008),
+    https://bitcoin.org/bitcoin.pdf.
+
+     Agreement: how can independent computers converge on one transaction history even when
+      messages arrive at different times?
+
+Digital signatures help with ownership. A chain of timestamped blocks helps with ordering. Proof
+of work and a rule for selecting the valid chain with the most accumulated work help the network
+converge. Each mechanism has limits, so Bitcoin's security depends on the combination rather
+than on a single trick.3
+
+Trust is reduced, not removed from the world
+
+It is common to say that Bitcoin is trustless. That word can be misleading. A better description is
+that Bitcoin reduces the need to trust a central ledger operator. Users still rely on mathematics,
+software implementations, network connectivity, hardware, safe key storage, social coordination
+and a functioning electricity and communications environment. A person using a custodial wallet
+also relies on the custodian. Bitcoin changes where trust is placed; it does not make every human
+and technical risk disappear.
+
+The important design goal is independent verification. A full node does not accept a block simply
+because a miner or a large company says it is valid. It checks the block against the rules it has
+been configured to enforce. This is a major difference between validating a system yourself and
+merely reading a balance provided by a service.4
+
+      KEY IDEA
+      Digital scarcity is not created by making a file impossible to copy. Bitcoin creates a shared
+      history in which each spend must be authorised and conflicting histories compete under
+      publicly checkable rules.
+      KEY TERMS & CONCEPTS
+      Key vocabulary: double spending - spending the same digital value twice; ledger - an
+      organised record of transactions; independent verification - checking a result without
+      relying on the person who supplied it. Example: "Bitcoin attempts to coordinate payments
+      without a single central bookkeeper." Reflection: What kinds of trust does Bitcoin reduce,
+      and what kinds remain?
+
+3
+    Nakamoto, Bitcoin: A Peer-to-Peer Electronic Cash System (2008), https://bitcoin.org/bitcoin.pdf.
+4
+    Bitcoin Developer Reference, P2P Networking,
+    https://developer.bitcoin.org/reference/p2p_networking.html; Bitcoin Core, Validation,
+    https://bitcoin.org/en/bitcoin-core/features/validation.
+
+ORIGINS AND THE IDEA | CHAPTER 02
+
+The ideas that came before Bitcoin
+
+Cryptographers had been trying to build digital cash for years
+
+Privacy, signatures and electronic cash
+
+A long-standing question in computer science is whether digital payments can combine the
+convenience of the internet with some of the properties of physical cash. In the early 1980s,
+David Chaum developed blind-signature techniques that could support privacy-preserving
+electronic cash. A blind signature allows a signer to authorise a message without seeing all of its
+contents in the ordinary way. Chaum's work influenced later debates about privacy and digital
+money.5
+
+Chaum's DigiCash experiments demonstrated that electronic cash could be designed with
+cryptography. However, the practical system still depended on an issuer or institution. That
+institution could maintain the money supply and prevent double spending, but the architecture
+retained a trusted centre. This distinction is important: privacy-preserving digital cash and
+decentralised digital cash are related ideas, but they solve different parts of the problem.
+
+Proof of work and earlier proposals
+
+In 1997, Adam Back described Hashcash, a proof-of-work technique originally designed to make
+certain forms of email abuse more expensive. A sender had to perform a computational task
+before a message would be accepted. Verifying the result was relatively easy, while producing it
+required repeated computation. The idea was not to create a currency; it was to make abuse
+carry a measurable cost. Bitcoin later adapted proof of work for a different purpose: competing
+to add blocks to a shared transaction history.6
+
+In 1998, Wei Dai published b-money, a proposal for an online economy using pseudonyms,
+public-key cryptography and distributed accounting. Nick Szabo later described bit gold, which
+explored scarce digital objects created through computational work and linked by a record of
+ownership. Hal Finney's Reusable Proofs of Work (RPOW) explored another way to reuse a proof-
+
+5
+  David Chaum, 'Blind Signatures for Untraceable Payments', Advances in Cryptology: Proceedings of
+  Crypto 82 (1983), pp. 199-203.
+6
+  Wei Dai, 'b-money' (1998), http://www.weidai.com/bmoney.txt; Adam Back, 'Hashcash - A Denial of
+  Service Counter-Measure' (2002), https://www.hashcash.org/papers/hashcash.pdf.
+
+of-work token. These proposals did not become Bitcoin, but they show that many of its
+ingredients were discussed before 2008.7
+
+What Bitcoin combined
+
+Bitcoin's innovation was not the invention of every component. Digital signatures, hash functions,
+peer-to-peer networking and proof of work were already known. The distinctive step was
+combining them into a system where transactions are broadcast, miners group them into blocks,
+proof of work orders those blocks, and nodes independently enforce a common set of validation
+rules.
+
+This history also teaches an important lesson about innovation. A successful technical system may
+depend less on one completely new invention than on a careful combination of known tools, with
+incentives and operating rules that make the combination function in practice. Bitcoin's design is
+a synthesis, not a single algorithm.
+
+Figure 2.1. The intellectual timeline: earlier work contributed building blocks, not a finished Bitcoin
+                                               network.8
+
+    A USEFUL DISTINCTION
+    Predecessors inspired parts of Bitcoin, but they were not the same protocol. Bitcoin's
+    specific consensus rules, transaction model and open network are what define Bitcoin.
+    KEY TERMS & CONCEPTS
+    Key vocabulary: precursor - something that comes before and prepares the way;
+
+7
+  Wei Dai, 'b-money' (1998), http://www.weidai.com/bmoney.txt; Adam Back, 'Hashcash - A Denial of
+  Service Counter-Measure' (2002), https://www.hashcash.org/papers/hashcash.pdf.
+8
+  Wei Dai, 'b-money' (1998), http://www.weidai.com/bmoney.txt; Adam Back, 'Hashcash - A Denial of
+  Service Counter-Measure' (2002), https://www.hashcash.org/papers/hashcash.pdf.
+
+pseudonym - a name that is not a person's verified real identity; synthesis - a combination
+of separate ideas into a new whole. Example: "Bitcoin is a synthesis of cryptographic and
+networking ideas." Reflection: Which earlier design solved a part of the problem, and what
+was still missing?
+
+ORIGINS AND THE IDEA | CHAPTER 03
+
+Satoshi Nakamoto and the launch
+
+A pseudonymous author, a public paper and a working network
+
+The white paper appears
+
+On 31 October 2008, a person using the name Satoshi Nakamoto circulated a paper titled Bitcoin:
+A Peer-to-Peer Electronic Cash System on a cryptography mailing list. It proposed a way to send
+electronic payments directly between participants without relying on a financial institution to
+maintain the final transaction record. The paper was short, but it connected a number of difficult
+problems into one design.9
+
+On 3 January 2009, the first Bitcoin block - now called the genesis block - was created. The first
+software release followed in January. The network then began to produce blocks and process
+transactions. The early project developed in public through source code, mailing-list messages
+and discussions with other programmers. Satoshi remained pseudonymous; the public record
+does not establish a verified real-world identity.10
+
+Why the genesis block matters
+
+The genesis block is the starting point of the Bitcoin blockchain. Its headline reference to a
+contemporary newspaper about a possible bank bailout provides a timestamp-like historical clue
+and reflects the financial context in which the paper appeared. It should not be treated as a
+complete explanation of the system's motivation. The stronger evidence of the design's purpose
+is the white paper itself and the software that followed.
+
+A key early event was the transfer of bitcoin from Satoshi to Hal Finney in January 2009. Finney
+was an experienced cryptographer and an early participant. The event demonstrated that the
+software could transfer value between participants, although the network was still very small.
+The first years were a period of experimentation, bug fixing, discussion and gradual growth. 11
+
+The project after Satoshi
+
+Satoshi's public activity faded and then stopped. Bitcoin did not become a centralised company
+with one replacement founder. Development continued through a loose group of contributors,
+
+9
+  Satoshi Nakamoto, 'Bitcoin: A Peer-to-Peer Electronic Cash System' (31 October 2008),
+   https://bitcoin.org/bitcoin.pdf.
+10
+   Nakamoto, Bitcoin: A Peer-to-Peer Electronic Cash System (2008), https://bitcoin.org/bitcoin.pdf.
+11
+   Nakamoto, Bitcoin: A Peer-to-Peer Electronic Cash System (2008), https://bitcoin.org/bitcoin.pdf.
+
+software maintainers, reviewers, miners, node operators, wallet developers, businesses and
+users. The process is sometimes described as open-source development, but it is also a social
+system. People can propose changes; other people can review, reject, implement, test or ignore
+them.
+
+No developer can simply publish a new rule and force every node to accept it. A rule change that
+affects consensus must be adopted by participants who run compatible software. This makes
+upgrades slower and more socially demanding than changing a private app. It also makes the
+distribution of influence, technical knowledge and upgrade pressure important questions in
+Bitcoin governance.
+
+   KEY IDEA
+   Bitcoin is not controlled by a single founder today. Its development and rule changes
+   depend on a public process involving many different groups, with no single participant
+   able to command universal acceptance.
+   KEY TERMS & CONCEPTS
+   Key vocabulary: pseudonymous - operating under a chosen public name; genesis - the
+   beginning or first block; maintainer - a person who helps review and release software.
+   Example: "The genesis block marks the beginning of Bitcoin's public transaction history."
+   Reflection: Why is the identity of a founder different from control of an open-source
+   protocol?
+
+ORIGINS AND THE IDEA | CHAPTER 04
+
+A guided reading of the white paper
+
+The original design in twelve short sections
+
+The abstract and the problem statement
+
+The abstract presents the core goal: online payments should be possible directly between parties,
+without a financial institution acting as the trusted third party. The introduction explains why
+ordinary digital signatures are not enough. A signature can prove that a key authorised a
+payment, but it does not stop the same digital value from being spent in two conflicting
+transactions. The system needs a shared ordering mechanism.12
+
+Transactions and timestamping
+
+The paper describes transactions as digital signatures that transfer control of value. Each
+transaction refers to earlier outputs, creating a chain of ownership. Transactions are then
+timestamped by hashing them into a continuing chain of proof-of-work blocks. The chain of
+hashes makes it difficult to alter an old block without also rebuilding the work that follows it.
+
+Proof of work and the network
+
+The proof-of-work section adapts the idea that a participant must expend computational effort to
+create a valid block. The network section explains how nodes broadcast transactions and blocks,
+accept valid information, and work on extending the chain. The longest-chain description in the
+paper is best understood today as the valid chain with the greatest accumulated proof of work,
+not simply the one with the largest number of blocks.13
+
+Incentives and reducing storage
+
+The incentive section explains how a successful block creator receives a block reward and
+transaction fees. The paper's model uses newly issued coins to reward the work of securing the
+chain. The later sections discuss reclaiming storage, simplified payment verification, combining
+and splitting value, privacy and probability. These sections show that Bitcoin is not only a ledger
+format; it is a set of interacting technical and incentive mechanisms.
+
+12
+   Satoshi Nakamoto, 'Bitcoin: A Peer-to-Peer Electronic Cash System' (31 October 2008),
+   https://bitcoin.org/bitcoin.pdf.
+13
+   Bitcoin Developer Guide, Block Chain and Block Chain Reference,
+   https://developer.bitcoin.org/devguide/block_chain.html and
+   https://developer.bitcoin.org/reference/block_chain.html.
+
+The white paper is a starting point, not the last word
+
+The white paper is the primary source for the original design, but it is not a complete specification
+of every modern Bitcoin rule. The network has changed through software implementations, bug
+fixes and adopted improvement proposals. For implementation details, read the relevant BIP,
+Bitcoin Core code and developer reference. A good reader keeps the original idea separate from
+the precise rule that deployed software follows today.14
+
+     Figure 4.1. The paper's peer-to-peer idea depends on independent participants relaying and
+                                         checking information.15
+
+     WHITE PAPER READING METHOD
+     For each section, identify the problem, the proposed mechanism and the assumption.
+     Then ask what could go wrong if that assumption fails.
+     KEY TERMS & CONCEPTS
+     Key vocabulary: timestamp - a record of when an event is claimed to have occurred;
+     accumulated - added together over time; assumption - a condition accepted as true for
+     the purpose of an argument. Example: "The white paper is a starting point, not a complete
+     modern specification." Reflection: Which assumption in the white paper seems most
+     important to the system's security?
+
+14
+   Bitcoin Improvement Proposals repository, https://github.com/bitcoin/bips. BIP status is not the same as
+   activation; only deployed consensus changes are active network rules.
+15
+   Bitcoin Developer Reference, P2P Networking,
+   https://developer.bitcoin.org/reference/p2p_networking.html; Bitcoin Core, Validation,
+   https://bitcoin.org/en/bitcoin-core/features/validation.
+
+PART II
+
+The technical foundations
+
+This part explains the components that make Bitcoin function: data structures, cryptographic
+hashes, digital signatures, transactions, blocks, proof of work, nodes and consensus. The aim is to
+make the terms precise without requiring advanced mathematics.
+
+                Figure 5.1. Bitcoin's base layer and the applications built around it.
+
+THE TECHNICAL FOUNDATIONS | CHAPTER 05
+
+What a blockchain is - and is not
+
+A shared history made from linked blocks
+
+A database with a particular structure
+
+A blockchain is a data structure in which records are grouped into blocks and each block commits
+to an earlier block. A cryptographic hash links the blocks together. If old information is changed,
+the hash of that block changes and the links that follow no longer match. This makes
+unauthorised history changes detectable and, in a proof-of-work system, expensive to replace.
+
+The term blockchain is sometimes used as if it were a complete solution to trust. It is not. A
+database can be arranged into blocks and hashes while remaining controlled by one company.
+The difficult questions are who is allowed to add records, who checks them, how conflicts are
+resolved, who can change the rules and what happens if participants disagree. Bitcoin's answers
+are based on open participation, proof of work, validation rules and the ability to run
+independent nodes.16
+
+What makes Bitcoin's chain distinct
+
+Bitcoin's blockchain records valid transactions in an ordered sequence of blocks. Each block
+header contains a reference to the previous block, a Merkle root representing the block's
+transactions, a timestamp, a compact target and a nonce. The header is 80 bytes in the reference
+format. The header's hash must satisfy the proof-of-work target. The previous-block hash creates
+the chain; the Merkle root commits to the block's transaction set.17
+
+Distributed does not mean every computer has equal influence
+
+Many computers can receive and relay transactions, but they have different roles. A full node
+downloads or otherwise obtains blocks and checks them against the consensus rules. A miner
+constructs candidate blocks and searches for proof of work. A wallet manages keys and builds or
+signs transactions. A user may operate more than one of these roles, but they are conceptually
+
+16
+   Bitcoin Developer Guide, Block Chain and Block Chain Reference,
+   https://developer.bitcoin.org/devguide/block_chain.html and
+   https://developer.bitcoin.org/reference/block_chain.html.
+17
+   Bitcoin Developer Guide, Block Chain and Block Chain Reference,
+   https://developer.bitcoin.org/devguide/block_chain.html and
+   https://developer.bitcoin.org/reference/block_chain.html.
+
+different. A miner proposes an ordering; a validating node decides whether the proposed block
+obeys its rules.
+
+Bitcoin is also not a single central server copied thousands of times. Nodes discover peers,
+exchange messages and maintain local copies of the chain or a pruned version of it. They can
+temporarily disagree about the newest block because messages travel at different speeds. The
+consensus process helps the network converge on a chain with the most accumulated valid work.
+It does not make the network perfectly synchronous or guarantee instant finality.18
+
+For readers who want a more detailed technical treatment of these components, Mastering
+Bitcoin is a widely used open technical textbook. It is best read alongside the primary developer
+documentation and BIPs, which define the current implementation and protocol details. 19
+
+Blockchain versus distributed ledger
+
+A distributed ledger is a broad term for a record shared across multiple computers. A blockchain
+is one way to organise such a record. Some distributed ledgers use permissioned validators,
+voting, proof of stake or a central coordinator. Those designs may be useful in certain settings,
+but they rely on different assumptions. Bitcoin's design specifically combines a public,
+permissionless peer-to-peer network with proof of work and UTXO-based transactions.
+
+     DO NOT CONFUSE THE TERMS
+     Bitcoin is a protocol and network. The blockchain is its shared transaction history. A wallet
+     is software or hardware that manages keys. A miner searches for proof of work. These are
+     connected, but they are not interchangeable.
+     KEY TERMS & CONCEPTS
+     Key vocabulary: distributed - spread across multiple computers or participants;
+     permissionless - open to participation without approval from a central gatekeeper;
+     consensus - an agreed result reached under shared rules. Example: "A blockchain is a data
+     structure, while decentralisation depends on the wider system." Reflection: Could a
+     blockchain exist while one company still controls it? Explain how.
+
+18
+   Bitcoin Developer Reference, P2P Networking,
+   https://developer.bitcoin.org/reference/p2p_networking.html; Bitcoin Core, Validation,
+   https://bitcoin.org/en/bitcoin-core/features/validation.
+19
+   Andreas M. Antonopoulos and David A. Harding, Mastering Bitcoin: Programming the Open Blockchain,
+   3rd ed. (O'Reilly Media, 2023), https://github.com/bitcoinbook/bitcoinbook.
+
+THE TECHNICAL FOUNDATIONS | CHAPTER 06
+
+Cryptography, hashing and SHA-256
+
+How a short fingerprint helps protect a large amount of data
+
+Cryptography is broader than encryption
+
+Cryptography is the study and practice of techniques that protect information and enable secure
+communication. Encryption is one part of cryptography: it transforms readable information into a
+form that can be read only by someone with the correct key. Bitcoin also uses cryptographic
+hashes and digital signatures. These are not encryption. A hash produces a fixed-length
+fingerprint of data; a signature proves that a message was authorised by someone who controls a
+private key.
+
+What a cryptographic hash function does
+
+A hash function takes an input of almost any length and returns a fixed-length output called a
+digest. SHA-256 produces a 256-bit digest, normally written as 64 hexadecimal characters. A small
+change in the input usually produces a very different output. This behaviour is often called the
+avalanche effect. A good cryptographic hash is designed to make it computationally infeasible to
+find an input for a chosen digest (a preimage) or two different inputs with the same digest (a
+collision).20
+
+Hashing is one-way in a practical sense, but it is not magic. A hash function does not hide data in
+the same way encryption does. Anyone can calculate the hash of a known message. If the input is
+a predictable password or short number, an attacker can guess candidates and compare their
+hashes. Hashes are useful for integrity and commitment, but they do not replace careful key
+management or password protection.
+
+20
+     National Institute of Standards and Technology, FIPS PUB 180-4, Secure Hash Standard (2015),
+     https://doi.org/10.6028/NIST.FIPS.180-4.
+
+     Figure 6.1. Bitcoin's simplified proof-of-work loop uses double SHA-256 on the block header. 21
+
+Why Bitcoin uses SHA-256
+
+Bitcoin uses SHA-256 in several important places. The proof-of-work calculation hashes the block
+header twice: SHA256(SHA256(header)). Transaction identifiers also use double SHA-256 in the
+traditional transaction format, while block headers and Merkle-tree operations use related
+hashing steps. Different contexts use hashes for different purposes: linking blocks, committing to
+transactions, identifying data and searching for a valid proof of work.22
+
+The phrase double SHA-256 does not mean that the system is twice as secure in every possible
+sense. It means the output of SHA-256 is passed through SHA-256 again. This is a defined
+protocol operation. It can help separate Bitcoin's constructions from other uses of SHA-256, but
+security claims still depend on the properties of the underlying hash function and the way the
+result is used.
+
+A simple example
+
+Imagine that a teacher gives every student the same document and asks each student to
+calculate its SHA-256 digest. If one punctuation mark changes, the digest will almost certainly
+change dramatically. Students can compare the digest without reading the whole document
+
+21
+   Bitcoin Developer Guide, Block Chain and Block Chain Reference,
+   https://developer.bitcoin.org/devguide/block_chain.html and
+   https://developer.bitcoin.org/reference/block_chain.html.
+22
+   Bitcoin Developer Guide, Block Chain and Block Chain Reference,
+   https://developer.bitcoin.org/devguide/block_chain.html and
+   https://developer.bitcoin.org/reference/block_chain.html.
+
+again. The hash is a compact fingerprint, not a compressed copy of the text and not proof of who
+wrote it.
+
+   Input: a document, transaction or block header.
+   Process: a specified cryptographic hash algorithm.
+   Output: a 256-bit digest for SHA-256.
+   Use: compare, identify, commit to or search over data, depending on the protocol context.
+
+Hashing is not the same as mining
+
+SHA-256 is a deterministic function: the same input always produces the same output. Mining
+adds a search process around that function. Miners vary a nonce and other header-related data
+to find a hash that is numerically at or below a target. The function does not become harder to
+calculate for one particular miner; the target determines how rare a successful output must be.
+The miner repeats the calculation many times until a valid result is found.
+
+    KEY IDEA
+    SHA-256 creates a 256-bit fingerprint. Proof of work asks miners to search for a block-
+    header fingerprint that falls below a numerical target. The hash is the tool; the target
+    defines the difficulty.
+    KEY TERMS & CONCEPTS
+    Key vocabulary: digest - the fixed-length output of a hash function; collision - two different
+    inputs that produce the same hash; preimage - an input that produces a particular hash
+    output. Example: "SHA-256 produces a digest that can be used to check data integrity."
+    Reflection: Why is a hash useful for checking a file, but not suitable for hiding a secret by
+    itself?
+
+THE TECHNICAL FOUNDATIONS | CHAPTER 07
+
+Keys, elliptic curves and digital signatures
+
+How a wallet proves authority without revealing its secret
+
+Private keys and public keys
+
+Bitcoin uses public-key cryptography. A private key is a secret number generated with sufficient
+randomness. A public key is mathematically derived from it. The private key must remain secret
+because it is used to create signatures authorising spends. The public key can be shared so that
+others can verify those signatures. Bitcoin does not require a user's real-world name to be
+attached to a public key.
+
+The common curve used by Bitcoin's signature systems is secp256k1. It is an elliptic curve defined
+over a finite field. In simplified terms, the private key is a number and the public key is a point on
+the curve obtained by multiplying a fixed generator point by that number. The operation is
+straightforward to perform in one direction. Recovering the private key from the public key is
+believed to be computationally infeasible with classical computers when the parameters and
+implementation are sound.23
+
+ECDSA and Schnorr signatures
+
+Bitcoin initially used the Elliptic Curve Digital Signature Algorithm (ECDSA) for transaction
+authorisation. A signature is calculated using a private key, message hash and carefully generated
+nonce. The verifier uses the corresponding public key to check that the signature is valid. If the
+signature is valid, the node can conclude that the spender demonstrated control of the relevant
+key. It does not prove that the person is honest or legally owns the key.
+
+Taproot introduced Schnorr signatures for a new class of Bitcoin outputs. BIP 340 specifies a 64byte Schnorr signature scheme over secp256k1. Schnorr signatures have useful mathematical
+properties, including linearity that can support key aggregation in suitable constructions. These
+properties can make some multi-party or multi-condition spending designs more compact.
+However, the precise security of a construction depends on its protocol, nonce generation,
+verification rules and implementation.24
+
+23
+   Bitcoin Developer Guide, Transactions and Wallets,
+   https://developer.bitcoin.org/devguide/transactions.html and
+   https://developer.bitcoin.org/devguide/wallets.html.
+24
+   Bitcoin Improvement Proposal 340, Schnorr Signatures for secp256k1, deployed specification,
+   https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki.
+
+Why nonce handling matters
+
+A signature scheme uses a nonce: a value that must be generated safely for each signing
+operation. If a signing nonce is reused or becomes predictable in a dangerous way, a private key
+can be exposed. BIP 340 therefore defines a careful nonce derivation process, including auxiliary
+randomness and tagged hashes. This illustrates a broader rule in cryptography: strong
+mathematics can be defeated by poor implementation or careless randomness.
+
+Addresses are not accounts
+
+A Bitcoin address is a human-readable encoding of a payment condition. It is not an account
+number maintained by a central bank-like database. Different address formats correspond to
+different script or witness conditions. The wallet uses private keys and related metadata to create
+spending data that satisfies those conditions. The blockchain records outputs and later spends; it
+does not store a simple account balance for every named user.25
+
+      Figure 7.1. The key-management layer connects users to the protocol, but the network never
+                                      needs to know a user's real name.
+
+Wallets and recovery phrases
+
+A wallet manages keys and helps a user construct and sign transactions. Many modern wallets
+use a hierarchical deterministic (HD) structure: a seed can derive a tree of keys, allowing
+organised backups and separate branches for different purposes. BIP 32 defines HD key
+
+25
+     Bitcoin Developer Guide, Transactions and Wallets,
+     https://developer.bitcoin.org/devguide/transactions.html and
+     https://developer.bitcoin.org/devguide/wallets.html.
+
+derivation; BIP 39 defines a mnemonic phrase scheme that can encode entropy and derive a
+seed. These standards are widely used, but a recovery phrase is not a password-reset email.
+Anyone who obtains it may be able to derive the wallet's private keys.26
+
+      SECURITY RULE
+      A public key can be shared. A private key and a wallet recovery phrase should not be
+      disclosed to support staff, websites or anyone promising to verify a wallet. A legitimate
+      protocol verification process does not need the user's secret key.
+      KEY TERMS & CONCEPTS
+      Key vocabulary: asymmetric - using a related public key and private key; signature -
+      cryptographic proof that a key authorised data; deterministic - producing the same
+      derived result from the same seed and rules. Example: "A digital signature proves control
+      of a key, not the identity or honesty of its holder." Reflection: Why is it dangerous to treat
+      a recovery phrase as if it were an ordinary login password?
+
+26
+     Bitcoin Improvement Proposal 32, Hierarchical Deterministic Wallets; BIP 39, Mnemonic code for
+     generating deterministic keys, https://github.com/bitcoin/bips/.
+
+THE TECHNICAL FOUNDATIONS | CHAPTER 08
+
+Transactions, UTXOs and Bitcoin Script
+
+The system records spendable outputs, not account balances
+
+The UTXO model
+
+Bitcoin uses the Unspent Transaction Output model, usually shortened to UTXO. A transaction
+consumes one or more earlier outputs and creates new outputs. Each unspent output contains an
+amount in satoshis and a locking condition, usually expressed as a script. A later transaction must
+provide data that satisfies the condition. Once an output is spent, it is removed from the set of
+spendable outputs and cannot be spent again under valid consensus rules.27
+
+ Figure 8.1. An example transaction combines two inputs, creates a payment and returns change
+                                              to the sender.28
+
+A simple example makes the model clearer. Suppose a wallet controls one unspent output of 0.70
+BTC and another of 0.50 BTC. To pay 0.90 BTC, the wallet may create a transaction with both
+outputs as inputs. It creates a 0.90 BTC output for the recipient and a 0.29 BTC change output
+back to the sender. The remaining 0.01 BTC is the fee. The transaction does not edit a balance
+field; it consumes earlier outputs and creates new ones.
+
+27
+   Bitcoin Developer Guide, Transactions and Wallets,
+   https://developer.bitcoin.org/devguide/transactions.html and
+   https://developer.bitcoin.org/devguide/wallets.html.
+28
+   Bitcoin Developer Guide, Transactions, https://developer.bitcoin.org/devguide/transactions.html.
+
+Inputs, outputs, change and fees
+
+A transaction input points to a previous transaction output and supplies the data needed to
+unlock it. A transaction output states an amount and a locking script. If the total input value is
+greater than the total output value, the difference is the transaction fee. The fee is not a separate
+magic field that can be chosen independently of the transaction amounts. It is calculated from
+the values consumed and the values created.29
+
+Wallet software selects UTXOs to fund a payment. This selection process can affect the
+transaction size, future wallet complexity and privacy. A wallet often creates a change output so
+that the remaining value returns to a condition it controls. If the wallet fails to recognise its own
+change, it may display an incorrect available balance even though the network's rules are
+unchanged.
+
+Bitcoin Script
+
+Bitcoin Script is a deliberately limited scripting language used to define conditions for spending
+outputs. A typical signature-based output can require a valid signature for a public key. Other
+scripts can require multiple signatures, impose time locks or combine conditions. Script is not
+designed as a general-purpose programming language with unrestricted loops and arbitrary
+access to external data. Its limited nature supports predictable validation and reduces certain
+classes of complexity.
+
+A node checks that a transaction spends existing unspent outputs, does not create value from
+nothing, does not violate script conditions and satisfies other consensus rules. A valid signature is
+only one part of transaction validity. For example, a transaction that has a correct signature but
+attempts to spend an already-spent output is still invalid.
+
+Fees and block space
+
+Transactions compete for finite block space. A wallet estimates the fee rate that may be needed
+for timely inclusion, but fee levels depend on network demand and available capacity. A fee is not
+a guaranteed service-level agreement: a miner may choose which valid transactions to include,
+and a transaction can wait or be replaced under policies and rules that apply to it. Fee estimation
+is therefore an uncertain process rather than a fixed public tariff.30
+
+29
+   Bitcoin Developer Reference, Transactions, https://developer.bitcoin.org/reference/transactions.html; BIP
+   143, https://github.com/bitcoin/bips/blob/master/bip-0143.mediawiki.
+30
+   Bitcoin Developer Reference, Transactions, https://developer.bitcoin.org/reference/transactions.html; BIP
+   143, https://github.com/bitcoin/bips/blob/master/bip-0143.mediawiki.
+
+KEY IDEA
+A wallet's displayed balance is a convenient summary of UTXOs it believes it controls. The
+consensus system itself checks the specific outputs spent and created by each transaction.
+KEY TERMS & CONCEPTS
+Key vocabulary: input - a reference to an earlier output being spent; output - a new
+spendable condition and amount; change - the value returned to the spender after a
+payment. Example: "A Bitcoin transaction consumes existing outputs and creates new
+outputs." Reflection: How does the UTXO model differ from a conventional bank account
+balance?
+
+THE TECHNICAL FOUNDATIONS | CHAPTER 09
+
+Blocks, Merkle trees and mining
+
+How transactions become part of a shared history
+
+The block header
+
+A Bitcoin block contains a header and a list of transactions. The header is a compact summary
+that commits to the previous block and the transaction set. Its six fields are version, previousblock hash, Merkle root, time, nBits and nonce. In the standard serialized format, these fields
+total 80 bytes. The header is hashed twice with SHA-256 as part of the proof-of-work
+calculation.31
+
+The version field signals rule or feature information. The previous-block hash links the new block
+to its parent. The Merkle root commits to the transaction hashes in the block. The time field is a
+miner-supplied timestamp constrained by network rules. nBits encodes the target threshold. The
+nonce is one of the values miners can vary while searching for a valid hash.32
+
+     Figure 9.1. A Merkle tree combines transaction hashes into a single root committed to the block
+                                                header.33
+
+31
+   Bitcoin Developer Guide, Block Chain and Block Chain Reference,
+   https://developer.bitcoin.org/devguide/block_chain.html and
+   https://developer.bitcoin.org/reference/block_chain.html.
+32
+   Bitcoin Developer Guide, Block Chain and Block Chain Reference,
+   https://developer.bitcoin.org/devguide/block_chain.html and
+   https://developer.bitcoin.org/reference/block_chain.html.
+33
+   Bitcoin Developer Guide, Block Chain and Block Chain Reference,
+   https://developer.bitcoin.org/devguide/block_chain.html and
+   https://developer.bitcoin.org/reference/block_chain.html.
+
+What a Merkle root adds
+
+A Merkle tree repeatedly hashes pairs of transaction hashes until a single root remains. If a
+transaction changes, its hash changes, which changes the path to the root. This allows a compact
+commitment to a large set of transactions. A lightweight client can use a Merkle proof to check
+that a transaction is included in a block without downloading every transaction, although that
+client relies on additional assumptions about its source of block headers and chain information.
+
+Proof of work
+
+Mining is a search process. A miner assembles a candidate block, calculates its header hash and
+compares the result to the target encoded in nBits. If the hash is above the target, the miner
+changes the nonce or other candidate-block data and tries again. A successful block has a header
+hash at or below the target. Other nodes can verify this result quickly by repeating the hash
+calculation once.34
+
+The work does not prove that the transactions are true in a human sense. It proves that a certain
+amount of computational effort was expended to produce a block header meeting the target.
+Nodes still validate each transaction and the block's other rules. A block with invalid transactions
+does not become valid simply because a miner spent electricity to produce it.
+
+Difficulty adjustment
+
+Bitcoin aims for an average block interval of about ten minutes. The protocol adjusts the target
+after each 2,016-block period, aiming for that group of blocks to take roughly two weeks. If blocks
+arrived too quickly, the next target becomes harder; if they arrived too slowly, it becomes easier,
+subject to consensus limits and implementation details. Ten minutes is a target average, not a
+promise that every block will appear exactly ten minutes after the last.35
+
+Block subsidy and transaction fees
+
+The first transaction in a block is the coinbase transaction, which can claim the block subsidy and
+the fees from transactions included in that block. The original subsidy was 50 BTC per block. The
+subsidy halves every 210,000 blocks. After the April 2024 halving, the mainnet subsidy is 3.125
+BTC per block. The scheduled halvings continue until the subsidy is reduced to zero through
+
+34
+   Bitcoin Developer Guide, Block Chain and Block Chain Reference,
+   https://developer.bitcoin.org/devguide/block_chain.html and
+   https://developer.bitcoin.org/reference/block_chain.html.
+35
+   Bitcoin Core, main-network chain parameters, src/kernel/chainparams.cpp,
+   https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp. Mainnet parameters were
+   checked on 28 November 2026.
+
+integer rounding; the maximum issuance is approximately 21 million BTC under the current
+consensus rules.36
+
+This issuance schedule is part of Bitcoin's consensus rules. It is not a central bank decision that
+can be changed by a company. A proposal to change issuance would require broad adoption by
+participants running software that enforces the altered rule. Such a change would not
+automatically be accepted by users of the existing rules.
+
+      REMEMBER
+      Mining does not decide whether a block obeys Bitcoin's rules. Miners propose blocks and
+      perform proof of work. Full nodes independently validate the blocks they receive.
+      KEY TERMS & CONCEPTS
+      Key vocabulary: nonce - a value changed during a search process; target - the numerical
+      threshold a hash must meet; subsidy - newly issued bitcoin awarded in a valid block.
+      Example: "Proof of work makes rewriting history computationally expensive." Reflection:
+      Why can a node reject a block even after a miner has found valid proof of work?
+
+36
+     Bitcoin Core, main-network chain parameters, src/kernel/chainparams.cpp,
+     https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp. Mainnet parameters were
+     checked on 28 November 2026.
+
+THE TECHNICAL FOUNDATIONS | CHAPTER 10
+
+Nodes, networking and consensus
+
+How separate computers maintain one public history
+
+Peer-to-peer communication
+
+Bitcoin nodes communicate directly with peers over a peer-to-peer network. A node can learn
+about transactions and blocks from multiple connections. It relays information, requests missing
+data and maintains a local view of the chain. There is no central server that must approve every
+transaction before the network can continue. The peer-to-peer reference describes message
+formats and implementation behaviour, while the consensus rules define what valid blocks and
+transactions must satisfy.37
+
+     Figure 10.1. Nodes relay information through multiple connections; each validating node checks
+                                      the same consensus rules.38
+
+Full nodes, miners and lightweight clients
+
+A full node independently validates blocks and transactions. A miner builds candidate blocks and
+searches for proof of work. A lightweight wallet may request information from a full node or use
+compact proofs, rather than downloading and validating every block itself. These roles can be
+
+37
+   Bitcoin Developer Reference, P2P Networking,
+   https://developer.bitcoin.org/reference/p2p_networking.html; Bitcoin Core, Validation,
+   https://bitcoin.org/en/bitcoin-core/features/validation.
+38
+   Bitcoin Developer Reference, P2P Networking,
+   https://developer.bitcoin.org/reference/p2p_networking.html. The guide describes implementation
+   behaviour and is not a complete normative specification.
+
+combined, but their security properties differ. The more a user relies on another party to filter
+information or verify payments, the more trust that user places in the service.
+
+A full node protects the user's ability to enforce the consensus rules it recognises. It can reject a
+block that creates more value than allowed, spends an output twice or violates script conditions.
+It does not guarantee that a payment will be accepted by a merchant, that a peer will remain
+online, or that a transaction will be included quickly. It verifies protocol validity, not every realworld promise around Bitcoin.39
+
+Consensus and the chain with the most work
+
+At any moment, two valid blocks may be found close together. Different nodes may hear about
+them in different orders and temporarily follow different tips. The network resolves this by
+continuing to build on the chain with the most accumulated proof of work among valid chains. As
+more blocks are added, the cost of replacing older history tends to rise. This is why users often
+wait for confirmations before treating a payment as settled.
+
+Bitcoin does not provide instant mathematical finality. A transaction included in a block can still
+be displaced by a competing chain, especially soon after confirmation. Each additional
+confirmation generally makes reversal more costly, but risk does not fall to zero. The white
+paper's probability discussion depends on assumptions about attacker hash power, network
+conditions and time; it should not be turned into a universal rule that a fixed number of
+confirmations is always sufficient.40
+
+Consensus rules versus relay policy
+
+Consensus rules decide which blocks and transactions are valid under the protocol. Relay policy
+describes what a node chooses to forward or accept into its local memory pool before block
+inclusion. A transaction may be valid under consensus rules but not relayed by a particular node
+because of its local policy. This distinction matters when discussing data-carrying outputs, fee
+policies and software changes. A wallet's behaviour is another layer again: it may choose to
+construct only certain forms of valid transaction.
+
+39
+   Bitcoin Developer Reference, P2P Networking,
+   https://developer.bitcoin.org/reference/p2p_networking.html; Bitcoin Core, Validation,
+   https://bitcoin.org/en/bitcoin-core/features/validation.
+40
+   Nakamoto, Bitcoin white paper, Section 11, Calculations (2008), https://bitcoin.org/bitcoin.pdf.
+   Confirmation probability depends on the model's hash-power and network assumptions.
+
+How upgrades happen
+
+Bitcoin Improvement Proposals (BIPs) are a way to document technical ideas, standards and
+changes. A BIP can be draft, complete, deployed, closed or otherwise classified. The status
+describes the document process, not necessarily adoption by every node. A soft fork tightens the
+set of valid blocks in a way that older nodes may still accept under their previous checks, while a
+hard fork relaxes or changes rules so that old and upgraded nodes may disagree about validity.
+Upgrade coordination is therefore a technical and social process.41
+
+Software releases form a separate timeline from consensus activation. At this edition's research
+cut-off of 28 November 2026, the official Bitcoin Core release archive lists v32.1, as well as
+maintenance releases v31.3 and v30.5 published on 20 November 2026. Release notes describe
+implementation changes, fixes and performance work. Running a newer version is not, by itself,
+proof that a particular consensus rule has changed; the rule and its activation status must be
+checked separately.42
+
+     KEY IDEA
+     Consensus is not a vote in which every computer sends one ballot. It is the outcome of
+     valid-chain rules, proof of work, independent verification and social agreement about
+     which software rules participants will run.
+     KEY TERMS & CONCEPTS
+     Key vocabulary: relay - forward data from one participant to another; validation - checking
+     that data satisfies defined rules; finality - the point at which a result cannot realistically be
+     reversed. Example: "A full node validates blocks independently rather than trusting a
+     miner's claim." Reflection: Why is independent validation important for decentralisation?
+
+41
+   Bitcoin Improvement Proposals repository, https://github.com/bitcoin/bips. BIP status is not the same as
+   activation; only deployed consensus changes are active network rules.
+42
+   Bitcoin Core release archive, https://bitcoincore.org/en/releases/. As of 28 November 2026, the archive
+   lists v32.1 (27 October 2026) and maintenance releases including v31.3 and v30.5 (20 November 2026).
+   Release versions include implementation and maintenance changes; a version number alone does not
+   prove that a consensus rule has changed.
+
+PART III
+
+Evolution of the protocol
+
+Bitcoin's base rules have changed carefully over time. This part introduces important upgrades
+and systems built above the base layer. It distinguishes deployed features from optional wallet
+behaviour and proposals that are still under discussion.
+
+Figure 11.1. Base-layer consensus rules, wallet software and second-layer systems have different
+                                          responsibilities.
+
+EVOLUTION OF THE PROTOCOL | CHAPTER 11
+
+SegWit, Schnorr and Taproot
+
+Upgrades that changed transaction structure and spending flexibility
+
+Why protocol upgrades are difficult
+
+Bitcoin has no central product manager who can force every user to upgrade. A change must be
+specified, reviewed, tested and activated in a way that participants can understand and accept.
+Consensus changes require particular care because different rule sets can split the network into
+incompatible histories. This is one reason Bitcoin upgrades tend to be conservative and
+incremental.
+
+Segregated Witness
+
+Segregated Witness, commonly called SegWit, changed how signature-related data is
+represented in transactions. It separated witness data from the original transaction serialization
+and introduced block-weight accounting. The design helped address transaction malleability and
+created more flexible capacity accounting. BIP 141 defines the consensus change; it sets block
+weight at no more than four million weight units rather than describing the post-upgrade limit as
+simply a four-megabyte block.43
+
+Transaction malleability refers to ways a transaction's identifier could be changed by altering
+certain signature-related data without changing what the transaction spends or pays. SegWit
+moved witness data into a separate serialization structure and defined new transaction identifiers
+and signature rules. This made it easier for higher-layer protocols that depend on stable
+transaction references, including the Lightning Network, to operate safely.
+
+Schnorr signatures and Taproot
+
+Taproot was activated as a Bitcoin consensus upgrade in 2021. It uses Schnorr signatures
+specified by BIP 340 and spending rules described by BIP 341 and BIP 342. Taproot outputs can be
+spent through a key path or, where appropriate, a script path. The script path is committed
+
+43
+     Bitcoin Improvement Proposal 141, Segregated Witness (Consensus layer),
+     https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki.
+
+through a Merkle tree, allowing a spender to reveal the script branch needed for that spend
+rather than every possible condition.4445
+
+A simplified example is a shared vault that can be opened by two people together, or by one
+person after a time delay if the other is unavailable. A script tree can commit to both paths. If the
+participants use the normal cooperative route, the transaction can appear similar to an ordinary
+key-path spend. If the recovery route is used, the relevant script and proof data are revealed. This
+improves flexibility and can improve privacy compared with publishing every possible script
+condition in all cases.
+
+What Taproot does not do
+
+Taproot does not make every Bitcoin transaction private. The base ledger remains public. Wallet
+behaviour, address reuse, transaction patterns, amounts and network-level metadata can still
+reveal information. Taproot can make some complex spending conditions less distinguishable onchain, but an observer may still infer activity through surrounding data or known service patterns.
+Privacy is a system property, not a single feature switch.
+
+Other proposals and their status
+
+The BIP repository includes further ideas such as OP_CAT in Tapscript, OP_VAULT and Silent
+Payments. Their statuses differ. A complete or closed specification does not mean a feature is
+active as a consensus rule. A draft does not mean a feature is ready for use. For an accurate
+description, check the current BIP status, implementation code, activation state and wallet
+support separately.464748
+
+The status snapshot checked for this edition illustrates the distinction: the BIP index marks BIP
+345 (OP_VAULT) as Closed and identifies BIP 443 as its proposed replacement; BIP 347 (OP_CAT
+in Tapscript) is marked Complete; and BIP 352 (Silent Payments) is marked Complete. Those
+labels describe proposal documents. They do not mean that the features are all active on Bitcoin
+
+44
+   Bitcoin Improvement Proposal 340, Schnorr Signatures for secp256k1, deployed specification,
+   https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki.
+45
+   Bitcoin Improvement Proposal 341, Taproot: SegWit version 1 spending rules; BIP 342, Validation of
+   Taproot Scripts, https://github.com/bitcoin/bips/.
+46
+   Bitcoin Improvement Proposals repository, https://github.com/bitcoin/bips. BIP status is not the same as
+   activation; only deployed consensus changes are active network rules.
+47
+   BIP 352, Silent Payments, https://github.com/bitcoin/bips/blob/master/bip-0352.mediawiki. A completed
+   specification does not itself mean deployment or wallet adoption.
+48
+   BIP 345, OP_VAULT (marked Closed and identifying BIP 443 as a proposed replacement); BIP 347,
+   OP_CAT in Tapscript (Complete); BIP 352, Silent Payments (Complete), https://github.com/bitcoin/bips/.
+   Proposal statuses are not evidence that features are active on mainnet.
+
+mainnet or supported by every wallet. Always check the current BIP index and software before
+treating a proposal as usable.495051
+
+     KEY IDEA
+     SegWit and Taproot are deployed protocol upgrades. Other proposed script features may
+     remain under review. Do not treat a proposal list as a list of active Bitcoin capabilities.
+     KEY TERMS & CONCEPTS
+     Key vocabulary: malleability - the ability to alter a representation without changing the
+     intended meaning; witness - signature and related data used to satisfy a spending
+     condition; activation - the point when a rule becomes enforced by the relevant network
+     software. Example: "Taproot can make some complex spending paths more compact, but
+     it does not make the ledger private." Reflection: What is the difference between a
+     deployed consensus upgrade and a completed proposal document?
+
+49
+   Bitcoin Improvement Proposals repository, https://github.com/bitcoin/bips. BIP status is not the same as
+   activation; only deployed consensus changes are active network rules.
+50
+   BIP 352, Silent Payments, https://github.com/bitcoin/bips/blob/master/bip-0352.mediawiki. A completed
+   specification does not itself mean deployment or wallet adoption.
+51
+   BIP 345, OP_VAULT (marked Closed and identifying BIP 443 as a proposed replacement); BIP 347,
+   OP_CAT in Tapscript (Complete); BIP 352, Silent Payments (Complete), https://github.com/bitcoin/bips/.
+   Proposal statuses are not evidence that features are active on mainnet.
+
+EVOLUTION OF THE PROTOCOL | CHAPTER 12
+
+Lightning and second-layer systems
+
+Moving some payment updates away from the base blockchain
+
+Why build above the base layer?
+
+The Bitcoin base layer has limited block space. Every full node must be able to receive and
+validate blocks, so increasing block data without limit would raise the cost of running the
+network. A second-layer system can handle more frequent updates off-chain and use the base
+layer for opening, closing or enforcing the result. The Lightning Network is the best-known
+example.
+
+The 2016 Lightning paper describes payment channels between participants. Two parties create a
+funding transaction that locks funds under a shared script. They then exchange signed updates
+that change the channel balance without publishing each update to the blockchain. If both parties
+cooperate, they can close the channel and settle the final state on-chain. If one party stops
+cooperating, the protocol provides ways to enforce the latest valid state under its time-lock and
+penalty design.52
+
+ Figure 12.1. Lightning routes payments through channel relationships and uses the base layer for
+                                        channel settlement.53
+
+52
+   Joseph Poon and Thaddeus Dryja, The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments
+   (draft, 14 January 2016), https://lightning.network/lightning-network-paper.pdf.
+53
+   Lightning Network Specifications, BOLT 2 Peer Protocol and BOLT 4 Onion Routing,
+   https://github.com/lightning/bolts/.
+
+Payment channels and routing
+
+A payment channel is not a separate account with guaranteed liquidity. It is a set of signed
+transaction states that determine how locked funds may be spent. A user can send payments
+through a route of channels, but each hop must have the required directional liquidity and be
+willing to forward the payment under the protocol's conditions. The network uses onion routing
+so that intermediate nodes learn only limited information about the route, although traffic
+analysis and operational metadata can still reveal patterns.54
+
+HTLCs and time locks
+
+Lightning historically uses Hash Time-Locked Contracts (HTLCs) to make multi-hop payments
+atomic in the protocol's intended sense: the payment is completed along the route if the required
+secret is revealed in time, or the funds can return after a time limit. Hash locks use a
+cryptographic hash; time locks use Bitcoin transaction rules. This design allows parties who do not
+fully trust one another to forward payments with conditional settlement. More advanced designs
+and protocol updates continue to be explored, and readers should consult current BOLT
+specifications for implementation details.
+
+Benefits and limitations
+
+    Benefits: faster payment updates, lower on-chain data use for repeated channel payments,
+     support for smaller payments and routing across multiple participants.
+    Limitations: channel liquidity is directional, routing may fail, participants need operational
+     availability or carefully designed watchtower support, and channel management can be
+     complex.
+    Risks: software bugs, poor backups, lost channel state, routing concentration, fee changes,
+     online monitoring needs and reliance on service providers can affect user experience.
+
+Lightning is not a replacement for Bitcoin's consensus layer. It inherits the base layer's settlement
+and security rules but has additional assumptions about channels, monitoring, liquidity and
+routing. A payment can be fast without being simple, and a decentralised protocol can still have
+practical centralisation pressures in routing services or wallet infrastructure.5556
+
+54
+   Lightning Network Specifications, BOLT 2 Peer Protocol and BOLT 4 Onion Routing,
+   https://github.com/lightning/bolts/.
+55
+   Joseph Poon and Thaddeus Dryja, The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments
+   (draft, 14 January 2016), https://lightning.network/lightning-network-paper.pdf.
+56
+   Lightning Network Specifications, BOLT 2 Peer Protocol and BOLT 4 Onion Routing,
+   https://github.com/lightning/bolts/.
+
+A PRACTICAL DISTINCTION
+Bitcoin base-layer transactions are globally ordered by proof of work. Lightning updates
+are channel states exchanged between participants and only some events need to be
+settled on-chain.
+KEY TERMS & CONCEPTS
+Key vocabulary: liquidity - funds available in the right place and direction for a payment;
+routing - choosing a path through intermediate nodes; atomic - designed so that all linked
+parts complete or fail under the protocol's conditions. Example: "Lightning reduces the
+need to record every channel update on the base blockchain." Reflection: Why does a
+payment channel need liquidity in a particular direction?
+
+EVOLUTION OF THE PROTOCOL | CHAPTER 13
+
+Wallets, custody and privacy
+
+How people interact with the system and protect their information
+
+A wallet manages keys, not coins
+
+Bitcoin is often described as being stored in a wallet. A more precise explanation is that the
+blockchain records unspent outputs, while a wallet manages the keys and scripts needed to
+spend outputs it controls. The wallet calculates a balance by finding outputs it can spend. If a
+person loses the required keys, the outputs remain visible on the blockchain but may become
+permanently unspendable.
+
+A wallet can be software on a phone or computer, a hardware device, a multisignature
+arrangement or a service operated by another party. A self-custody wallet gives the user direct
+control of the relevant secrets. A custodial service holds the keys on the user's behalf and
+therefore introduces legal, operational and counterparty risks. The term wallet does not, by itself,
+tell you which model is being used.
+
+Recovery phrases and backups
+
+A recovery phrase may encode the seed from which an HD wallet derives multiple private keys.
+The exact derivation path and wallet standard matter. BIP 32 defines HD derivation; BIP 39
+defines a mnemonic phrase system. A phrase is sensitive because it can recreate the keys.
+Anyone who learns it may be able to spend the funds, so it should not be typed into websites or
+shared with a stranger offering technical support.57
+
+Privacy is difficult on a public ledger
+
+Bitcoin addresses are pseudonymous. A transaction does not automatically display a legal name,
+but it is public and persistent. An address can be linked to a person through an exchange account,
+merchant record, public donation page, reused address, IP data or other information. Once a link
+is established, earlier and later transactions may become easier to analyse. The public ledger
+makes verification possible, but it also creates a long-lived data trail.
+
+Privacy techniques include avoiding address reuse, separating identities, minimising unnecessary
+information disclosure and using wallet features designed to reduce linkability. These practices
+
+57
+     Bitcoin Improvement Proposal 32, Hierarchical Deterministic Wallets; BIP 39, Mnemonic code for
+     generating deterministic keys, https://github.com/bitcoin/bips/.
+
+do not guarantee anonymity. A chain-analysis company may combine on-chain graphs with offchain records and statistical inference. Lightning onion routing reduces what intermediate nodes
+learn about a route, but it does not eliminate traffic analysis or all metadata leaks.58
+
+Security is also a human problem
+
+Many losses do not come from breaking SHA-256 or the elliptic curve. They come from malware,
+phishing, fake wallet apps, malicious browser extensions, unsafe backups, social engineering,
+compromised devices or sending to the wrong address. A secure protocol cannot prevent a user
+from deliberately revealing a recovery phrase to an attacker. A wallet may correctly sign a
+transaction that the user did not understand or did not intend.
+
+Good operational security uses multiple layers: verified software sources, careful device security,
+safe backup design, clear approval screens, limited permissions and rehearsed recovery
+procedures. For large or shared holdings, multisignature schemes and separated key storage can
+reduce single points of failure. Each added safeguard has usability costs, so the security design
+must fit the user's actual threat model.
+
+      KEY IDEA
+      A protocol can make unauthorised spending computationally difficult, but it cannot
+      reverse a valid signature created after a user is tricked. Human factors are part of system
+      security.
+      KEY TERMS & CONCEPTS
+      Key vocabulary: custody - control and responsibility for safeguarding an asset or key;
+      phishing - deception designed to obtain sensitive information; pseudonymous - using an
+      identifier that is not automatically a verified real-world identity. Example: "The wallet
+      manages keys; the blockchain records the outputs those keys can spend." Reflection: Why
+      does a strong cryptographic protocol still need careful human security practices?
+
+58
+     Lightning Network Specifications, BOLT 2 Peer Protocol and BOLT 4 Onion Routing,
+     https://github.com/lightning/bolts/.
+
+PART IV
+
+Security and limitations
+
+A serious understanding of Bitcoin requires asking how it could fail. This part examines the
+security model, known attack classes, the limits of cryptography, energy consumption and the risk
+that mining infrastructure or software development becomes concentrated.
+
+Figure 14.1. Bitcoin security is layered: cryptography, consensus, network and human systems all
+                                             matter.
+
+SECURITY AND LIMITATIONS | CHAPTER 14
+
+Bitcoin's security model
+
+What the system protects - and what it assumes
+
+Security is a collection of claims
+
+When people say Bitcoin is secure, they may mean different things. They may mean that a valid
+signature is hard to forge, that the ledger is difficult to rewrite, that the software enforces the
+supply rules, that the network continues to relay transactions, or that a user can safely store keys.
+These are separate claims and require different evidence.
+
+Bitcoin's security model depends on several assumptions: cryptographic primitives remain sound;
+private keys are generated and protected correctly; enough independent nodes validate the
+rules; miners cannot cheaply replace enough accumulated proof of work to rewrite recent
+history; and network communication remains sufficiently open for honest participants to
+exchange information. A failure in one layer does not always destroy every other layer, but it can
+create serious losses or disruption.
+
+Why full validation matters
+
+A full node checks that each block and transaction is valid under its rules. It does not rely on the
+miner's reputation. This protects the user against a miner proposing an invalid block, such as one
+that creates more bitcoin than the subsidy and fees allow. The role of full validation is central to
+the system's decentralisation: if users simply accept balances and transaction histories from a
+small number of service providers, they surrender some of their ability to enforce the rules
+independently.59
+
+Proof-of-work security and reorganisations
+
+A chain reorganisation occurs when a competing valid chain gains more accumulated proof of
+work than the chain a node was following. The node switches to the chain that satisfies its rules
+and has the greatest work. A successful attacker may attempt to reverse recent transactions by
+mining a competing history. The cost of that attempt depends on the attacker's hash power, the
+
+59
+     Bitcoin Developer Reference, P2P Networking,
+     https://developer.bitcoin.org/reference/p2p_networking.html; Bitcoin Core, Validation,
+     https://bitcoin.org/en/bitcoin-core/features/validation.
+
+honest network's hash power, the depth of the history being replaced, mining costs and the
+surrounding network conditions.60
+
+A majority-hash-rate attack is often called a 51 percent attack. It does not automatically allow an
+attacker to steal coins from arbitrary wallets, forge another user's signature or create invalid
+bitcoin that full nodes accept. It can, however, increase the attacker's ability to reorganise recent
+blocks, censor transactions or perform certain double-spend attacks against parties who accept
+payments too early. Consensus rules still restrict what blocks full nodes consider valid.
+
+Security budget and long-term incentives
+
+Miners receive the block subsidy and transaction fees. The subsidy declines through halvings, so
+transaction fees may become a larger share of miner revenue over time. Researchers debate
+whether the fee market can provide enough security incentives under future conditions. The
+answer depends on transaction demand, fee dynamics, mining costs, hardware, energy markets
+and the distribution of hash power. It is an open research question, not a settled prediction.
+
+The security budget is not simply the number of dollars spent on electricity. It concerns the cost
+to attack relative to the economic value an attacker could gain, the risk of losing rewards, the
+ability of users to respond and the resilience of the network. These variables can change. A high
+hash rate is important, but decentralisation and independent validation matter as well.
+
+      KEY IDEA
+      Proof of work raises the cost of rewriting recent history. Full nodes enforce the validity
+      rules. Neither mechanism removes every form of attack or every operational risk.
+      KEY TERMS & CONCEPTS
+      Key vocabulary: reorganisation - a change in which valid chain a node follows; censorship -
+      preventing or delaying selected transactions from being included; incentive - a reward or
+      cost that shapes behaviour. Example: "Full nodes reject invalid blocks even when those
+      blocks contain a large amount of proof of work." Reflection: Which kinds of attacks
+      become easier with majority hash power, and which remain blocked by signature rules?
+
+60
+     Nakamoto, Bitcoin white paper, Section 11, Calculations (2008), https://bitcoin.org/bitcoin.pdf.
+     Confirmation probability depends on the model's hash-power and network assumptions.
+
+SECURITY AND LIMITATIONS | CHAPTER 15
+
+Weaknesses, attacks and threats
+
+A realistic threat model for Bitcoin
+
+Majority hash power and selfish mining
+
+A miner or coordinated group with a large share of hash power may gain influence over block
+ordering. A majority attack can support reorganisation and censorship attempts. A more subtle
+strategy, called selfish mining, allows a miner to withhold blocks and release them strategically in
+an attempt to earn more than its fair share of rewards. Academic research has shown that
+incentive structures can create vulnerabilities even when an attacker does not initially control
+most of the network's computing power. The outcome depends on network propagation, miner
+strategy and the distribution of hash power.61
+
+Eclipse and network attacks
+
+An eclipse attack attempts to isolate a victim node by controlling or monopolising its network
+connections. If the victim receives information only from an attacker-controlled set of peers, the
+attacker may feed it a distorted view of transactions or competing blocks. Research has
+demonstrated how such isolation can support attacks on mining and payment confidence.
+Defensive measures include diverse peer selection, persistent connections and careful network
+configuration, although no peer-to-peer design can eliminate every network-level risk. 62
+
+Denial of service and software faults
+
+A denial-of-service attack attempts to make a service unavailable or expensive to operate. It may
+target a node's bandwidth, memory, CPU or connection table. Bitcoin Core has limits and policies
+designed to reduce abuse, but resource exhaustion and implementation errors remain possible.
+Consensus software is particularly sensitive: if two implementations disagree about whether a
+block is valid, the network can split. Extensive testing, code review, bug reporting and
+conservative upgrades reduce risk but cannot guarantee bug-free software.
+
+61
+   Ittay Eyal and Emin Gün Sirer, 'Majority Is Not Enough: Bitcoin Mining Is Vulnerable', Financial
+   Cryptography and Data Security (2014), pp. 436-454,
+   https://apice.unibo.it/bin/view/Publication/MajorityFc2014.
+62
+   Ethan Heilman, Alison Kendler, Aviv Zohar and Sharon Goldberg, 'Eclipse Attacks on Bitcoin's Peer-to-
+   Peer Network', USENIX Security (2015), https://www.usenix.org/conference/usenixsecurity15/technical-
+   sessions/presentation/heilman.
+
+Cryptographic threats
+
+A cryptographic threat can target SHA-256, elliptic-curve signatures or the way keys and nonces
+are generated. A practical break of SHA-256 collision resistance would be serious, but it would
+not automatically reveal every private key. A practical break of the discrete-logarithm problem
+for secp256k1 would threaten signature security. These are different attack goals. The security of
+one primitive should not be confused with the security of the entire system.
+
+Quantum computing
+
+A sufficiently powerful fault-tolerant quantum computer running Shor's algorithm could threaten
+elliptic-curve public-key cryptography. Grover's algorithm would affect brute-force search against
+symmetric keys and hash preimages differently, providing a quadratic speed-up in idealised query
+complexity rather than the same type of break. This does not mean that today's quantum
+computers can steal Bitcoin. The threat depends on the scale, error correction and capability of
+future machines, as well as how public keys and outputs are exposed.
+
+NIST has standardised post-quantum cryptographic algorithms, including ML-DSA in FIPS 204 and
+SLH-DSA in FIPS 205. Those standards show that cryptographers are preparing for future
+quantum-capable attackers. They are not plug-and-play Bitcoin upgrades. Bitcoin would need
+careful design, testing, deployment and a migration process that accounts for old outputs, lost
+keys, wallets and consensus compatibility.6364
+
+Custody and social engineering
+
+The easiest route to a user's coins may be through the person rather than the protocol. Attackers
+may impersonate wallet support, distribute malicious software, steal recovery phrases, exploit
+cloud backups or persuade a user to sign a harmful transaction. A private key can be
+mathematically secure while the device that stores it is compromised. Technical security must
+therefore include people, interfaces, supply chains and recovery procedures.
+
+63
+   NIST, Approval of Three Federal Information Processing Standards for Post-Quantum Cryptography (13
+   August 2024), https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved.
+64
+   NIST, FIPS 204, Module-Lattice-Based Digital Signature Standard (2024),
+   https://csrc.nist.gov/pubs/fips/204/final; NIST Post-Quantum Cryptography Standardization,
+   https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization.
+
+Figure 15.1. A threat model should include network, software, cryptography, custody and service-
+                                         provider risks.
+
+  THREAT-MODEL CHECK
+  Ask: who is the attacker, what can they control, what information do they know, what
+  resource do they have, and what outcome are they trying to achieve? A threat without a
+  stated attacker and capability is too vague to evaluate.
+  KEY TERMS & CONCEPTS
+  Key vocabulary: eclipse attack - isolating a node from honest network information; fault-
+  tolerant - able to continue operating despite internal errors; migration - a planned move
+  from one technical system or standard to another. Example: "A quantum threat to elliptic-
+  curve signatures is different from a collision attack on SHA-256." Reflection: Why should a
+  technical threat be described by the attacker's capability rather than by a dramatic label?
+
+SECURITY AND LIMITATIONS | CHAPTER 16
+
+Energy, mining and decentralisation
+
+The physical infrastructure behind digital consensus
+
+Mining uses real resources
+
+Bitcoin is a digital system, but its security depends on physical infrastructure. Miners operate
+computers, cooling systems, power connections, buildings, networking equipment and
+specialised application-specific integrated circuits (ASICs). ASICs are designed to perform the
+relevant hash calculations efficiently. The competition consumes electricity because miners
+repeatedly perform proof-of-work calculations, most of which do not produce a block.
+
+Energy use is not an accidental side effect: proof of work is designed to require a costly resource.
+The intended security logic is that rewriting history requires an attacker to expend resources
+comparable to or greater than the work that protects the chain. The environmental result
+depends on where mining occurs, what electricity sources are used, what emissions are
+associated with those sources and whether mining changes the use of electricity that would
+otherwise have occurred.
+
+What the research estimates
+
+The Cambridge Centre for Alternative Finance's 2025 Digital Mining Industry Report surveyed 49
+mining firms across 23 countries. The data were collected up to 30 June 2024 and represented
+about 48 percent of the network's hash rate at the time. From those survey responses, the report
+estimated annual electricity use at approximately 138 terawatt-hours and associated emissions at
+around 39.8 million tonnes of carbon-dioxide equivalent. Those are annualised estimates based
+on survey coverage and modelling assumptions; they are not a direct meter reading of every
+miner and should not be mistaken for a November 2026 measurement. The report also described
+a mixed energy picture, with multiple energy sources and substantial geographical variation. 65
+
+Environmental arguments should be precise. Electricity consumption is not identical to
+greenhouse-gas emissions. A miner using otherwise-curtailed renewable power has a different
+emissions profile from a miner using a carbon-intensive grid. However, the claim that mining
+
+65
+     Cambridge Centre for Alternative Finance, Cambridge Digital Mining Industry Report (April 2025),
+     https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/cambridge-digital-
+     mining-industry-report/. Survey data were collected up to 30 June 2024 and represented about 48 percent
+     of network hash rate at that time; annualised estimates depend on survey coverage and modelling
+     assumptions.
+
+always improves renewable energy systems is also too broad. The effects depend on the local
+grid, timing, additionality, equipment lifetime, land use, water use and the alternative uses of
+energy.
+
+Mining pools and concentration
+
+Mining has become a specialised industry. Individual miners commonly join pools so that rewards
+are shared more regularly. Pools coordinate block construction and distribute work, but pool
+concentration can create risks if a small number of operators control a large share of block
+templates or hash power. ASIC manufacturers, chip supply chains, hosting providers, electricity
+contracts and geographic clusters can also concentrate influence even when the software is open
+source.
+
+A 2026 study in the Journal of Financial Stability used a regional electricity supply shock to
+examine the consequences of mining concentration. It reported that a multi-day blackout in a
+region with substantial mining activity was associated with a drop of about 24 percent in total
+Bitcoin network computing power and changes in transaction capacity and fees. The authors note
+that mining geography has changed, so the case should not be read as a current map of mining. It
+nevertheless illustrates how physical concentration can affect a global proof-of-work network. 66
+
+Decentralisation is multidimensional
+
+It is misleading to ask whether Bitcoin is simply decentralised or centralised. One can examine
+node distribution, mining-pool concentration, hardware manufacturing, software review, wallet
+providers, exchanges, custodians, internet connectivity, jurisdictional concentration and the
+ability of ordinary users to run validating nodes. These measures can point in different directions.
+Bitcoin can remain open at the protocol level while parts of the surrounding industry become
+concentrated.
+
+      KEY IDEA
+      Proof of work ties digital security to physical resources. Its environmental and
+      decentralisation effects depend on where the work is performed, who coordinates it and
+      what energy sources are used.
+      KEY TERMS & CONCEPTS
+      Key vocabulary: curtailed energy - electricity that could not be used or stored and is
+      reduced or wasted; hash rate - the rate at which hash calculations are performed;
+      concentration - the accumulation of control or activity among relatively few participants.
+
+66
+     Stefan Scharnowski and Yanghua Shi, 'Bitcoin blackout: Proof-of-work and the risks of mining
+     centralization', Journal of Financial Stability 85 (August 2026), article 101569,
+     https://doi.org/10.1016/j.jfs.2026.101569.
+
+Example: "A digital network depends on physical energy, hardware and infrastructure."
+Reflection: Why is electricity use not the same measurement as carbon emissions?
+
+PART V
+
+Bitcoin in the world
+
+Bitcoin is global software, but people and governments encounter it through local laws,
+infrastructure, culture and economic needs. This part presents a range of perspectives and a
+detailed case study without assuming that one country's experience applies everywhere.
+
+BITCOIN IN THE WORLD | CHAPTER 17
+
+Governments, law and regulation
+
+A protocol can be global while legal systems remain national
+
+The protocol does not create a single global law
+
+Bitcoin transactions can cross borders, but the people and businesses who use Bitcoin remain
+subject to national laws. Governments regulate financial institutions, payment services, tax
+reporting, anti-money-laundering obligations, sanctions, consumer protection, data privacy and
+fraud. The Bitcoin peer-to-peer protocol itself is not a company with a compliance department.
+Legal responsibilities often fall on identifiable intermediaries such as exchanges, custodians,
+payment providers and other virtual-asset service providers.
+
+The Financial Action Task Force (FATF) develops international standards for anti-moneylaundering and counter-terrorist-financing controls. Its virtual-asset guidance focuses on how
+countries should regulate covered service providers and apply a risk-based approach. Countries
+implement these standards in their own legal systems, and the details differ. It is important not to
+describe FATF recommendations as if they were one global criminal code or as if every peer-topeer Bitcoin user were automatically a regulated service provider.67
+
+Why regulators care
+
+Regulators may focus on several questions. Can a service identify its customers? Can suspicious
+activity be reported? Are client assets separated from company assets? How are keys
+safeguarded? Can a user understand fees and risks? What happens when a service fails? How are
+sanctions and court orders handled? These are mainly questions about services and institutions
+around Bitcoin, although they can affect how people access the network.
+
+There is a tension between permissionless access and the public interest in preventing fraud,
+financial crime and consumer harm. Too little oversight can leave users exposed to scams and
+poorly governed intermediaries. Poorly designed rules can also make lawful access more difficult
+or concentrate services in jurisdictions with weaker consumer protection. Policy choices need
+evidence about the actual use case and the risk being addressed.
+
+67
+     Financial Action Task Force, Virtual Assets, https://www.fatf-gafi.org/en/topics/virtual-assets.html.
+     Standards are implemented through national law and focus on covered service providers.
+
+El Salvador: an important case, not a universal template
+
+El Salvador adopted a Bitcoin Law in 2021 and made Bitcoin legal tender. The policy attracted
+international attention because a national government formally embraced Bitcoin as part of its
+monetary and digital strategy. The project included a public wallet and incentives designed to
+encourage use. The country also became an important case study for questions about financial
+inclusion, remittances, public spending, governance and consumer protection.
+
+The legal and policy position later changed. IMF country reporting in 2025 documents
+amendments that removed key legal-tender features: private-sector acceptance became
+voluntary, public-sector use was restricted, and tax obligations were clarified to be payable in U.S.
+dollars. The IMF's Selected Issues report also found that legal-tender adoption had not produced
+visible improvements in financial inclusion or digital remittances during the period studied. These
+are findings from a particular period and institutional perspective, not proof that Bitcoin has no
+useful application anywhere.6869
+
+The latest update available for this edition is more specific. On 1 October 2026, the IMF Executive
+Board completed the second and third reviews of El Salvador's Extended Fund Facility. The
+accompanying report recorded that majority ownership and control of the government e-wallet
+Chivo had been transferred to a private operator. It also said that residual public-sector exposure
+should be fully unwound, that no further public Bitcoin accumulation was envisaged beyond
+documented donations, and that disclosure and regulatory oversight of crypto-assets remained
+priorities. This shows a policy shift away from direct state operation, not a universal conclusion
+about private or peer-to-peer Bitcoin use.70
+
+68
+   International Monetary Fund, El Salvador: Selected Issues (19 March 2025),
+   https://www.imf.org/en/publications/cr/issues/2025/03/19/el-salvador-selected-issues-565394.
+69
+   International Monetary Fund, El Salvador: 2025 Article IV Consultation and First Review Under the EFF,
+   Country Report No. 25/190 (16 June 2025),
+   https://www.imf.org/-/media/files/publications/cr/2025/english/1slvea2025004-source-pdf.pdf; and IMF
+   Executive Board, Second and Third Reviews Under the EFF for El Salvador (1 October 2026),
+   https://www.imf.org/en/news/articles/2026/10/01/pr26316-el-salvador-imf-concludes-2nd-and-3rd-reviews-
+   under-the-eff. The latter records transfer of majority Chivo control to a private operator, an intended
+   unwind of residual public exposure and no further public accumulation beyond documented donations.
+70
+   International Monetary Fund, El Salvador: 2025 Article IV Consultation and First Review Under the EFF,
+   Country Report No. 25/190 (16 June 2025),
+   https://www.imf.org/-/media/files/publications/cr/2025/english/1slvea2025004-source-pdf.pdf; and IMF
+   Executive Board, Second and Third Reviews Under the EFF for El Salvador (1 October 2026),
+   https://www.imf.org/en/news/articles/2026/10/01/pr26316-el-salvador-imf-concludes-2nd-and-3rd-reviews-
+   under-the-eff. The latter records transfer of majority Chivo control to a private operator, an intended
+   unwind of residual public exposure and no further public accumulation beyond documented donations.
+
+Different national perspectives
+
+Governments may approach Bitcoin as a technology, a payment method, a commodity, a
+property interest, a financial asset, a source of cyber risk or a matter of monetary sovereignty.
+The legal label matters because it affects tax, reporting, licensing and consumer rights. The same
+protocol can be used by a software developer, a merchant, a charity, a remittance sender or a
+regulated financial institution, each of whom may face different legal duties.
+
+A useful reader habit is to separate four things: the protocol's technical rules; the national legal
+status of bitcoin; the regulation of businesses that provide services; and the policy choices of a
+government. Confusing these levels leads to statements such as "Bitcoin is banned everywhere"
+or "Bitcoin is legal everywhere", neither of which accurately describes a diverse global landscape.
+
+   POLICY NOTE
+   This chapter is a comparative overview, not legal advice. Rules change, and a legal
+   conclusion requires the law of the relevant jurisdiction and the facts of the activity.
+   KEY TERMS & CONCEPTS
+   Key vocabulary: jurisdiction - the territory in which a legal authority applies; intermediary -
+   a person or service that stands between two parties; compliance - following applicable
+   laws, rules and procedures. Example: "The protocol is global, but legal responsibilities are
+   assigned through national law." Reflection: Why should a wallet provider and an
+   independent node operator not automatically be treated as the same legal activity?
+
+BITCOIN IN THE WORLD | CHAPTER 18
+
+Global perspectives and social questions
+
+Access, sovereignty, privacy and the limits of technological optimism
+
+People may value different features
+
+For one person, Bitcoin's main feature may be the ability to verify a payment without asking a
+bank. For another, it may be a way to move value across borders, a tool for receiving donations, a
+subject for software research or an experiment in digital scarcity. A government may focus on tax
+enforcement, financial stability or capital controls. An environmental researcher may focus on
+electricity and emissions. These views are not necessarily based on the same objectives.
+
+Financial inclusion: a promise that requires evidence
+
+Bitcoin can be accessed by anyone who has the necessary device, software, connectivity and
+knowledge. This open access can matter where traditional financial services are limited,
+expensive or unreliable. However, a public protocol does not automatically create meaningful
+inclusion. A person still needs internet access, an appropriate wallet, a safe way to protect keys,
+the ability to understand fees and a way to use or convert the value when needed. A technical
+system can remove one barrier while leaving many others in place.
+
+The El Salvador case is a reminder that adoption should be measured rather than assumed. The
+IMF's 2025 analysis reported that legal-tender status had not produced visible improvement in
+financial inclusion or digital remittances during the period studied, despite public subsidies and a
+national wallet initiative. Researchers and policymakers may disagree about how to interpret this
+result, but it shows why a project's stated goals should be tested against actual use and
+outcomes.71
+
+Censorship resistance and its limits
+
+Bitcoin's open network can make it difficult for a single payment processor to block every
+transaction. A user can broadcast a valid transaction to peers without first opening an account
+with one central operator. This can support resistance to arbitrary exclusion. Yet censorship
+resistance is not absolute. Internet providers, wallet apps, custodians, mining pools, exchanges
+and local laws can influence access. A transaction that is technically valid may still be delayed,
+excluded by a miner or blocked by a service a user depends on.
+
+71
+     International Monetary Fund, El Salvador: Selected Issues (19 March 2025),
+     https://www.imf.org/en/publications/cr/issues/2025/03/19/el-salvador-selected-issues-565394.
+
+Privacy versus transparency
+
+A public ledger creates a tension. Transparency helps users verify the supply and transaction
+history, but it also makes financial activity traceable. Some people value auditability; others worry
+about surveillance, profiling or personal safety. Bitcoin addresses do not automatically reveal
+legal names, but transaction patterns can be analysed and linked to external information. The
+privacy of a person using Bitcoin depends on the complete path from device and network
+connection to wallet behaviour and service providers.
+
+Monetary sovereignty and the state
+
+Bitcoin's fixed issuance schedule and decentralised rule enforcement differ from the way national
+currencies are managed. Supporters may see this as a form of monetary choice or a check on
+centralised authority. Critics may see it as an obstacle to monetary policy, financial stability or
+democratic accountability. The disagreement is partly philosophical and partly practical. A
+protocol can define its own issuance rules, but it cannot replace the full range of public
+institutions that manage taxation, banking supervision, payments, courts and social policy.
+
+Books such as Saifedean Ammous's The Bitcoin Standard present a strong argument for Bitcoin
+through the lens of monetary history and hard-money theory. It is an influential perspective and
+useful for understanding why some supporters value a fixed issuance schedule. It is not a
+technical specification, and its economic conclusions remain open to debate. Readers should
+compare it with institutional research and alternative economic views rather than treating any
+single book as the final answer.72
+
+The most balanced global question
+
+Instead of asking whether Bitcoin is good or bad for the whole world, ask which problem is being
+addressed, who benefits, who bears the cost, what alternatives exist and what evidence would
+show success. A permissionless payment network may be valuable for one context and poorly
+suited to another. The technology does not remove the need for institutional quality, public
+education or sound infrastructure.
+
+      THINK CRITICALLY
+      A global protocol can be technically open while its use remains shaped by local access,
+      law, infrastructure, education and power relationships.
+      KEY TERMS & CONCEPTS
+72
+     Saifedean Ammous, The Bitcoin Standard: The Decentralized Alternative to Central Banking (Wiley,
+     2018), ISBN 978-1-119-47391-6. Included as one influential monetary-history viewpoint, not as a
+     technical specification.
+
+Key vocabulary: sovereignty - the authority of a state or community to govern itself;
+exclusion - preventing someone from accessing a service or opportunity; auditability - the
+ability to inspect and verify a record. Example: "Bitcoin can support open access, but
+access alone does not guarantee inclusion." Reflection: What evidence would you collect
+before claiming that Bitcoin improved financial inclusion in a country?
+
+PART VI
+
+The future
+
+Bitcoin is not a finished product in the usual software sense. Its basic rules are deliberately
+conservative, while wallet software, second-layer protocols, privacy tools, mining infrastructure
+and research continue to evolve. This part separates active features from proposals and explores
+the questions that future developers and users will need to address.
+
+THE FUTURE | CHAPTER 19
+
+Protocol research and possible futures
+
+What may develop next - and what remains uncertain
+
+Future work is not a promise
+
+Bitcoin development takes place through public technical discussion, code review, testing and
+coordination. An idea may appear as a mailing-list discussion, a draft BIP, a complete
+specification, an implementation pull request or a deployed rule. These are different stages. A
+feature should not be described as part of Bitcoin's active consensus rules unless it has been
+implemented and activated for the relevant network.
+
+Covenants and more expressive spending conditions
+
+A covenant is a spending condition that restricts how an output may be spent in the future.
+Researchers have explored covenants for vaults, inheritance planning, congestion control,
+package relay, payment pools and other constructions. Proposals such as OP_VAULT and
+OP_CAT-related designs illustrate different approaches. Their risks include complexity,
+unexpected interactions with Script, privacy effects and the possibility of making certain
+transaction patterns more difficult to understand. Proposal status must be checked in the current
+BIP repository.73
+
+Silent Payments and privacy research
+
+Silent Payments is a proposal for receiving payments without repeatedly publishing a reusable
+public address in the usual way. A sender derives a payment output using information from the
+recipient's public data and the sender's transaction. The recipient scans transactions to find
+payments intended for them. The goal is to improve receiving privacy while keeping payments on
+the Bitcoin base layer. The BIP document provides a specification, but wallet support and
+adoption are separate questions.74
+
+More efficient node operation
+
+Researchers continue to explore ways to make nodes more efficient without weakening
+independent validation. Topics include compact block relay, AssumeUTXO snapshot techniques,
+
+73
+   BIP 345, OP_VAULT (marked Closed and identifying BIP 443 as a proposed replacement); BIP 347,
+   OP_CAT in Tapscript (Complete); BIP 352, Silent Payments (Complete), https://github.com/bitcoin/bips/.
+   Proposal statuses are not evidence that features are active on mainnet.
+74
+   BIP 352, Silent Payments, https://github.com/bitcoin/bips/blob/master/bip-0352.mediawiki. A completed
+   specification does not itself mean deployment or wallet adoption.
+
+better transaction relay, improved synchronization, block filters and more efficient data
+structures for tracking unspent outputs. These are not all the same kind of change. Some affect
+implementation performance; others affect privacy or network behaviour. The design challenge is
+to help ordinary users validate without making the system dependent on a small group of
+powerful servers.
+
+Lightning evolution
+
+Lightning continues to evolve through the BOLT specifications and implementation research.
+Work includes channel establishment, routing, liquidity management, privacy, reliability,
+watchtowers, dual funding and improved pathfinding. New mechanisms may reduce some
+operational friction, but off-chain systems still face challenges such as liquidity imbalances,
+routing failure, monitoring, wallet usability and the complexity of recovery after outages. It is
+more accurate to expect an evolving ecosystem than one final upgrade that solves every scaling
+problem.75
+
+Governance and the pace of change
+
+Bitcoin's conservative upgrade culture is both a strength and a limitation. It reduces the risk of
+rapidly introducing changes that could split consensus or weaken security. It can also make
+beneficial improvements slow to adopt. There is no universally accepted formula for balancing
+innovation, backward compatibility, user choice and safety. The process depends on transparent
+debate, testing, review and broad understanding of the trade-offs.
+
+      STATUS CHECK
+      When you read about a new Bitcoin feature, ask: Is it only an idea? Is there a BIP? Is the
+      specification complete? Is there an implementation? Is it deployed? Is it active on
+      mainnet? Does a wallet or service actually support it?
+      KEY TERMS & CONCEPTS
+      Key vocabulary: covenant - a proposed or implemented condition restricting future
+      spending; backward compatibility - the ability of newer software to work with older
+      formats or rules; deployment - making a specified feature active in real software or a live
+      network. Example: "A completed proposal is not automatically an active consensus rule."
+      Reflection: Why might a slow upgrade process be valuable in a system that secures public
+      money-like records?
+
+75
+     Lightning Network Specifications, BOLT 2 Peer Protocol and BOLT 4 Onion Routing,
+     https://github.com/lightning/bolts/.
+
+THE FUTURE | CHAPTER 20
+
+What Bitcoin can - and cannot - do
+
+A realistic conclusion for curious readers
+
+What the technology does well
+
+Bitcoin provides a public method for transferring control of digital value using cryptographic
+signatures and a shared proof-of-work history. It lets independent nodes verify a consistent set of
+rules. It can operate without one organisation keeping the authoritative ledger. Its issuance
+schedule is transparent, and its transaction history can be independently inspected. Its opensource development model allows anyone to study the code, propose changes and build
+compatible software.
+
+What the technology cannot promise
+
+   It cannot guarantee that a user will protect a private key or understand every transaction they
+    sign.
+   It cannot guarantee instant settlement, unlimited throughput, zero fees or universal internet
+    access.
+   It cannot make a public transaction ledger fully private by itself.
+   It cannot force every person, merchant, company or government to accept bitcoin.
+   It cannot eliminate legal duties, fraud, political disagreement, energy trade-offs or human
+    error.
+   It cannot guarantee that every proposal will be adopted or that future cryptographic risks will
+    never arise.
+
+A system of trade-offs
+
+Bitcoin's design favours open verification, a predictable issuance schedule and resistance to
+centralised control. Those choices create costs. Proof of work uses energy. The base layer has
+limited block space. Public data creates privacy challenges. Upgrades are cautious. The key
+security assumptions require ongoing attention. These are not necessarily reasons to reject the
+system; they are facts that anyone evaluating it should understand.
+
+Five questions to carry forward
+
+1. What problem is Bitcoin solving in this particular example?
+2. Which technical mechanism is responsible for the result?
+
+3. Who verifies the mechanism, and what assumptions must they trust?
+4. Which costs, limitations or risks are created by the design?
+5. Is the feature deployed today, or is it only a proposal for the future?
+
+A good understanding of Bitcoin does not require believing every optimistic claim or every
+criticism. It requires being able to describe the protocol accurately, identify its assumptions and
+weigh its trade-offs. The most useful mindset is curious but not credulous: study the code, read
+the specifications, examine the evidence and remain willing to revise your view.
+
+   FINAL THOUGHT
+   Bitcoin is not simply a coin, a database or an ideology. It is a set of open rules operated by
+   people, software and physical infrastructure. Its future will depend on how well those
+   parts continue to work together.
+   KEY TERMS & CONCEPTS
+   Key vocabulary: trade-off - a benefit gained by accepting a cost or limitation; credulous -
+   too ready to believe a claim without checking it; assumption - a condition that a design or
+   argument relies on. Example: "A balanced view recognises both the capabilities and the
+   limitations of a technology." Reflection: Which Bitcoin design trade-off do you find most
+   important, and why?
+
+APPENDIX A | THE WHITE PAPER, SECTION BY SECTION
+
+The original paper contains twelve numbered sections. This summary is a reading map, not a
+replacement for the paper. Read the original text for the full argument and follow the footnotes
+to the relevant specifications for modern implementation detail.76
+
+Abstract. Defines the goal: a peer-to-peer electronic cash system that can operate without a
+trusted financial intermediary.
+
+1. Introduction. Explains why digital signatures alone do not prevent double spending and why a
+shared ordering mechanism is needed.
+
+2. Transactions. Models ownership as a chain of digital signatures that transfers control of value.
+
+3. Timestamp Server. Uses a hash chain to timestamp groups of records and make historical
+alteration visible.
+
+4. Proof-of-Work. Requires a computational search whose result is easy to verify and costly to
+recreate.
+
+5. Network. Describes how nodes broadcast, validate and extend blocks in a peer-to-peer system.
+
+6. Incentive. Explains the block reward and transaction fees as incentives for producing blocks.
+
+7. Reclaiming Disk Space. Introduces Merkle trees and ways to reduce the amount of historical
+data that some clients must retain.
+
+8. Simplified Payment Verification. Describes how a lightweight client can check inclusion using
+block headers and Merkle proofs, with additional trust assumptions.
+
+9. Combining and Splitting Value. Explains how a transaction can use multiple inputs and create
+multiple outputs.
+
+10. Privacy. Discusses public keys and the limits of privacy in a transparent transaction system.
+
+11. Calculations. Analyses the probability of an attacker catching up with the honest chain under
+simplified assumptions.
+
+12. Conclusion. Summarises the proposal and its security assumptions.
+
+76
+     Satoshi Nakamoto, 'Bitcoin: A Peer-to-Peer Electronic Cash System' (31 October 2008),
+     https://bitcoin.org/bitcoin.pdf.
+
+APPENDIX B | SHA-256 AND PROOF OF WORK: A SIMPLE MODEL
+
+The following is a conceptual model. It is not executable mining software and it omits encoding
+details, byte order, compact target representation and consensus edge cases. It is designed to
+show the logic of the search.
+
+                 Figure B.1. A simplified view of double SHA-256 and target comparison.
+
+6. Prepare a candidate block containing valid transactions.
+7. Build the block header, including the previous block hash and Merkle root.
+8. Choose a nonce value and serialize the header according to the protocol.
+9. Calculate SHA256(SHA256(header)).
+10. Interpret the hash as an integer using the protocol's required byte order and compare it with
+       the target.
+11. If the result is greater than the target, change the nonce or other candidate data and try
+       again.
+12. If the result is equal to or below the target, announce the block. Other nodes verify the proof
+       and independently validate the block's contents.
+
+The target is adjusted to regulate the expected rate of block creation. A lower target means fewer
+possible hash outputs satisfy the condition, so the search is harder. A higher target makes success
+more likely. Bitcoin's mainnet aims for a ten-minute average block interval and adjusts its target
+over 2,016-block periods, subject to the exact consensus implementation.77
+
+77
+     Bitcoin Core, main-network chain parameters, src/kernel/chainparams.cpp,
+     https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp. Mainnet parameters were
+
+checked on 28 November 2026.
+
+APPENDIX C | A SHORT BITCOIN TIMELINE
+
+  Date           Event
+                 David Chaum publishes foundational work on blind signatures and
+  1982
+                 privacy-preserving digital cash.
+  1997           Adam Back describes Hashcash, a computational proof-of-work technique.
+                 Wei Dai publishes b-money; Nick Szabo later develops the bit gold
+  1998
+                 proposal.
+  2004           Hal Finney develops Reusable Proofs of Work (RPOW).
+  31 Oct 2008    Satoshi Nakamoto circulates the Bitcoin white paper.
+  3 Jan 2009     The genesis block is created.
+  Jan 2009       The first software release and early peer-to-peer testing take place.
+  2012           BIP 32 describes hierarchical deterministic wallets.
+  2017           Segregated Witness activates on the Bitcoin main network.
+                 Taproot activates, adding Schnorr signatures and new script-spending
+  2021
+                 rules.
+  2024           The block subsidy halves to 3.125 BTC per block.
+                 Protocol proposals, wallet standards, mining research and post-quantum
+  2025-2026
+                 research continue. Proposal status varies; not every proposal is deployed.
+
+APPENDIX D | GLOSSARY OF ESSENTIAL TERMS
+
+Address - A human-readable encoding of a Bitcoin payment condition.
+
+ASIC - Application-specific integrated circuit; a chip designed for a narrow task such as Bitcoin
+hashing.
+
+Block - A group of transactions committed to a block header and linked to the previous block.
+
+Block header - An 80-byte summary containing the previous-block hash, Merkle root and proofof-work fields.
+
+Blockchain - A data structure that links blocks through cryptographic commitments.
+
+BIP - Bitcoin Improvement Proposal; a document for a technical idea, standard or protocol
+change.
+
+Coinbase transaction - The first transaction in a block, which claims the block subsidy and
+included fees.
+
+Consensus rule - A rule that determines whether a block or transaction is valid.
+
+Cryptographic hash - A deterministic function that maps data to a fixed-length digest.
+
+Double spending - Attempting to spend the same digital value in conflicting transactions.
+
+ECDSA - Elliptic Curve Digital Signature Algorithm, used in earlier Bitcoin signature types.
+
+Full node - Software that independently validates Bitcoin blocks and transactions.
+
+Hash rate - The number of hash calculations performed per unit of time.
+
+HD wallet - A hierarchical deterministic wallet that derives a tree of keys from a seed.
+
+Lightning Network - A second-layer payment-channel network built on Bitcoin.
+
+Merkle root - A single hash that commits to the transaction hashes in a block.
+
+Mining - The competitive search for a block header that satisfies the proof-of-work target.
+
+Nonce - A value varied during a search for a valid proof-of-work hash.
+
+Node - A computer running Bitcoin software and participating in the peer-to-peer network.
+
+Private key - A secret number used to generate signatures authorising spends.
+
+Proof of work - A computationally costly result that is easy for nodes to verify.
+
+Public key - A value mathematically derived from a private key and used to verify signatures.
+
+Satoshi - The smallest accounting unit of bitcoin: one hundred millionth of one BTC.
+
+Script - Bitcoin's limited language for expressing output-spending conditions.
+
+SHA-256 - A cryptographic hash function that produces a 256-bit digest.
+
+Schnorr signature - A digital-signature scheme used by Taproot outputs.
+
+SegWit - Segregated Witness; an upgrade that separated witness data and changed block-weight
+accounting.
+
+Taproot - A Bitcoin upgrade combining Schnorr signatures and new script-spending rules.
+
+Target - The numerical threshold that a block-header hash must meet or fall below.
+
+Transaction - A record that consumes previous outputs and creates new outputs.
+
+UTXO - Unspent Transaction Output; a spendable output not yet consumed by another
+transaction.
+
+Wallet - Software or hardware that manages keys and helps create and sign transactions.
+
+APPENDIX E | FURTHER READING AND PRIMARY SOURCES
+
+The following sources were selected to help readers move from an introductory explanation to
+primary documents and more advanced study. Books present viewpoints as well as information;
+protocol specifications and source code are the best places to verify the current behaviour of
+software.
+
+Primary protocol documents: Nakamoto, Satoshi. Bitcoin: A Peer-to-Peer Electronic Cash System
+(2008). https://bitcoin.org/bitcoin.pdf
+
+Primary      protocol     documents:           Bitcoin         Improvement           Proposals       repository.
+https://github.com/bitcoin/bips
+
+Primary     protocol      documents:           Bitcoin       Developer           Guide      and      Reference.
+https://developer.bitcoin.org/
+
+Primary protocol documents: Bitcoin Core source code and release archive, including v32.1 as of
+28 November 2026. https://github.com/bitcoin/bitcoin and https://bitcoincore.org/en/releases/
+
+Technical books: Antonopoulos, Andreas M. and David A. Harding. Mastering Bitcoin:
+Programming     the     Open     Blockchain.     3rd     ed.        O'Reilly   Media,    2023.     Open     text:
+https://github.com/bitcoinbook/bitcoinbook
+
+Technical books: Ammous, Saifedean. The Bitcoin Standard: The Decentralized Alternative to
+Central Banking. Wiley, 2018. ISBN 978-1-119-47391-6. Read critically as one influential
+monetary-history perspective.
+
+Cryptography       standards:        NIST.        FIPS         180-4,          Secure      Hash       Standard.
+https://doi.org/10.6028/NIST.FIPS.180-4
+
+Cryptography standards: NIST. FIPS 204, Module-Lattice-Based Digital Signature Standard.
+https://csrc.nist.gov/pubs/fips/204/final
+
+Academic security research: Eyal, Ittay and Emin Gün Sirer. Majority Is Not Enough: Bitcoin
+Mining Is Vulnerable. Financial Cryptography and Data Security (2014).
+
+Academic security research: Heilman, Ethan et al. Eclipse Attacks on Bitcoin's Peer-to-Peer
+Network. USENIX Security Symposium (2015).
+
+Lightning specifications: Poon, Joseph and Thaddeus Dryja. The Bitcoin Lightning Network:
+Scalable Off-Chain Instant Payments (2016 draft). https://lightning.network/lightning-networkpaper.pdf
+
+Lightning       specifications:          Lightning         Network     BOLT          specifications.
+https://github.com/lightning/bolts
+
+Energy and mining: Cambridge Centre for Alternative Finance. Cambridge Digital Mining Industry
+Report      (2025).     https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/
+publications/cambridge-digital-mining-industry-report/
+
+Energy and mining: Scharnowski, Stefan and Yanghua Shi. Bitcoin blackout: Proof-of-work and
+the risks of mining centralization. Journal of Financial Stability 85 (2026), 101569.
+https://doi.org/10.1016/j.jfs.2026.101569
+
+Policy and global perspectives: International Monetary Fund. El Salvador: Selected Issues (2025).
+https://www.imf.org/en/publications/cr/issues/2025/03/19/el-salvador-selected-issues-565394
+
+Policy and global perspectives: Financial Action Task Force. Virtual Assets. https://www.fatfgafi.org/en/topics/virtual-assets.html
+
+Post-quantum research: NIST. Post-Quantum Cryptography. https://csrc.nist.gov/Projects/postquantum-cryptography/post-quantum-cryptography-standardization
+
+Research cut-off: 28 November 2026. Links should be checked again when using this book for
+current technical implementation or legal research.
