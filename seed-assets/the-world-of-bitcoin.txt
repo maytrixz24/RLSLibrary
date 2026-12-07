@@ -73,25 +73,6 @@ A word on terminology: 'blockchain' is often used as a broad label for many syst
 rules. A different ledger may use the same data structure but rely on different validators,
 incentives and governance.
 
-   PART IV | SECURITY AND LIMITATIONS
-   14. Bitcoin's security model                                                                39
-   15. Weaknesses, attacks and threats                                                         41
-   16. Energy, mining and decentralisation                                                     44
-   PART V | BITCOIN IN THE WORLD
-   17. Governments, law and regulation                                                         48
-   18. Global perspectives and social questions                                                51
-   PART VI | THE FUTURE
-   19. Protocol research and possible futures                                                  55
-   20. What Bitcoin can - and cannot - do                                                      57
-   APPENDICES
-   A. The white paper: a section-by-section map                                                59
-   B. SHA-256 and proof of work: a simple model                                                60
-   C. A short Bitcoin timeline                                                                 62
-   D. Glossary of essential terms                                                              63
-   E. Further reading and primary sources                                                      65
-Technical and policy references are listed in Appendix E. Each source is also cited in context
-through a footnote.
-
 PART I
 
 Origins and the idea
