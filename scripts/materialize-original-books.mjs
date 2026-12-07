@@ -68,11 +68,57 @@ function isChapterHeading(text) {
 }
 
 function makeBlocks(content) {
-  return content
+  const raw = content
     .split(/\n{2,}/)
     .map((block) => block.split("\n").map((line) => line.trim()).filter(Boolean))
     .filter((lines) => lines.length > 0);
+
+  const blocks = [];
+  for (let i = 0; i < raw.length; i += 1) {
+    const lines = [...raw[i]];
+    const first = (lines[0] || "").trim();
+
+    // Keep takeaways and their exercise together, rather than orphaning
+    // a short heading at the foot of a page.
+    if (/^TAKEAWAYS$/i.test(first)) {
+      const combined = [...lines];
+      let j = i + 1;
+      if (raw[j] && raw[j].every(line => /^[-*•]\s+/.test(line) || /^\d+[.)]\s+/.test(line))) {
+        combined.push(...raw[j]);
+        j += 1;
+      }
+      if (raw[j] && /^TRY THIS$/i.test(raw[j][0] || "")) {
+        combined.push("TRY THIS");
+        j += 1;
+        if (raw[j]) {
+          combined.push(...raw[j]);
+          j += 1;
+        }
+      }
+      blocks.push(combined);
+      i = j - 1;
+      continue;
+    }
+
+    // Short source notes are attached to the paragraph they support so they
+    // do not become isolated citation-only pages.
+    const joined = lines.join(" ");
+    const words = joined.split(/\s+/).filter(Boolean).length;
+    const citationLead =
+      /^\d{1,3}(?:[.)]\s+|\s+)/.test(first) ||
+      /^https?:\/\//i.test(first) ||
+      /\bdoi\.org\//i.test(joined) ||
+      /^(?:Source|Reference|Retrieved|Accessed):?\s/i.test(first);
+    if (citationLead && words <= 80 && blocks.length > 0) {
+      blocks[blocks.length - 1].push("Source note: " + joined);
+      continue;
+    }
+
+    blocks.push(lines);
+  }
+  return blocks;
 }
+
 
 function classifyHeading(lines) {
   const first = lines[0] || "";
@@ -193,13 +239,19 @@ function addNotesPanel(doc) {
   const x = MARGIN.left;
   const y = PAGE.height - 111;
   const width = PAGE.width - MARGIN.left - MARGIN.right;
+  const previousX = doc.x;
+  const previousY = doc.y;
   doc.save();
   doc.lineWidth(0.8).strokeColor("#76243D").fillColor("#FCFAF8");
   doc.roundedRect(x, y, width, 45, 4).fillAndStroke();
   doc.fillColor("#76243D").font("Helvetica-Bold").fontSize(8)
-    .text("NOTES", x + 9, y + 7);
+    .text("NOTES", x + 9, y + 7, { lineBreak: false, height: 10 });
   doc.restore();
+  // The Notes panel is positioned independently of body text flow.
+  doc.x = previousX;
+  doc.y = previousY;
 }
+
 
 function addBodyBlock(doc, lines, book) {
   const kind = classifyHeading(lines);
@@ -243,6 +295,36 @@ function addBodyBlock(doc, lines, book) {
 
   doc._partOpen = false;
   const joined = lines.join("\n");
+
+  if (/^TAKEAWAYS$/i.test(first)) {
+    const tryIndex = lines.findIndex(line => /^TRY THIS$/i.test(line));
+    const takeawayLines = lines.slice(1, tryIndex === -1 ? undefined : tryIndex);
+    const exerciseLines = tryIndex === -1 ? [] : lines.slice(tryIndex + 1);
+    const estimatedHeight = 38 +
+      takeawayLines.reduce((sum, line) => sum + Math.max(1, Math.ceil(line.length / 92)) * 14, 0) +
+      (exerciseLines.length ? 48 + exerciseLines.join(" ").length / 90 * 12 : 0);
+    if (doc.y + estimatedHeight > doc.page.maxY() - 6) doc.addPage();
+
+    doc.moveDown(0.35);
+    doc.fillColor(book.palette.burgundy).font("Helvetica-Bold").fontSize(9.2)
+      .text("TAKEAWAYS", { width });
+    for (const line of takeawayLines) {
+      const item = line.replace(/^[-*•]\s*/, "").replace(/^\d+[.)]\s*/, "");
+      if (!item) continue;
+      doc.fillColor("#20242B").font("Times-Roman").fontSize(9.5)
+        .text("• " + item, { width, indent: 8, hanging: 3, lineGap: 1.3 });
+    }
+    if (exerciseLines.length) {
+      doc.moveDown(0.25);
+      doc.fillColor(book.palette.burgundy).font("Helvetica-Bold").fontSize(8.2)
+        .text("TRY THIS", { width });
+      doc.fillColor("#20242B").font("Times-Italic").fontSize(9.3)
+        .text(exerciseLines.join(" "), { width, lineGap: 1.5 });
+    }
+    doc.moveDown(0.4);
+    return { partOpen: false };
+  }
+
   const shortHeading = lines.length === 1 && first.length <= 88 &&
     first === first.toUpperCase() && /[A-Z]/.test(first) &&
     !/[.!?]$/.test(first);
