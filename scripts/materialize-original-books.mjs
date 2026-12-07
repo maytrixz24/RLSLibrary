@@ -38,6 +38,27 @@ const books = [
     palette: { navy: "#101B35", burgundy: "#76351F", gold: "#E49A38" },
     notesPanels: false
   }
+,
+  {
+    key: "nz-law-2026",
+    source: "nz-law.txt",
+    filename: "Foundations_of_Aotearoa_New_Zealand_Law_2026.pdf",
+    title: "Foundations of Aotearoa New Zealand Law 2026",
+    subtitle: "A Beginner's Textbook · First Edition",
+    note: "First Edition, November 2026. Independent educational guide. It is not legal advice; the current legislation, judgments and official sources should be checked before relying on any legal proposition.",
+    palette: { navy: "#15313B", burgundy: "#315C57", gold: "#C9A45C" },
+    notesPanels: false
+  },
+  {
+    key: "usdjpy",
+    source: "usdjpy.txt",
+    filename: "Become_a_Pro_Trader_in_USDJPY.pdf",
+    title: "Become a Pro Trader in USDJPY",
+    subtitle: "USDJPY Field Guide · Research-Led Edition",
+    note: "Research-led educational field guide. This is not financial advice, a signal service or a promise of profit. FX trading involves material risk. Use a demo environment and verify broker contract specifications and current market data.",
+    palette: { navy: "#101B35", burgundy: "#76351F", gold: "#E49A38" },
+    notesPanels: false
+  }
 ];
 
 const PAGE = { width: 595.28, height: 841.89 };
@@ -64,7 +85,9 @@ function isPartHeading(text) {
 }
 
 function isChapterHeading(text) {
-  return /\bCHAPTER\s+0*\d+\b/i.test(text) || /^CHAPTER\s+/i.test(text);
+  return /\bCHAPTER\s+0*\d+\b/i.test(text) ||
+    /^CHAPTER\s+/i.test(text) ||
+    /^\d{2}\s*\|\s+/.test(text);
 }
 
 function makeBlocks(content) {
