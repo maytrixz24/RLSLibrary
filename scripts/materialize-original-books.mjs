@@ -103,6 +103,17 @@ function collectContents(blocks) {
 function drawCover(doc, book) {
   const { navy, burgundy, gold } = book.palette;
   const w = PAGE.width, h = PAGE.height;
+  // Cover elements use fixed coordinates. Temporarily lift the body-frame
+  // boundary and restore the text cursor so a low footer line cannot create
+  // an accidental second page.
+  const previousState = {
+    x: doc.x,
+    y: doc.y,
+    margins: doc.page.margins,
+    maxY: doc.page.maxY
+  };
+  doc.page.margins = { top: 0, right: 0, bottom: 0, left: 0 };
+  doc.page.maxY = h - 4;
   doc.rect(0, 0, w, h).fill(navy);
 
   // Restrained editorial artwork: orbital rings and a network of connected nodes.
@@ -136,7 +147,13 @@ function drawCover(doc, book) {
   doc.fillColor("#E4E8F0").font("Helvetica").fontSize(8.5)
     .text("AN ORIGINAL RLSlibrary BOOK  •  2026 EDITION", 58, h - 74, { characterSpacing: 0.7 });
   doc.fillColor("#FFFFFF").font("Helvetica").fontSize(8)
-    .text("KNOWLEDGE IS MEANT TO BE REVISITED.", 58, h - 56);
+    .text("KNOWLEDGE IS MEANT TO BE REVISITED.", 58, h - 56, {
+      lineBreak: false, height: 10
+    });
+  doc.page.margins = previousState.margins;
+  doc.page.maxY = previousState.maxY;
+  doc.x = previousState.x;
+  doc.y = previousState.y;
 }
 
 function drawFurniture(doc, book, pageNumber) {
@@ -144,6 +161,8 @@ function drawFurniture(doc, book, pageNumber) {
   // Fixed-position header/footer text must not use the body text area's
   // bottom limit, otherwise PDFKit tries to auto-create another page
   // while handling the pageAdded event.
+  const previousX = doc.x;
+  const previousY = doc.y;
   const previousMargins = doc.page.margins;
   const previousMaxY = doc.page.maxY;
   doc.page.margins = { top: 0, right: 0, bottom: 0, left: 0 };
@@ -164,6 +183,10 @@ function drawFurniture(doc, book, pageNumber) {
   doc.restore();
   doc.page.margins = previousMargins;
   doc.page.maxY = previousMaxY;
+  // Critical: PDFKit's text() updates doc.x/doc.y even with explicit x/y.
+  // Without restoring them, the next body paragraph starts at the footer.
+  doc.x = previousX;
+  doc.y = previousY;
 }
 
 function addNotesPanel(doc) {
@@ -253,6 +276,7 @@ async function buildBook(book) {
   if (book.notesPanels) content = content.replace(/^\\s*NOTES\\s*$/gim, "");
   const blocks = makeBlocks(content);
   const contents = collectContents(blocks);
+  const wordCount = content.split(/\\s+/).filter(Boolean).length;
   const outPath = path.join(outputDir, book.filename);
 
   const doc = new PDFDocument({
@@ -306,6 +330,7 @@ async function buildBook(book) {
   doc._partOpen = false;
   let partOpen = false;
   const chapterPages = [];
+  const partPages = [];
   for (const lines of blocks) {
     const kind = classifyHeading(lines);
     if (kind === "chapter") {
@@ -318,7 +343,9 @@ async function buildBook(book) {
       continue;
     }
     if (kind === "part") {
+      const currentPart = headingLabel(lines).replace(/\\s+/g, " ").slice(0, 120);
       const result = addBodyBlock(doc, lines, book);
+      partPages.push({ label: currentPart, page: pageNumber });
       partOpen = true;
       doc._partOpen = result.partOpen;
       continue;
@@ -334,7 +361,9 @@ async function buildBook(book) {
   const right = PAGE.width - MARGIN.right;
   for (const entry of contents) {
     if (y > PAGE.height - 84) break;
-    const match = chapterPages.find(item => item.label === entry.label);
+    const match = entry.kind === "chapter"
+      ? chapterPages.find(item => item.label === entry.label)
+      : partPages.find(item => item.label === entry.label);
     const label = entry.label.length > 66 ? entry.label.slice(0, 63) + "..." : entry.label;
     doc.fillColor(entry.kind === "part" ? book.palette.burgundy : "#20242B")
       .font(entry.kind === "part" ? "Helvetica-Bold" : "Times-Roman")
@@ -350,13 +379,23 @@ async function buildBook(book) {
     y += entry.kind === "part" ? 18 : 15;
   }
 
+  const pageCount = doc.bufferedPageRange().count;
+  const maximumReasonablePages = Math.max(140, Math.ceil(wordCount / 65) + 40);
+  if (pageCount > maximumReasonablePages) {
+    throw new Error(
+      `Pagination quality gate failed for ${book.title}: ${pageCount} pages for ${wordCount} words (limit ${maximumReasonablePages}). Check page cursor and paragraph flow.`
+    );
+  }
+
   doc.end();
   await new Promise((resolve, reject) => {
     stream.once("finish", resolve);
     stream.once("error", reject);
     doc.once("error", reject);
   });
-  console.log(`Generated public/library/${book.filename} (${fs.statSync(outPath).size} bytes; ${chapterPages.length} chapters)`);
+  console.log(
+    `Generated public/library/${book.filename} (${fs.statSync(outPath).size} bytes; ${pageCount} pages; ${wordCount} words; ${chapterPages.length} chapters)`
+  );
 }
 
 fs.mkdirSync(outputDir, { recursive: true });
