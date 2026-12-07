@@ -1,16 +1,32 @@
-# RLSlibrary seed books
+# RLSlibrary original book publishing
 
-Two ChatGPT-created books supplied by the owner are included in the first catalogue:
+The public bookshelf is driven by `data/books.json`. Each published title must have a valid `pdfUrl` pointing to a file generated into `public/library/`.
 
-| Book | Category | Deployed PDF |
+## Current original catalogue
+
+| Book | Category | Public PDF |
 |---|---|---|
 | Foundations of Aotearoa New Zealand Law 2026 | Law / Legal Studies | `/library/Foundations_of_Aotearoa_New_Zealand_Law_2026.pdf` |
 | Become a Pro Trader in USDJPY | Finance / Economics | `/library/Become_a_Pro_Trader_in_USDJPY.pdf` |
+| The World of Bitcoin | Science / Technology | `/library/The_World_of_Bitcoin.pdf` |
+| EZ AI usage | Education / Academic | `/library/EZ_AI_usage.pdf` |
+| Photographic Memory: Is It Talent or Skill? | Education / Academic | `/library/Photographic_Memory_Is_It_Talent_or_Skill.pdf` |
 
-## File preparation
+## Build pipeline
 
-The original PDFs were extracted as text, compressed into source assets in `seed-assets/`, and converted into lightweight PDFs during `predev` and `prebuild` using `scripts/materialize-seed-books.mjs`.
+- `scripts/materialize-seed-books.mjs` creates the New Zealand Law and USDJPY reading copies from split encoded source assets.
+- `scripts/materialize-original-books.mjs` creates the Bitcoin, EZ AI usage and Photographic Memory reading copies from the complete extracted source texts in `seed-assets/`.
+- Both scripts run automatically before development and production builds through the `predev` and `prebuild` package scripts.
+- Generated PDFs are written to `public/library/`, so the existing reader route can display and download them without a separate database or storage service.
 
-This approach preserves the extracted wording but **does not preserve the original page layout, images, charts, diagrams, or complex tables perfectly**. The generated PDF's first page explains this. The original files remain available in the owner's ChatGPT Library; use exact original binary files instead if visual fidelity is required for a later release.
+## Fidelity note
 
-The resulting deployed files are public catalogue assets because the owner explicitly intends these two works to be freely readable. Do not use this mechanism for unpublished or private books.
+The later books are reflowed text reading copies generated from the owner-supplied final PDFs. Their text, chapter structure, footnotes and references are retained where present in the extracted text. Original pagination, diagrams, illustrations, and complex page layouts may differ or be omitted. Keep the original source PDFs as the editorial masters. Do not describe the generated copies as exact page-faithful reproductions.
+
+## Publication checklist
+
+1. Add or update the source text in `seed-assets/`.
+2. Add the book metadata to `data/books.json` with a matching `pdfUrl`.
+3. Add a source entry to `scripts/materialize-original-books.mjs`.
+4. Run `npm run lint`, `npm run typecheck` and `npm run build`.
+5. Confirm that every catalogue `pdfUrl` resolves to a generated file under `public/library/`.
