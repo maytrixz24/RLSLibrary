@@ -273,10 +273,10 @@ async function buildBook(book) {
   const sourcePath = path.join(seedDir, book.source);
   if (!fs.existsSync(sourcePath)) throw new Error(`Missing source text: ${sourcePath}`);
   let content = normalizeText(fs.readFileSync(sourcePath, "utf8"));
-  if (book.notesPanels) content = content.replace(/^\\s*NOTES\\s*$/gim, "");
+  if (book.notesPanels) content = content.replace(/^\s*NOTES\s*$/gim, "");
   const blocks = makeBlocks(content);
   const contents = collectContents(blocks);
-  const wordCount = content.split(/\\s+/).filter(Boolean).length;
+  const wordCount = content.split(/\s+/).filter(Boolean).length;
   const outPath = path.join(outputDir, book.filename);
 
   const doc = new PDFDocument({
@@ -343,7 +343,7 @@ async function buildBook(book) {
       continue;
     }
     if (kind === "part") {
-      const currentPart = headingLabel(lines).replace(/\\s+/g, " ").slice(0, 120);
+      const currentPart = headingLabel(lines).replace(/\s+/g, " ").slice(0, 120);
       const result = addBodyBlock(doc, lines, book);
       partPages.push({ label: currentPart, page: pageNumber });
       partOpen = true;
