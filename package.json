@@ -8,8 +8,8 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "predev": "node scripts/materialize-seed-books.mjs",
-    "prebuild": "node scripts/materialize-seed-books.mjs"
+    "predev": "node scripts/materialize-seed-books.mjs && node scripts/materialize-original-books.mjs",
+    "prebuild": "node scripts/materialize-seed-books.mjs && node scripts/materialize-original-books.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
